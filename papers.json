@@ -26,23 +26,23 @@
         "url": "https://arxiv.org/pdf/2611.34634v1"
       }
     ],
-    "score": 111,
+    "score": 106,
     "infographic": {
-      "key_insight": "LatentRL-QAS enables transfer across qubit counts by reusing learned circuit representations in a shared latent space while keeping the RL agent’s dimensions fixed.",
-      "engineering_relevance": "Decoupling the RL agent from qubit count removes the need to enlarge its state, action space, and network when searching larger quantum circuits.",
+      "key_insight": "LatentRL-QAS enables transfer across qubit counts by reusing learned circuit representations while keeping the RL agent’s state, action space and network size fixed.",
+      "engineering_relevance": "Decoupling the RL agent from qubit count could reduce the need to redesign and scale agents for larger quantum circuit searches.",
       "method": [
         "Encode circuits as one token per gate using a variational autoencoder with a shared latent space.",
-        "Train an RL agent to navigate latent representations rather than add gates directly.",
-        "Periodically refresh the representation with new discoveries and expand it for larger systems using smaller-system solutions."
+        "Search the latent space with an RL agent instead of adding gates directly.",
+        "Refresh the representation with new discoveries and grow it for larger systems using smaller-system solutions."
       ],
-      "evidence_signal": "On five- and six-qubit absolutely maximally entangled state tasks, LatentRL-QAS succeeded in 89–99% of evaluation episodes; baseline RL-QAS found neither target under the same budget despite 10–17× larger networks.",
-      "watch_item": "Transfer is demonstrated on AME-state preparation; its effectiveness and representation-refresh costs for broader circuit-design tasks remain to be established.",
+      "evidence_signal": "The method discovered five- and six-qubit absolutely maximally entangled states, preparing them in 89–99% of evaluation episodes; baseline RL-QAS failed under the same budget despite networks 10–17× larger.",
+      "watch_item": "The reported transfer results concern AME-state preparation; broader circuit-design tasks and real-hardware performance remain to be established.",
       "hashtags": [
         "#QuantumComputing",
         "#ReinforcementLearning",
         "#QuantumArchitectureSearch",
         "#TransferLearning",
-        "#LatentSpace"
+        "#LatentRepresentations"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -50,7 +50,7 @@
       "paper_title": "LatentRL-QAS: Transfer via Latent Reinforcement Learning for Quantum Architecture Search",
       "paper_date": "2026-11-25",
       "paper_category": "Quantum Hardware",
-      "generated_at": "2026-11-27T19:20:57",
+      "generated_at": "2026-11-28T17:57:27",
       "generator": "openai"
     }
   },
@@ -81,17 +81,17 @@
         "url": "https://arxiv.org/pdf/2611.33806v1"
       }
     ],
-    "score": 99,
+    "score": 94,
     "infographic": {
       "key_insight": "QPAT uses a learnable quantum generative prior during classical model training, aiming to improve predictions while keeping inference entirely classical.",
       "engineering_relevance": "The framework integrates with LSTMs, CNNs, and Transformers without requiring quantum hardware at inference time.",
       "method": [
-        "Use a Quantum Circuit Born Machine to supply a task-aligned, structured training prior.",
+        "Use a Quantum Circuit Born Machine as a task-aligned, learnable generative prior.",
         "Apply decoupled fitness-based scoring to guide prior learning.",
-        "Use stochastic Drop-Prior to implicitly distill quantum structure into classical weights."
+        "Use stochastic Drop-Prior training to implicitly distill quantum structure into classical weights."
       ],
-      "evidence_signal": "Across six benchmarks in forecasting, vision, and NLP, the abstract reports better predictive performance and cross-seed stability than classical backbones, with ablations favoring QPAT over random and classically learned priors.",
-      "watch_item": "The abstract does not quantify quantum training costs or establish a computational advantage over classical alternatives.",
+      "evidence_signal": "Across six benchmarks in time-series forecasting, vision, and NLP, the abstract reports improved predictive performance and cross-seed stability over classical backbones, with ablations favoring QPAT over random and classically learned priors.",
+      "watch_item": "The abstract does not quantify quantum training costs or establish whether gains persist under realistic hardware noise and larger-scale workloads.",
       "hashtags": [
         "#QuantumMachineLearning",
         "#QPAT",
@@ -105,7 +105,7 @@
       "paper_title": "QPAT: A Universal Quantum Machine Learning Framework for Quantum-Assisted Training and Classical Inference",
       "paper_date": "2026-11-25",
       "paper_category": "Quantum Machine Learning",
-      "generated_at": "2026-11-27T19:21:00",
+      "generated_at": "2026-11-28T17:57:30",
       "generator": "openai"
     }
   },
@@ -135,17 +135,17 @@
         "url": "https://arxiv.org/pdf/2611.32459v1"
       }
     ],
-    "score": 88,
+    "score": 83,
     "infographic": {
       "key_insight": "Residual learning with convex projection improves quantum error mitigation while ensuring reconstructed density matrices remain physically valid.",
-      "engineering_relevance": "The framework can improve noisy-hardware bound-state simulations, but training-state selection and regression-model choice affect accuracy.",
+      "engineering_relevance": "The framework supports more accurate bound-state simulations on noisy quantum hardware, with performance shaped by training-state selection and regression model.",
       "method": [
-        "Learn error corrections using residual regression, then apply convex projection to enforce density-matrix validity.",
-        "Evaluate Haar-random versus VQE-ansatz training states and different regression models.",
-        "Compare with conventional ML-QEM, readout error mitigation, and zero-noise extrapolation."
+        "Learn error corrections using residual regression.",
+        "Project reconstructed density matrices onto the physically valid set.",
+        "Evaluate Haar-random versus VQE-ansatz training states and different regression models."
       ],
-      "evidence_signal": "On IBM hardware, three-qubit Λ-deuteron simulations achieved −0.134 MeV versus an ideal −0.135 MeV with 0.999 fidelity; four-qubit Λ–α simulations achieved −3.014 and −3.045 MeV with fidelities of 0.995 and 0.998.",
-      "watch_item": "Results cover only three- and four-qubit systems; scalability and generalization beyond the evaluated training distributions remain unestablished.",
+      "evidence_signal": "IBM hardware tests on three- and four-qubit hypernuclear systems achieved fidelities of 0.999 and up to 0.998, respectively; the three-qubit energy was −0.134 MeV versus the ideal −0.135 MeV.",
+      "watch_item": "Evidence is limited to three- and four-qubit systems; scalability and robustness to changing hardware noise remain unestablished.",
       "hashtags": [
         "#QuantumComputing",
         "#QuantumErrorMitigation",
@@ -159,7 +159,7 @@
       "paper_title": "Machine Learning-Based Quantum Error Mitigation for Bound-State Simulations",
       "paper_date": "2026-11-24",
       "paper_category": "Quantum Hardware",
-      "generated_at": "2026-11-27T19:21:04",
+      "generated_at": "2026-11-28T17:57:32",
       "generator": "openai"
     }
   },
@@ -188,17 +188,17 @@
         "url": "https://arxiv.org/pdf/2611.34266v1"
       }
     ],
-    "score": 87,
+    "score": 82,
     "infographic": {
-      "key_insight": "Directly estimating small energy-level differences with paired quantum evolutions lowers sampling cost by replacing the full-Hamiltonian norm scale with one tied to the Hamiltonian derivative and parameter shift.",
-      "engineering_relevance": "The approach could reduce early fault-tolerant quantum computing resources for molecular forces, energy gradients, and response-property calculations.",
+      "key_insight": "Directly estimating small energy-level differences with paired quantum evolutions lowers sampling costs by replacing the full-Hamiltonian norm scale with one set by its derivative and the parameter shift.",
+      "engineering_relevance": "The approach could make molecular-force, energy-gradient, and response-property calculations more practical on early fault-tolerant quantum computers.",
       "method": [
-        "Combine time evolution under the original and parameter-shifted Hamiltonians in one quantum circuit.",
+        "Combine time evolutions under the original and parameter-shifted Hamiltonians in one quantum circuit.",
         "Use non-adaptive statistical sampling to reconstruct energy differences directly.",
         "Jointly estimate energy eigenvalues and their differences to characterize the energy landscape."
       ],
-      "evidence_signal": "Numerical simulations and resource estimates on prototypical systems, including the Fermi-Hubbard model, indicate reduced resource requirements without loss of precision.",
-      "watch_item": "Practical savings depend on implementing both Hamiltonian evolutions accurately; the abstract reports simulations and resource estimates, not hardware demonstrations.",
+      "evidence_signal": "Numerical simulations and resource estimates on prototypical systems, including the Fermi–Hubbard model, show reduced resource requirements without loss of precision.",
+      "watch_item": "Practical gains still depend on the cost of implementing both Hamiltonian evolutions; the abstract reports simulations and estimates rather than hardware demonstrations.",
       "hashtags": [
         "#QuantumSimulation",
         "#QuantumAlgorithms",
@@ -212,7 +212,7 @@
       "paper_title": "Quantum Algorithm for Direct Estimation of Energy-Level Differences via Quantum Dynamics Simulation",
       "paper_date": "2026-11-25",
       "paper_category": "Quantum Simulation",
-      "generated_at": "2026-11-27T19:21:06",
+      "generated_at": "2026-11-28T17:57:35",
       "generator": "openai"
     }
   },
@@ -241,23 +241,23 @@
         "url": "https://arxiv.org/pdf/2611.33509v1"
       }
     ],
-    "score": 81,
+    "score": 76,
     "infographic": {
-      "key_insight": "An LLM coding-agent loop discovered ELOTE, a product-formula protocol that reduced median estimated T-gate cost by 85.35% while preserving chemical accuracy across 115 training molecular Hamiltonians.",
-      "engineering_relevance": "Optimizing product-formula structure and rotation-synthesis precision together could substantially lower fault-tolerant quantum chemistry resource requirements.",
+      "key_insight": "An LLM coding-agent loop discovered ELOTE, a product-formula protocol that reduced estimated median T-gate cost by 85.35% while preserving chemical accuracy across 115 training Hamiltonians.",
+      "engineering_relevance": "Optimizing formula structure and rotation-synthesis precision together could substantially lower fault-tolerant quantum chemistry resource requirements.",
       "method": [
-        "Run five independent agent searches, each with 100 code mutations, to optimize a shared protocol across molecules.",
-        "Minimize estimated T-gate cost for 95% success probability, subject to chemical accuracy for every training Hamiltonian.",
-        "Combine identical Pauli terms, use a first-order product formula, and tailor synthesis precision to coefficient magnitude, Pauli support, and diagonal character."
+        "Ran five independent searches, each with 100 code mutations, using Nemotron 3.5 Lightning.",
+        "Minimized estimated T-gate cost for 95% success while requiring chemical accuracy on every training Hamiltonian.",
+        "Combined identical Pauli strings, adopted a first-order formula, and varied synthesis precision by term properties."
       ],
-      "evidence_signal": "Classical verification found chemical accuracy on all 115 training Hamiltonians (4–16 qubits) and 76 larger test Hamiltonians (18–22 qubits); a shared δ-ELOTE protocol for ten reaction energies cut geometric-mean cost a further 58.90% relative to ELOTE.",
-      "watch_item": "Savings are classically verified resource estimates, not demonstrated quantum-hardware performance; applicability beyond the evaluated molecules and sizes remains unproven.",
+      "evidence_signal": "Classical verification found chemical accuracy for all 115 training Hamiltonians (4–16 qubits) and 76 larger test Hamiltonians (18–22 qubits); a shared δ-ELOTE protocol further cut geometric-mean cost by 58.90% versus ELOTE for ten reaction energies.",
+      "watch_item": "Savings are classically verified resource estimates, not demonstrated hardware performance; scaling beyond the tested Hamiltonians remains unproven.",
       "hashtags": [
-        "#QuantumSimulation",
+        "#QuantumComputing",
         "#QuantumChemistry",
-        "#FaultTolerantQuantumComputing",
         "#AIAgents",
-        "#ResourceEstimation"
+        "#FaultTolerantQuantum",
+        "#QuantumSimulation"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -265,7 +265,7 @@
       "paper_title": "Reducing T gates in product formulas with agent loops",
       "paper_date": "2026-11-24",
       "paper_category": "Quantum Simulation",
-      "generated_at": "2026-11-27T19:21:08",
+      "generated_at": "2026-11-28T17:57:37",
       "generator": "openai"
     }
   },
@@ -296,23 +296,23 @@
         "url": "https://arxiv.org/pdf/2611.33590v1"
       }
     ],
-    "score": 79,
+    "score": 74,
     "infographic": {
       "key_insight": "A proposed dense silicon spin-qubit architecture combines surface-code memories, shuttling lanes, and routing junctions to support scalable fault-tolerant quantum computing.",
-      "engineering_relevance": "The design connects logical storage and gate operations with semiconductor-compatible integration and multiplexed control wiring.",
+      "engineering_relevance": "The design links logical operations, qubit transport, and CMOS-compatible wiring to address chip-scale integration constraints.",
       "method": [
-        "Store rotated surface-code logical qubits in memories supporting logical single-qubit operations.",
-        "Connect memories through one-dimensional spin-shuttling lanes and cross junctions implementing transversal logical CNOT gates.",
-        "Evaluate logical errors using demonstrated device parameters and estimate capacity under multiplexed wiring constraints."
+        "Store rotated-surface-code logical qubits in memories that support logical single-qubit operations.",
+        "Connect memories through one-dimensional spin-shuttling lanes and cross junctions that implement transversal logical CNOT gates.",
+        "Evaluate logical error rates and integration density using demonstrated device parameters and multiplexed-control wiring assumptions."
       ],
-      "evidence_signal": "The analysis estimates that code distance ≥21 is needed for logical errors below 10⁻¹⁰ per syndrome cycle and projects over 120,000 logical qubits on a 100 mm × 100 mm chip with optimized wiring efficiency.",
-      "watch_item": "These are architecture-level estimates, not a demonstrated integrated system; scaling depends on reliable shuttling, junction operations, and optimized control wiring.",
+      "evidence_signal": "Model-based estimates indicate code distance ≥21 for logical error rates below 10⁻¹⁰ per syndrome cycle and capacity exceeding 120,000 logical qubits on a 100 mm × 100 mm chip with optimized wiring.",
+      "watch_item": "These are architectural estimates, not a demonstrated integrated system; scaling depends on achieving the assumed operation performance and wiring efficiency.",
       "hashtags": [
         "#QuantumErrorCorrection",
         "#SiliconSpinQubits",
         "#FaultTolerantQuantumComputing",
         "#SurfaceCode",
-        "#QuantumArchitecture"
+        "#QuantumEngineering"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -320,114 +320,7 @@
       "paper_title": "A scalable dense silicon qubit architecture with logical operations",
       "paper_date": "2026-11-25",
       "paper_category": "Quantum Error Correction",
-      "generated_at": "2026-11-27T19:21:11",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-11-25-arxiv-search_for_gradient_search_based_restarts_for_optimisation_in_structured_flat_landscapes_o",
-    "arxiv_id": "2611.34291v1",
-    "date": "2026-11-25",
-    "title": "Search-for-Gradient: Search-Based Restarts for Optimisation in Structured Flat Landscapes of Variational Quantum Algorithms",
-    "authors": "Subham Das, Bikash K. Behera, Andrés Camilo Granda Arango, Giuseppe Sergioli, Roberto Giuntini",
-    "abstract": "Variational Quantum Algorithms (VQAs) are a promising class of hybrid quantum-classical algorithms that involve parameterised quantum circuits and classical optimisation. VQAs have found applications in simulation, optimisation, and machine learning. However, their scalability is hindered by flat landscapes-regions in the parameter space where gradients vanish exponentially small. In such regimes, gradient-based optimisation methods fail because parameter updates become ineffective in the absence of informative gradients. In this work, we propose a search-based restart framework to escape flat regions in structured flat landscapes, in which small trainable regions exist within a large flat landscape. This framework approaches the plateau escape as a search problem and locates trainable regions. The optimiser's parameters stop updating when the gradients vanish, and the method then searches over-sampled points to identify landscapes with nonzero gradients. We provide theoretical estimates of the number of jumps and the probability of escape from flat landscapes. This restarts the local optimisation process and avoids stagnation. We tested this framework on synthetic functions that mimic structured flat landscapes and a real quantum circuit cost landscape. Theoretical analysis and experimental results demonstrate that Search-for-Gradient improves optimisation performance in structured flat landscapes. The proposed framework assumes the existence of a trainable region with nonzero measure and will not work if it has zero measure. Our framework can be integrated with existing VQAs to improve trainability and robustness.",
-    "category": "Quantum Algorithms",
-    "source": "arXiv",
-    "published": "2026-11-25T12:43:48Z",
-    "updated": "2026-11-25T12:43:48Z",
-    "primary_category": "quant-ph",
-    "categories": [
-      "quant-ph"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2611.34291v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2611.34291v1"
-      }
-    ],
-    "score": 77,
-    "infographic": {
-      "key_insight": "Search-for-Gradient restarts stalled optimisation by searching for trainable regions within otherwise flat variational quantum algorithm landscapes.",
-      "engineering_relevance": "The framework can augment existing VQA optimisers to reduce stagnation when informative gradients exist elsewhere in parameter space.",
-      "method": [
-        "Detect stalled parameter updates caused by vanishing gradients.",
-        "Search sampled parameter points for nonzero gradients.",
-        "Restart local optimisation in a discovered trainable region."
-      ],
-      "evidence_signal": "The abstract reports improved optimisation on synthetic structured-flat functions and a quantum-circuit cost landscape, alongside theoretical estimates of jump counts and escape probability.",
-      "watch_item": "The method requires a trainable region of nonzero measure and cannot escape if that region has zero measure.",
-      "hashtags": [
-        "#QuantumComputing",
-        "#VariationalQuantumAlgorithms",
-        "#QuantumOptimisation",
-        "#BarrenPlateaus",
-        "#HybridAlgorithms"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-25-arxiv-search_for_gradient_search_based_restarts_for_optimisation_in_structured_flat_landscapes_o",
-      "paper_title": "Search-for-Gradient: Search-Based Restarts for Optimisation in Structured Flat Landscapes of Variational Quantum Algorithms",
-      "paper_date": "2026-11-25",
-      "paper_category": "Quantum Algorithms",
-      "generated_at": "2026-11-27T19:21:13",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-11-25-arxiv-fewer_parameters_longer_runtimes_the_wall_clock_cost_of_hybrid_quantum_physics_informed_ne",
-    "arxiv_id": "2611.34755v1",
-    "date": "2026-11-25",
-    "title": "Fewer Parameters, Longer Runtimes: The Wall-Clock Cost of Hybrid Quantum Physics-Informed Neural Networks",
-    "authors": "Leyan Lyu, Shabnam Jabeen",
-    "abstract": "While hybrid quantum-classical physics-informed neural networks (QCPINNs) are often described as efficient because they have fewer trainable parameters than classical PINNs, parameter count does not measure wall-clock cost. To examine this gap on a one-dimensional seawater temperature diffusion benchmark, with the quantum circuits simulated on a CPU, we time the four cumulative stages a PINN needs (the forward pass, the first- and second-order input gradients, and the PDE-loss parameter gradient) for a classical PINN, four hybrid configurations that differ in qubit count and circuit depth, and size-matched classical controls that share the hybrids' classical layers. We find that the hybrids are 14-56x slower than the classical PINN for the forward pass and 10-97x slower for the PDE-loss parameter gradient, and even against the size-matched controls, they remain 9-85x slower. Further, over the tested ranges, runtime increased approximately exponentially with qubit count, approximately linearly with circuit depth, and sub-linearly with batch size, while for the circuit-only forward pass, a second simulator backend was 10-165x slower under the same calling pattern. Although the hybrids have 38-44% fewer parameters than the classical PINN, this reduction comes from their smaller classical layers, as the quantum circuit accounts for at most 2.5% of each hybrid's parameters. Yet parameter count failed to predict runtime even among the classical networks, since the size-matched controls, despite having fewer parameters than the classical PINN, run slower than it. Our conclusion is that fewer parameters did not mean lower cost: every hybrid took at least ten times longer than the classical PINN at every stage, and the gap grew quickly with the number of qubits.",
-    "category": "Quantum Machine Learning",
-    "source": "arXiv",
-    "published": "2026-11-25T17:26:46Z",
-    "updated": "2026-11-25T17:26:46Z",
-    "primary_category": "quant-ph",
-    "categories": [
-      "quant-ph",
-      "physics.comp-ph"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2611.34755v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2611.34755v1"
-      }
-    ],
-    "score": 75,
-    "infographic": {
-      "key_insight": "Hybrid quantum-classical PINNs had 38–44% fewer parameters but took at least 10× longer than the classical PINN at every measured stage.",
-      "engineering_relevance": "Benchmark wall-clock costs across forward passes and derivative computations rather than using parameter count as a proxy for computational efficiency.",
-      "method": [
-        "Tested a classical PINN, four hybrid configurations, and size-matched classical controls on 1D seawater temperature diffusion.",
-        "Timed cumulative forward, first- and second-order input-gradient, and PDE-loss parameter-gradient stages with CPU-simulated quantum circuits.",
-        "Examined runtime scaling with qubit count, circuit depth, batch size, and simulator backend."
-      ],
-      "evidence_signal": "Hybrids were 14–56× slower for forward passes and 10–97× slower for PDE-loss parameter gradients than the classical PINN, with approximately exponential runtime growth as qubit count increased over the tested range.",
-      "watch_item": "These results concern a single diffusion benchmark with CPU-simulated circuits and do not establish runtime performance on quantum hardware.",
-      "hashtags": [
-        "#QuantumMachineLearning",
-        "#PhysicsInformedNeuralNetworks",
-        "#ScientificMachineLearning",
-        "#PerformanceBenchmarking",
-        "#QuantumSimulation"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-25-arxiv-fewer_parameters_longer_runtimes_the_wall_clock_cost_of_hybrid_quantum_physics_informed_ne",
-      "paper_title": "Fewer Parameters, Longer Runtimes: The Wall-Clock Cost of Hybrid Quantum Physics-Informed Neural Networks",
-      "paper_date": "2026-11-25",
-      "paper_category": "Quantum Machine Learning",
-      "generated_at": "2026-11-27T19:21:15",
+      "generated_at": "2026-11-28T17:57:40",
       "generator": "openai"
     }
   },
@@ -458,15 +351,15 @@
     ],
     "score": 73,
     "infographic": {
-      "key_insight": "Using higher-dimensional quantum units called qudits can increase information capacity per carrier and naturally encode high-dimensional systems for quantum simulation.",
-      "engineering_relevance": "Qudits offer a route to extracting more processing capability from a fixed number of physical carriers, provided their additional levels can be reliably controlled and measured.",
+      "key_insight": "Qudits use more than two quantum levels to encode more information per carrier and naturally represent high-dimensional systems.",
+      "engineering_relevance": "High-fidelity qudit control could expand quantum processing capacity on fixed-size hardware across multiple physical platforms.",
       "method": [
-        "Review experimental progress in qudit preparation, control, and measurement across five hardware platforms.",
-        "Survey early demonstrations of qudit-based simulation, computation, and error suppression.",
-        "Outline challenges and future directions for scalable qudit processing."
+        "Review experimental progress in qudit preparation, control, and measurement.",
+        "Survey trapped ions, superconducting circuits, nuclear spins, photonics, and neutral atoms.",
+        "Highlight early quantum simulation, computation, and error-suppression demonstrations."
       ],
-      "evidence_signal": "The abstract reports high-fidelity experimental progress and early application demonstrations, but provides no numerical benchmarks or comparative performance data.",
-      "watch_item": "Higher information capacity does not eliminate decoherence or the need for fault tolerance, and scalable multilevel control remains a challenge.",
+      "evidence_signal": "The abstract reports experimental progress and early demonstrations but provides no numerical fidelity benchmarks or comparative performance results.",
+      "watch_item": "Scalable qudit processing remains challenging, and higher-dimensional encoding does not eliminate decoherence or the long-term need for fault tolerance.",
       "hashtags": [
         "#Qudits",
         "#QuantumComputing",
@@ -480,21 +373,21 @@
       "paper_title": "Quditology: harnessing many levels for quantum information processing",
       "paper_date": "2026-11-24",
       "paper_category": "Quantum Hardware",
-      "generated_at": "2026-11-27T19:21:17",
+      "generated_at": "2026-11-28T17:57:42",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-11-24-arxiv-thermal_state_preparation_with_shallow_quantum_circuits",
-    "arxiv_id": "2611.32388v1",
-    "date": "2026-11-24",
-    "title": "Thermal state preparation with shallow quantum circuits",
-    "authors": "Cenk Tüysüz, Simon Deconihout, Enrico Rinaldi, Michele Grossi",
-    "abstract": "Preparing thermal states on noisy quantum hardware requires circuits that remain shallow at low temperatures. Even when accurate classical state representations are available, compiling them into suitable circuits can be costly. We introduce PP-VarQITE, combining Pauli propagation with variational quantum imaginary-time evolution to determine circuit parameters entirely classically, with target temperatures encoded in the angles of a fixed circuit architecture. In numerical studies of Ising and frustrated Heisenberg models, we recover low-temperature energies and correlations using up to 100 qubits. Across the frustrated chain and two-dimensional lattice, our circuits are approximately two to ten times shallower than the lowest-depth circuits from sequential tensor-network compilation. These shallow circuits enable us to prepare a 48-site frustrated chain and a $7\\times7$ Ising lattice using 96 and 98 qubits on the Quantinuum Helios trapped-ion quantum processor. We reproduce the development of dimer order and lattice-wide correlations from high to low temperatures, with the lattice circuits requiring at most 42 two-qubit layers. Through classical circuit design, we demonstrate low-temperature state preparation at circuit sizes beyond the practical reach of statevector simulation.",
-    "category": "Quantum Hardware",
+    "id": "2026-11-25-arxiv-search_for_gradient_search_based_restarts_for_optimisation_in_structured_flat_landscapes_o",
+    "arxiv_id": "2611.34291v1",
+    "date": "2026-11-25",
+    "title": "Search-for-Gradient: Search-Based Restarts for Optimisation in Structured Flat Landscapes of Variational Quantum Algorithms",
+    "authors": "Subham Das, Bikash K. Behera, Andrés Camilo Granda Arango, Giuseppe Sergioli, Roberto Giuntini",
+    "abstract": "Variational Quantum Algorithms (VQAs) are a promising class of hybrid quantum-classical algorithms that involve parameterised quantum circuits and classical optimisation. VQAs have found applications in simulation, optimisation, and machine learning. However, their scalability is hindered by flat landscapes-regions in the parameter space where gradients vanish exponentially small. In such regimes, gradient-based optimisation methods fail because parameter updates become ineffective in the absence of informative gradients. In this work, we propose a search-based restart framework to escape flat regions in structured flat landscapes, in which small trainable regions exist within a large flat landscape. This framework approaches the plateau escape as a search problem and locates trainable regions. The optimiser's parameters stop updating when the gradients vanish, and the method then searches over-sampled points to identify landscapes with nonzero gradients. We provide theoretical estimates of the number of jumps and the probability of escape from flat landscapes. This restarts the local optimisation process and avoids stagnation. We tested this framework on synthetic functions that mimic structured flat landscapes and a real quantum circuit cost landscape. Theoretical analysis and experimental results demonstrate that Search-for-Gradient improves optimisation performance in structured flat landscapes. The proposed framework assumes the existence of a trainable region with nonzero measure and will not work if it has zero measure. Our framework can be integrated with existing VQAs to improve trainability and robustness.",
+    "category": "Quantum Algorithms",
     "source": "arXiv",
-    "published": "2026-11-24T10:52:54Z",
-    "updated": "2026-11-24T10:52:54Z",
+    "published": "2026-11-25T12:43:48Z",
+    "updated": "2026-11-25T12:43:48Z",
     "primary_category": "quant-ph",
     "categories": [
       "quant-ph"
@@ -502,146 +395,92 @@
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2611.32388v1"
+        "url": "https://arxiv.org/abs/2611.34291v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2611.32388v1"
+        "url": "https://arxiv.org/pdf/2611.34291v1"
       }
     ],
     "score": 72,
     "infographic": {
-      "key_insight": "PP-VarQITE determines thermal-state circuit parameters entirely classically, encoding temperature in the angles of a fixed, shallow quantum circuit.",
-      "engineering_relevance": "Shallower circuits reduce quantum hardware execution demands and enable low-temperature state preparation beyond the practical reach of statevector simulation.",
+      "key_insight": "Search-for-Gradient restarts stalled optimisation by searching for trainable regions within structured flat landscapes of variational quantum algorithms.",
+      "engineering_relevance": "The framework can complement existing VQA optimisers by helping them resume useful parameter updates after gradients vanish.",
       "method": [
-        "Combine Pauli propagation with variational quantum imaginary-time evolution.",
-        "Compute circuit parameters classically for different target temperatures.",
-        "Execute fixed-architecture circuits on trapped-ion quantum hardware."
+        "Detect stagnation when gradients vanish.",
+        "Search sampled parameter points for nonzero gradients.",
+        "Restart local optimisation in a trainable region."
       ],
-      "evidence_signal": "Numerical studies reached 100 qubits with circuits approximately 2–10× shallower than the lowest-depth sequential tensor-network compilations; Helios experiments used 96 and 98 qubits, with the lattice circuits requiring at most 42 two-qubit layers.",
-      "watch_item": "The reported benchmarks do not establish classical parameter-computation costs or accuracy for arbitrary models and lower temperatures.",
+      "evidence_signal": "The abstract reports theoretical escape-probability and jump-count estimates, plus improved optimisation on synthetic landscapes and a quantum-circuit cost landscape.",
+      "watch_item": "Success requires a trainable region of nonzero measure; the framework cannot escape to a zero-measure trainable region.",
       "hashtags": [
         "#QuantumComputing",
-        "#ThermalStatePreparation",
-        "#ShallowCircuits",
-        "#QuantumSimulation",
-        "#TrappedIons"
+        "#VariationalQuantumAlgorithms",
+        "#QuantumOptimisation",
+        "#BarrenPlateaus",
+        "#HybridAlgorithms"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-11-24-arxiv-thermal_state_preparation_with_shallow_quantum_circuits",
-      "paper_title": "Thermal state preparation with shallow quantum circuits",
-      "paper_date": "2026-11-24",
-      "paper_category": "Quantum Hardware",
-      "generated_at": "2026-11-27T19:21:20",
+      "paper_id": "2026-11-25-arxiv-search_for_gradient_search_based_restarts_for_optimisation_in_structured_flat_landscapes_o",
+      "paper_title": "Search-for-Gradient: Search-Based Restarts for Optimisation in Structured Flat Landscapes of Variational Quantum Algorithms",
+      "paper_date": "2026-11-25",
+      "paper_category": "Quantum Algorithms",
+      "generated_at": "2026-11-28T17:57:44",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-11-25-arxiv-the_integrable_lie_trotter_suzuki_decomposition_for_nonlinear_dynamics_efficient_hamiltoni",
-    "arxiv_id": "2611.34768v1",
+    "id": "2026-11-25-arxiv-fewer_parameters_longer_runtimes_the_wall_clock_cost_of_hybrid_quantum_physics_informed_ne",
+    "arxiv_id": "2611.34755v1",
     "date": "2026-11-25",
-    "title": "The integrable Lie-Trotter-Suzuki decomposition for nonlinear dynamics: Efficient Hamiltonian simulation of the Stepanoff flow",
-    "authors": "Ilon Joseph, Ivan Novikau, Michael R. Montgomery, Joanna Slawinska, Dimitrios Giannakis",
-    "abstract": "We propose an efficient unitary numerical time integration strategy for nonlinear dynamical systems: the integrable Lie-Trotter-Suzuki decomposition (I-LTS). First, express the generator as a sum of integrable parts. Second, approximate the full evolution operator using a Lie-Trotter-Suzuki (LTS) decomposition of the desired approximation order in time step. The I-LTS construction ensures that the full evolution operator can be represented as a product of terms that each have an efficient explicit tensor product factorization that can be handled efficiently with tensor network and/or quantum block-encoding methods. Next, we apply this method to an important non-integrable point example of a dynamical system: the Stepanoff flow on the torus. First, we derive an efficient unitary quantum algorithm for simulating the Stepanoff flow that can be thought of as a unitary classical version of a quantum map. Then, we provide a detailed description of the encoding of the two-dimensional system into an efficient quantum circuit, including an efficient block-encoding for all required operators. An efficient Hamiltonian simulation algorithm is constructed using a sequence of alternating quantum Fourier transforms (QFT) and Quantum Signal Processing (QSP) circuits. Finally, the circuit is simulated using a numerical emulator of fault-tolerant quantum computers, and the results are found to be consistent with several alternative classical computational methods. While efficient, the need for Trotterization introduces fundamental complexity in requiring small enough time step for an accurate approximation and solving for the transfer operator requires one to confront the linear scaling of the advection operator with grid size.",
-    "category": "Quantum Simulation",
+    "title": "Fewer Parameters, Longer Runtimes: The Wall-Clock Cost of Hybrid Quantum Physics-Informed Neural Networks",
+    "authors": "Leyan Lyu, Shabnam Jabeen",
+    "abstract": "While hybrid quantum-classical physics-informed neural networks (QCPINNs) are often described as efficient because they have fewer trainable parameters than classical PINNs, parameter count does not measure wall-clock cost. To examine this gap on a one-dimensional seawater temperature diffusion benchmark, with the quantum circuits simulated on a CPU, we time the four cumulative stages a PINN needs (the forward pass, the first- and second-order input gradients, and the PDE-loss parameter gradient) for a classical PINN, four hybrid configurations that differ in qubit count and circuit depth, and size-matched classical controls that share the hybrids' classical layers. We find that the hybrids are 14-56x slower than the classical PINN for the forward pass and 10-97x slower for the PDE-loss parameter gradient, and even against the size-matched controls, they remain 9-85x slower. Further, over the tested ranges, runtime increased approximately exponentially with qubit count, approximately linearly with circuit depth, and sub-linearly with batch size, while for the circuit-only forward pass, a second simulator backend was 10-165x slower under the same calling pattern. Although the hybrids have 38-44% fewer parameters than the classical PINN, this reduction comes from their smaller classical layers, as the quantum circuit accounts for at most 2.5% of each hybrid's parameters. Yet parameter count failed to predict runtime even among the classical networks, since the size-matched controls, despite having fewer parameters than the classical PINN, run slower than it. Our conclusion is that fewer parameters did not mean lower cost: every hybrid took at least ten times longer than the classical PINN at every stage, and the gap grew quickly with the number of qubits.",
+    "category": "Quantum Machine Learning",
     "source": "arXiv",
-    "published": "2026-11-25T17:34:18Z",
-    "updated": "2026-11-25T17:34:18Z",
+    "published": "2026-11-25T17:26:46Z",
+    "updated": "2026-11-25T17:26:46Z",
     "primary_category": "quant-ph",
     "categories": [
       "quant-ph",
-      "math-ph",
-      "math.DS"
+      "physics.comp-ph"
     ],
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2611.34768v1"
+        "url": "https://arxiv.org/abs/2611.34755v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2611.34768v1"
-      }
-    ],
-    "score": 71,
-    "infographic": {
-      "key_insight": "Integrable Lie-Trotter-Suzuki decomposition enables efficient unitary simulation of nonlinear dynamics by splitting the evolution generator into integrable parts.",
-      "engineering_relevance": "The approach provides a structured route to implementing nonlinear dynamical simulations with tensor networks or quantum block-encoding methods.",
-      "method": [
-        "Split the generator into integrable components with explicit tensor-product factorizations.",
-        "Approximate evolution using a Lie-Trotter-Suzuki product formula of the desired order.",
-        "Encode the Stepanoff flow on a torus using alternating quantum Fourier transform and quantum signal processing circuits."
-      ],
-      "evidence_signal": "Fault-tolerant quantum circuit emulation produced results consistent with several alternative classical computational methods; the abstract reports no quantitative accuracy or speedup.",
-      "watch_item": "Accuracy requires sufficiently small Trotter steps, while the advection operator scales linearly with grid size, constraining simulation cost.",
-      "hashtags": [
-        "#QuantumSimulation",
-        "#HamiltonianSimulation",
-        "#NonlinearDynamics",
-        "#QuantumAlgorithms",
-        "#Trotterization"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-25-arxiv-the_integrable_lie_trotter_suzuki_decomposition_for_nonlinear_dynamics_efficient_hamiltoni",
-      "paper_title": "The integrable Lie-Trotter-Suzuki decomposition for nonlinear dynamics: Efficient Hamiltonian simulation of the Stepanoff flow",
-      "paper_date": "2026-11-25",
-      "paper_category": "Quantum Simulation",
-      "generated_at": "2026-11-27T19:21:22",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-11-24-arxiv-a_machine_learning_architecture_for_scaling_of_holographic_quantum_circuits",
-    "arxiv_id": "2611.31867v1",
-    "date": "2026-11-24",
-    "title": "A machine learning architecture for scaling of holographic quantum circuits",
-    "authors": "Cliff Sun, Michael L. Wall",
-    "abstract": "We describe an architecture and workflow for learning and generalizing the syntax and parameters of holographic quantum circuits (HQCs), which are natural quantum circuit analogs of classical tensor networks. An HQC uses mid-circuit measurements and resets on a small subset of \"physical\" qubits whose measurement outcomes become correlated through coupling with a register of persistent \"ancilla\" qubits, analogous to the physical and bond indices of a tensor network. Hence, an HQC with fixed qubit resources can efficiently generate samples from a large quantum state, and adding qubits to the HQC ansatz has the effect of exponentially increasing the effective bond dimension. Our machine learning approach provides mechanisms for harnessing both features of HQCs by extrapolating the syntax (e.g., a sequence of gates, measurements, and resets) and parameters (e.g., the angles appearing in single-qubit rotations) from a dataset of HQCs to longer or more expressive HQCs. We demonstrate the methodology and its performance on an analytically solvable dataset formed by a vector-valued generalization of the W-state. Finally, we provide an outlook for usage of the methodology for scaling the effective bond dimensions of HQCs in quantum simulation.",
-    "category": "Quantum Machine Learning",
-    "source": "arXiv",
-    "published": "2026-11-24T03:18:06Z",
-    "updated": "2026-11-24T03:18:06Z",
-    "primary_category": "quant-ph",
-    "categories": [
-      "quant-ph"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2611.31867v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2611.31867v1"
+        "url": "https://arxiv.org/pdf/2611.34755v1"
       }
     ],
     "score": 70,
     "infographic": {
-      "key_insight": "A machine learning architecture learns holographic quantum circuit syntax and parameters to extrapolate toward longer or more expressive circuits.",
-      "engineering_relevance": "Reusing measured and reset qubits enables sampling from large quantum states with fixed qubit resources, while additional persistent ancillas exponentially increase effective bond dimension.",
+      "key_insight": "CPU-simulated hybrid quantum PINNs used 38–44% fewer parameters but took at least 10× longer than the classical PINN at every measured stage.",
+      "engineering_relevance": "Evaluate quantum–classical models using end-to-end wall-clock timings, including higher-order derivatives, rather than parameter counts alone.",
       "method": [
-        "Use physical qubits with mid-circuit measurements and resets, coupled to persistent ancillas.",
-        "Learn gate, measurement, and reset sequences alongside rotation parameters from circuit datasets.",
-        "Extrapolate learned syntax and parameters to scale circuit length or expressivity."
+        "Benchmark a classical PINN, four hybrid configurations, and size-matched classical controls on 1D seawater temperature diffusion.",
+        "Time forward evaluation, first- and second-order input derivatives, and PDE-loss parameter gradients.",
+        "Vary qubit count, circuit depth, and batch size; compare two simulator backends for circuit-only forward evaluation."
       ],
-      "evidence_signal": "The methodology is demonstrated on an analytically solvable dataset based on a vector-valued generalization of the W-state; the abstract reports no quantitative performance metrics.",
-      "watch_item": "Generalization beyond the solvable dataset and robustness to hardware noise remain unestablished in the abstract.",
+      "evidence_signal": "Hybrids were 14–56× slower for forward passes and 10–97× slower for PDE-loss parameter gradients than the classical PINN, with runtime growing approximately exponentially with qubit count over the tested range.",
+      "watch_item": "Results concern CPU-simulated circuits on one benchmark and do not establish runtime performance on quantum hardware.",
       "hashtags": [
         "#QuantumMachineLearning",
-        "#HolographicQuantumCircuits",
-        "#TensorNetworks",
-        "#QuantumSimulation",
-        "#CircuitLearning"
+        "#PhysicsInformedNeuralNetworks",
+        "#HybridQuantumComputing",
+        "#ScientificMachineLearning",
+        "#PerformanceBenchmarking"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-11-24-arxiv-a_machine_learning_architecture_for_scaling_of_holographic_quantum_circuits",
-      "paper_title": "A machine learning architecture for scaling of holographic quantum circuits",
-      "paper_date": "2026-11-24",
+      "paper_id": "2026-11-25-arxiv-fewer_parameters_longer_runtimes_the_wall_clock_cost_of_hybrid_quantum_physics_informed_ne",
+      "paper_title": "Fewer Parameters, Longer Runtimes: The Wall-Clock Cost of Hybrid Quantum Physics-Informed Neural Networks",
+      "paper_date": "2026-11-25",
       "paper_category": "Quantum Machine Learning",
-      "generated_at": "2026-11-27T19:21:25",
+      "generated_at": "2026-11-28T17:57:46",
       "generator": "openai"
     }
   },
@@ -672,19 +511,19 @@
     ],
     "score": 69,
     "infographic": {
-      "key_insight": "A loss-aware CNN decoder turns qubit-loss information into substantially improved error correction, including for a high-rate qLDPC code.",
-      "engineering_relevance": "Fast loss simulation and neural decoding offer a practical route to evaluating error correction for quantum hardware with detectable qubit loss.",
+      "key_insight": "A loss-aware CNN decoder exploits qubit-loss information to improve quantum error correction, extending loss-tolerant decoding to high-rate qLDPC codes.",
+      "engineering_relevance": "Fast loss simulation and low-latency neural decoding could reduce fault-tolerance overhead in quantum hardware with loss-resolving reset measurements.",
       "method": [
-        "Train loss-aware CNN decoders using the new slim sampler for circuits with Pauli noise and qubit loss.",
-        "Benchmark surface-code decoding against computationally expensive most-likely error decoders.",
-        "Evaluate a walking syndrome-extraction circuit for the [[144,12,12]] bivariate bicycle (Gross) code."
+        "Use the slim sampler to generate training data with Pauli noise and qubit loss.",
+        "Train a loss-aware convolutional neural-network decoder.",
+        "Evaluate surface codes and a walking syndrome-extraction circuit for the [[144,12,12]] Gross code."
       ],
-      "evidence_signal": "In simulations, surface-code accuracy matches most-likely error decoding at much lower latency; for the Gross code at physical error rates below 1%, pure loss yields over 1,000× lower logical error rates than pure Pauli noise at the same rate.",
-      "watch_item": "The largest reported gain compares idealized pure-noise models; hardware benefits will depend on mixed noise and reliable loss-resolving measurements.",
+      "evidence_signal": "In simulation, the CNN matches computationally expensive MLE decoder accuracy on the surface code at much lower latency; for the Gross code at physical error rates below 1%, pure loss yields over 1,000-fold lower logical error rates than pure Pauli noise.",
+      "watch_item": "The headline Gross-code improvement compares pure-noise models; practical gains require validation under mixed hardware noise and imperfect loss detection.",
       "hashtags": [
         "#QuantumErrorCorrection",
+        "#NeuralDecoding",
         "#QubitLoss",
-        "#NeuralDecoders",
         "#QLDPC",
         "#QuantumHardware"
       ],
@@ -694,7 +533,168 @@
       "paper_title": "Neural Network Decoders For Qubit Loss",
       "paper_date": "2026-11-25",
       "paper_category": "Quantum Hardware",
-      "generated_at": "2026-11-27T19:21:28",
+      "generated_at": "2026-11-28T17:57:48",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-11-24-arxiv-thermal_state_preparation_with_shallow_quantum_circuits",
+    "arxiv_id": "2611.32388v1",
+    "date": "2026-11-24",
+    "title": "Thermal state preparation with shallow quantum circuits",
+    "authors": "Cenk Tüysüz, Simon Deconihout, Enrico Rinaldi, Michele Grossi",
+    "abstract": "Preparing thermal states on noisy quantum hardware requires circuits that remain shallow at low temperatures. Even when accurate classical state representations are available, compiling them into suitable circuits can be costly. We introduce PP-VarQITE, combining Pauli propagation with variational quantum imaginary-time evolution to determine circuit parameters entirely classically, with target temperatures encoded in the angles of a fixed circuit architecture. In numerical studies of Ising and frustrated Heisenberg models, we recover low-temperature energies and correlations using up to 100 qubits. Across the frustrated chain and two-dimensional lattice, our circuits are approximately two to ten times shallower than the lowest-depth circuits from sequential tensor-network compilation. These shallow circuits enable us to prepare a 48-site frustrated chain and a $7\\times7$ Ising lattice using 96 and 98 qubits on the Quantinuum Helios trapped-ion quantum processor. We reproduce the development of dimer order and lattice-wide correlations from high to low temperatures, with the lattice circuits requiring at most 42 two-qubit layers. Through classical circuit design, we demonstrate low-temperature state preparation at circuit sizes beyond the practical reach of statevector simulation.",
+    "category": "Quantum Hardware",
+    "source": "arXiv",
+    "published": "2026-11-24T10:52:54Z",
+    "updated": "2026-11-24T10:52:54Z",
+    "primary_category": "quant-ph",
+    "categories": [
+      "quant-ph"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2611.32388v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2611.32388v1"
+      }
+    ],
+    "score": 67,
+    "infographic": {
+      "key_insight": "PP-VarQITE determines thermal-state circuit parameters entirely classically, encoding temperature in the angles of a fixed, shallow circuit architecture.",
+      "engineering_relevance": "Shallower thermal-state preparation reduces quantum hardware depth requirements and enables low-temperature experiments beyond practical statevector simulation.",
+      "method": [
+        "Combine Pauli propagation with variational quantum imaginary-time evolution.",
+        "Compute circuit parameters classically for target temperatures.",
+        "Prepare thermal states using a fixed circuit architecture."
+      ],
+      "evidence_signal": "Numerical studies reached 100 qubits with circuits approximately 2–10× shallower than the lowest-depth sequential tensor-network compilation baselines; Helios experiments used 96 and 98 qubits, with the Ising lattice requiring at most 42 two-qubit layers.",
+      "watch_item": "The abstract demonstrates selected spin models; classical parameter-computation costs and robustness on other models remain important scaling questions.",
+      "hashtags": [
+        "#QuantumComputing",
+        "#ThermalStates",
+        "#ShallowCircuits",
+        "#QuantumSimulation",
+        "#TrappedIons"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-11-24-arxiv-thermal_state_preparation_with_shallow_quantum_circuits",
+      "paper_title": "Thermal state preparation with shallow quantum circuits",
+      "paper_date": "2026-11-24",
+      "paper_category": "Quantum Hardware",
+      "generated_at": "2026-11-28T17:57:51",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-11-25-arxiv-the_integrable_lie_trotter_suzuki_decomposition_for_nonlinear_dynamics_efficient_hamiltoni",
+    "arxiv_id": "2611.34768v1",
+    "date": "2026-11-25",
+    "title": "The integrable Lie-Trotter-Suzuki decomposition for nonlinear dynamics: Efficient Hamiltonian simulation of the Stepanoff flow",
+    "authors": "Ilon Joseph, Ivan Novikau, Michael R. Montgomery, Joanna Slawinska, Dimitrios Giannakis",
+    "abstract": "We propose an efficient unitary numerical time integration strategy for nonlinear dynamical systems: the integrable Lie-Trotter-Suzuki decomposition (I-LTS). First, express the generator as a sum of integrable parts. Second, approximate the full evolution operator using a Lie-Trotter-Suzuki (LTS) decomposition of the desired approximation order in time step. The I-LTS construction ensures that the full evolution operator can be represented as a product of terms that each have an efficient explicit tensor product factorization that can be handled efficiently with tensor network and/or quantum block-encoding methods. Next, we apply this method to an important non-integrable point example of a dynamical system: the Stepanoff flow on the torus. First, we derive an efficient unitary quantum algorithm for simulating the Stepanoff flow that can be thought of as a unitary classical version of a quantum map. Then, we provide a detailed description of the encoding of the two-dimensional system into an efficient quantum circuit, including an efficient block-encoding for all required operators. An efficient Hamiltonian simulation algorithm is constructed using a sequence of alternating quantum Fourier transforms (QFT) and Quantum Signal Processing (QSP) circuits. Finally, the circuit is simulated using a numerical emulator of fault-tolerant quantum computers, and the results are found to be consistent with several alternative classical computational methods. While efficient, the need for Trotterization introduces fundamental complexity in requiring small enough time step for an accurate approximation and solving for the transfer operator requires one to confront the linear scaling of the advection operator with grid size.",
+    "category": "Quantum Simulation",
+    "source": "arXiv",
+    "published": "2026-11-25T17:34:18Z",
+    "updated": "2026-11-25T17:34:18Z",
+    "primary_category": "quant-ph",
+    "categories": [
+      "quant-ph",
+      "math-ph",
+      "math.DS"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2611.34768v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2611.34768v1"
+      }
+    ],
+    "score": 66,
+    "infographic": {
+      "key_insight": "Integrable Lie–Trotter–Suzuki decomposition enables efficient unitary simulation of nonlinear dynamics by splitting evolution into integrable, explicitly factorized steps.",
+      "engineering_relevance": "The approach provides a structured route to tensor-network and quantum-circuit implementations of nonlinear dynamical systems, demonstrated for Stepanoff flow on a torus.",
+      "method": [
+        "Split the evolution generator into integrable parts and apply a chosen-order Lie–Trotter–Suzuki approximation.",
+        "Encode the two-dimensional Stepanoff system with efficient operator block-encodings.",
+        "Implement Hamiltonian evolution through alternating quantum Fourier transform and quantum signal processing circuits."
+      ],
+      "evidence_signal": "Fault-tolerant quantum-computer emulation produced results consistent with several alternative classical computational methods.",
+      "watch_item": "Accuracy requires sufficiently small Trotter time steps, while the advection operator scales linearly with grid size; no hardware advantage is demonstrated in the abstract.",
+      "hashtags": [
+        "#QuantumSimulation",
+        "#NonlinearDynamics",
+        "#HamiltonianSimulation",
+        "#QuantumAlgorithms",
+        "#ComputationalScience"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-11-25-arxiv-the_integrable_lie_trotter_suzuki_decomposition_for_nonlinear_dynamics_efficient_hamiltoni",
+      "paper_title": "The integrable Lie-Trotter-Suzuki decomposition for nonlinear dynamics: Efficient Hamiltonian simulation of the Stepanoff flow",
+      "paper_date": "2026-11-25",
+      "paper_category": "Quantum Simulation",
+      "generated_at": "2026-11-28T17:57:53",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-11-24-arxiv-a_machine_learning_architecture_for_scaling_of_holographic_quantum_circuits",
+    "arxiv_id": "2611.31867v1",
+    "date": "2026-11-24",
+    "title": "A machine learning architecture for scaling of holographic quantum circuits",
+    "authors": "Cliff Sun, Michael L. Wall",
+    "abstract": "We describe an architecture and workflow for learning and generalizing the syntax and parameters of holographic quantum circuits (HQCs), which are natural quantum circuit analogs of classical tensor networks. An HQC uses mid-circuit measurements and resets on a small subset of \"physical\" qubits whose measurement outcomes become correlated through coupling with a register of persistent \"ancilla\" qubits, analogous to the physical and bond indices of a tensor network. Hence, an HQC with fixed qubit resources can efficiently generate samples from a large quantum state, and adding qubits to the HQC ansatz has the effect of exponentially increasing the effective bond dimension. Our machine learning approach provides mechanisms for harnessing both features of HQCs by extrapolating the syntax (e.g., a sequence of gates, measurements, and resets) and parameters (e.g., the angles appearing in single-qubit rotations) from a dataset of HQCs to longer or more expressive HQCs. We demonstrate the methodology and its performance on an analytically solvable dataset formed by a vector-valued generalization of the W-state. Finally, we provide an outlook for usage of the methodology for scaling the effective bond dimensions of HQCs in quantum simulation.",
+    "category": "Quantum Machine Learning",
+    "source": "arXiv",
+    "published": "2026-11-24T03:18:06Z",
+    "updated": "2026-11-24T03:18:06Z",
+    "primary_category": "quant-ph",
+    "categories": [
+      "quant-ph"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2611.31867v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2611.31867v1"
+      }
+    ],
+    "score": 65,
+    "infographic": {
+      "key_insight": "A machine learning architecture learns holographic quantum circuit syntax and parameters to extrapolate toward longer or more expressive circuits.",
+      "engineering_relevance": "Reusing measured and reset physical qubits enables sampling from large quantum states with fixed qubit resources, while adding ancilla qubits exponentially increases the effective bond dimension.",
+      "method": [
+        "Couple reusable physical qubits to persistent ancilla qubits to build correlations across measurement outcomes.",
+        "Learn gate, measurement, and reset sequences alongside rotation parameters from a circuit dataset.",
+        "Extrapolate learned syntax and parameters to longer or more expressive holographic circuits."
+      ],
+      "evidence_signal": "The methodology is demonstrated on an analytically solvable dataset based on a vector-valued generalization of the W-state; the abstract reports no quantitative performance metrics.",
+      "watch_item": "Generalization beyond the solvable dataset and robustness to hardware measurement and reset errors remain unestablished in the abstract.",
+      "hashtags": [
+        "#QuantumMachineLearning",
+        "#HolographicQuantumCircuits",
+        "#TensorNetworks",
+        "#QuantumSimulation",
+        "#CircuitScaling"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-11-24-arxiv-a_machine_learning_architecture_for_scaling_of_holographic_quantum_circuits",
+      "paper_title": "A machine learning architecture for scaling of holographic quantum circuits",
+      "paper_date": "2026-11-24",
+      "paper_category": "Quantum Machine Learning",
+      "generated_at": "2026-11-28T17:57:55",
       "generator": "openai"
     }
   },
@@ -723,22 +723,22 @@
         "url": "https://arxiv.org/pdf/2611.34429v1"
       }
     ],
-    "score": 69,
+    "score": 64,
     "infographic": {
-      "key_insight": "Dirac-3S solves higher-order optimization natively, demonstrating an expressibility and mapping-cost advantage—not superior solution quality.",
-      "engineering_relevance": "Native polynomial support can avoid the auxiliary variables, embedding overhead and two-qubit gate counts required by conventional quantum mappings.",
+      "key_insight": "Dirac-3S natively handles higher-order optimization without quadratization or circuit compilation, demonstrating an expressibility and mapping-cost advantage—not superior solution quality.",
+      "engineering_relevance": "Native support for degree-five polynomials and all-to-all coupling can avoid prohibitive qubit and gate overheads when encoding dense industrial optimization problems.",
       "method": [
-        "Formulated four industrial use cases as six cubic and quartic optimization instances.",
-        "Ran 30 samples per instance on the hybrid photonic-electronic Dirac-3S system.",
-        "Compared results with reference objectives and estimated mapping costs for annealers and gate-based processors."
+        "Formulate four industrial use cases as six cubic and quartic instances.",
+        "Run each instance on the hybrid photonic-electronic Dirac-3S system with 30 samples.",
+        "Compare solutions with certified optima or classical best-known values and estimate conventional quantum mapping costs."
       ],
-      "evidence_signal": "All six instances yielded feasible, distinct solutions; the best portfolio result was within 0.32% of its reference, while the best budget result was 15% above its reference.",
-      "watch_item": "No sample reached its reference; classical solvers reached references within minutes, and larger-scale time-to-solution advantage remains unproven.",
+      "evidence_signal": "All six instances yielded feasible, distinct solutions; the best portfolio result was within 0.32% of its reference, while estimated conventional mappings for dense instances required over 100,000 physical qubits or over one million two-qubit gates per phase-separation layer.",
+      "watch_item": "No sample reached its reference, classical methods achieved comparable or better results, and a time-to-solution advantage at larger scales remains unproven.",
       "hashtags": [
         "#QuantumComputing",
         "#HigherOrderOptimization",
-        "#EntropyComputing",
         "#QuantumHardware",
+        "#PhotonicComputing",
         "#ComputationalEngineering"
       ],
       "model": "gpt-6.1-sol",
@@ -747,7 +747,7 @@
       "paper_title": "Native higher-order optimization with entropy quantum computing",
       "paper_date": "2026-11-25",
       "paper_category": "Quantum Hardware",
-      "generated_at": "2026-11-27T19:21:30",
+      "generated_at": "2026-11-28T17:57:57",
       "generator": "openai"
     }
   },
@@ -776,23 +776,23 @@
         "url": "https://arxiv.org/pdf/2611.33942v1"
       }
     ],
-    "score": 69,
+    "score": 64,
     "infographic": {
-      "key_insight": "On Moscow Exchange equities, quantum-specific features offered no out-of-sample return-ranking advantage over classical controls, while matrix-form QCML behaved like a classical smoothing kernel.",
-      "engineering_relevance": "Benchmark quantum-inspired financial models against capacity-matched classical controls and normalize feature magnitudes before attributing gains to quantum structure.",
+      "key_insight": "On the tested equity data, QCML behaved like a classical smoothing kernel, with no return-ranking benefit from complex phases, noncommutativity, or circuit entanglement.",
+      "engineering_relevance": "Capacity-matched classical baselines and norm-controlled spectral tests help engineers distinguish quantum-specific gains from regularization and feature-scale effects.",
       "method": [
-        "Progressively removed complex phases and noncommutativity through capacity-matched operator swaps.",
-        "Audited spectral crisis indicators against radial-norm nulls and untrained random matrices.",
-        "Compared variational circuits and classical controls under trading costs and short-selling bans."
+        "Progressively remove complex phases and noncommutativity through capacity-matched operator swaps.",
+        "Audit spectral indicators against feature-norm null hypotheses and untrained random matrices.",
+        "Compare QCML and variational quantum circuits with classical controls under realistic trading constraints."
       ],
-      "evidence_signal": "Using Moscow Exchange daily equities from 2020–2025 with causally lagged macro news, out-of-sample tests found no advantage from phases, noncommutativity, or entanglement; magnitude normalization pushed spectral-gap crisis detection below chance.",
-      "watch_item": "Results are specific to this noisy equity setting, and reported economic performance did not pass multiple-testing thresholds.",
+      "evidence_signal": "Out-of-sample tests on Moscow Exchange data from 2020–2025 with causally lagged macro news found no quantum-specific ranking gains, while feature normalization pushed spectral-gap crisis detection below chance.",
+      "watch_item": "Findings concern one noisy equity market and tested model families; forecast stabilization did not translate into gains that passed economic multiple-testing thresholds.",
       "hashtags": [
         "#QuantumMachineLearning",
-        "#QuantumCognition",
+        "#QuantumInspiredAI",
         "#ComputationalFinance",
-        "#ClassicalBaselines",
-        "#SpectralAnalysis"
+        "#SpectralAnalysis",
+        "#ModelValidation"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -800,7 +800,7 @@
       "paper_title": "Empirical De-Quantization and Norm-Controlled Spectral Audit of Quantum Cognition Machine Learning in an Emerging Equity Market",
       "paper_date": "2026-11-25",
       "paper_category": "Quantum Machine Learning",
-      "generated_at": "2026-11-27T19:21:33",
+      "generated_at": "2026-11-28T17:58:00",
       "generator": "openai"
     }
   },
@@ -829,17 +829,17 @@
         "url": "https://arxiv.org/pdf/2611.33665v1"
       }
     ],
-    "score": 69,
+    "score": 64,
     "infographic": {
-      "key_insight": "Amatlas maps Union-Find surface-code decoding onto a 2D processing-element array without a central controller or array-wide stage synchronization.",
-      "engineering_relevance": "Local neighbor links and per-stabilizer memory make the architecture better suited to planar hardware than a 3D processing-element array.",
+      "key_insight": "Amatlas maps Union-Find surface-code decoding onto a 2D processing-element array that operates without a central controller or array-wide stage synchronization.",
+      "engineering_relevance": "Local links and per-element memory provide a planar hardware architecture for real-time quantum error correction, with the clock as the only global array signal.",
       "method": [
         "Assign one processing element to each stabilizer on the 2D qubit lattice.",
-        "Store measurement-round states in each element’s local memory.",
-        "Advance every element each clock cycle, with the clock as the only global signal."
+        "Store states from all measurement rounds in each element’s local memory.",
+        "Advance every element each clock cycle using only adjacent-element links."
       ],
       "evidence_signal": "Under circuit-level noise, the RTL implementation fits a VCU129 FPGA at code distance 25 and averages 462 ns per round at 0.1% physical error, with a 0.72% threshold versus 0.78% reported for Union-Find under the same noise model.",
-      "watch_item": "Scaling beyond distance 25 remains un demonstrated here, and average latency alone does not establish worst-case real-time performance.",
+      "watch_item": "Scaling beyond distance 25 remains to be demonstrated, particularly as storing measurement-round states increases local memory requirements.",
       "hashtags": [
         "#QuantumErrorCorrection",
         "#SurfaceCode",
@@ -853,7 +853,62 @@
       "paper_title": "Amatlas: A 2D Array Architecture for Union-Find Decoding Without Global Coordination",
       "paper_date": "2026-11-25",
       "paper_category": "Quantum Error Correction",
-      "generated_at": "2026-11-27T19:21:35",
+      "generated_at": "2026-11-28T17:58:02",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-11-24-arxiv-prospects_and_limitations_of_adaptive_variational_quantum_algorithms_for_lattice_field_the",
+    "arxiv_id": "2611.33138v1",
+    "date": "2026-11-24",
+    "title": "Prospects and limitations of adaptive variational quantum algorithms for lattice field theories: a case study in 2+1 dimensions",
+    "authors": "Nico Dichter, Andrea Bulgarelli, Lena Funcke, Stefan Kühn",
+    "abstract": "The variational quantum algorithm ADAPT-VQE has previously been used to prepare the vacuum of lattice gauge theories in $1+1D$. In this paper, we study whether it extends to higher dimensions. We identify two general limitations of ADAPT-VQE. First, if the qubit Hamiltonian and the initial state are real, i.e., invariant under qubit-level time-reversal, all real-valued pool operators have vanishing gradients and are never selected. Second, the algorithm can converge to excited eigenstates. We illustrate both limitations, also providing examples from literature, and present a first application of ADAPT-VQE to a lattice field theory in $2+1D$, namely free Wilson fermions, where both obstacles occur. Adding charge conjugation symmetry to the operator pool improves the results, and combining different pools with suitable initial states recovers the ground and first excited states over the full mass range. These findings give practical guidelines for applying ADAPT-VQE to lattice field theories beyond $1+1D$.",
+    "category": "Quantum Algorithms",
+    "source": "arXiv",
+    "published": "2026-11-24T18:55:38Z",
+    "updated": "2026-11-24T18:55:38Z",
+    "primary_category": "hep-lat",
+    "categories": [
+      "hep-lat",
+      "hep-th",
+      "quant-ph"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2611.33138v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2611.33138v1"
+      }
+    ],
+    "score": 64,
+    "infographic": {
+      "key_insight": "ADAPT-VQE can encounter vanishing operator gradients and converge to excited states, but symmetry-informed pools and suitable initial states improve state preparation for free Wilson fermions in 2+1 dimensions.",
+      "engineering_relevance": "Operator-pool symmetry and initial-state selection are critical design choices when extending adaptive variational quantum algorithms to higher-dimensional lattice field theories.",
+      "method": [
+        "Analyze gradient suppression when the qubit Hamiltonian and initial state are real.",
+        "Apply ADAPT-VQE to free Wilson fermions in 2+1 dimensions.",
+        "Incorporate charge-conjugation symmetry and combine different pools with suitable initial states."
+      ],
+      "evidence_signal": "The study exhibits both failure modes and reports recovery of the ground and first excited states across the full mass range studied using different pool–initial-state combinations.",
+      "watch_item": "Results for free Wilson fermions do not establish reliable convergence for interacting lattice gauge theories.",
+      "hashtags": [
+        "#QuantumComputing",
+        "#ADAPTVQE",
+        "#VariationalAlgorithms",
+        "#LatticeFieldTheory",
+        "#QuantumSimulation"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-11-24-arxiv-prospects_and_limitations_of_adaptive_variational_quantum_algorithms_for_lattice_field_the",
+      "paper_title": "Prospects and limitations of adaptive variational quantum algorithms for lattice field theories: a case study in 2+1 dimensions",
+      "paper_date": "2026-11-24",
+      "paper_category": "Quantum Algorithms",
+      "generated_at": "2026-11-28T17:58:04",
       "generator": "openai"
     }
   },
@@ -882,23 +937,23 @@
         "url": "https://arxiv.org/pdf/2611.33461v1"
       }
     ],
-    "score": 68,
+    "score": 63,
     "infographic": {
-      "key_insight": "Conditional thermal states offer a route to improved quantum thermometry and were prepared on few-qubit IonQ hardware across a range of temperatures.",
-      "engineering_relevance": "Preparing these states on gate-based quantum hardware supports practical exploration of precision thermometry and quantum thermodynamics.",
+      "key_insight": "Conditional thermal states offer a route to improved quantum thermometry, and this work demonstrates their preparation on gate-based quantum hardware.",
+      "engineering_relevance": "Preparing these states on cloud-accessible quantum computers supports experimental thermometry and quantum thermodynamics with few-qubit devices.",
       "method": [
-        "Condition thermal states on an accessible measurement pointer basis.",
-        "Prepare few-qubit conditional thermal states on IonQ cloud quantum computers.",
-        "Measure sub-quantum Fisher information using a constant-depth circuit without tomography."
+        "Condition thermal states on an accessible measurement-apparatus pointer basis.",
+        "Prepare few-qubit conditional thermal states on IonQ hardware across a range of temperatures.",
+        "Measure sub-quantum Fisher information using a constant-depth circuit without state tomography."
       ],
-      "evidence_signal": "The abstract reports hardware preparation across multiple temperatures and measurement of a lower bound on quantum Fisher information to evaluate thermometric performance.",
-      "watch_item": "The demonstration is limited to few-qubit systems, and the abstract does not quantify the thermometric advantage or scalability under hardware noise.",
+      "evidence_signal": "The abstract reports hardware preparation across multiple temperatures and measurement of sub-quantum Fisher information to assess the thermometry advantage.",
+      "watch_item": "The demonstration is limited to few-qubit systems, and sub-quantum Fisher information bounds rather than fully determines quantum Fisher information.",
       "hashtags": [
         "#QuantumComputing",
         "#QuantumThermometry",
+        "#ThermalStates",
         "#NISQ",
-        "#QuantumAlgorithms",
-        "#QuantumThermodynamics"
+        "#QuantumAlgorithms"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -906,7 +961,7 @@
       "paper_title": "NISQ Preparation of Conditional Thermal States for Precision Thermometry",
       "paper_date": "2026-11-24",
       "paper_category": "Quantum Algorithms",
-      "generated_at": "2026-11-27T19:21:37",
+      "generated_at": "2026-11-28T17:58:06",
       "generator": "openai"
     }
   },
@@ -936,23 +991,23 @@
         "url": "https://arxiv.org/pdf/2611.33730v1"
       }
     ],
-    "score": 66,
+    "score": 61,
     "infographic": {
-      "key_insight": "A new quantum algorithm lowers the stated TSP time bound from O*(1.7274^n) to O*(1.70961^n) by combining extremal set systems with quantum search and dynamic programming.",
-      "engineering_relevance": "The approach offers a theoretical route to faster exact routing and related combinatorial optimization, though runtime remains exponential.",
+      "key_insight": "The paper improves the quantum time bound for general-weight traveling salesman from O*(1.7274^n) to O*(1.70961^n).",
+      "engineering_relevance": "The result strengthens theoretical quantum approaches to exact route optimization and related problems, while runtime remains exponential.",
       "method": [
+        "Combine the Ambainis et al. quantum framework with extremal set systems.",
         "Split the optimal tour into four consecutive subpaths of unequal sizes.",
-        "Use extremal set systems and dynamic programming to compute subpath optima with small success probability.",
-        "Apply amplitude amplification within the quantum search framework."
+        "Use dynamic programming with small success probability and amplitude amplification."
       ],
-      "evidence_signal": "The abstract reports theoretical runtime and quantum space–time tradeoff improvements, plus matching bounds for related problems, but no empirical benchmarks.",
-      "watch_item": "Practical value depends on quantum resource requirements and overheads not specified in the abstract; O* suppresses polynomial factors.",
+      "evidence_signal": "The abstract reports theoretical runtime and quantum space–time tradeoff improvements, but no empirical benchmarks or hardware evaluation.",
+      "watch_item": "O* notation suppresses polynomial factors, so the improved exponential base alone does not establish a practical quantum advantage.",
       "hashtags": [
         "#QuantumAlgorithms",
-        "#TravelingSalesmanProblem",
+        "#TravelingSalesman",
         "#CombinatorialOptimization",
-        "#DynamicProgramming",
-        "#AmplitudeAmplification"
+        "#AmplitudeAmplification",
+        "#DynamicProgramming"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -960,7 +1015,7 @@
       "paper_title": "Improved Quantum Algorithms for TSP and More",
       "paper_date": "2026-11-25",
       "paper_category": "Quantum Algorithms",
-      "generated_at": "2026-11-27T19:21:40",
+      "generated_at": "2026-11-28T17:58:08",
       "generator": "openai"
     }
   },
@@ -989,23 +1044,23 @@
         "url": "https://arxiv.org/pdf/2611.31514v1"
       }
     ],
-    "score": 66,
+    "score": 61,
     "infographic": {
-      "key_insight": "The Blueprint proposes preparing DOE for fault-tolerant quantum computing deployment beginning in 2028, with scientific utility as the central goal.",
-      "engineering_relevance": "Integrating fault-tolerant quantum computers into national scientific computing infrastructure requires programming expertise, system software, and facility readiness.",
+      "key_insight": "The Blueprint proposes preparing DOE to deploy fault-tolerant quantum computers for scientific use beginning in 2028 and scale capabilities into the 2030s.",
+      "engineering_relevance": "Scientific deployment requires integrating error-corrected quantum hardware with DOE computing facilities, programming tools, and system software.",
       "method": [
-        "Target initial systems with at least 100 logical qubits and 10,000–100,000 hard logical operations per scientific calculation.",
-        "Develop FTQC programming capabilities, system software, and deployment infrastructure.",
-        "Invest in applications, algorithms, and logical architectures to enable larger production-scale systems."
+        "Target first-generation systems with at least 100 logical qubits and 10,000–100,000 hard logical operations per scientific calculation.",
+        "Develop FTQC programming competencies, system software, and facility readiness.",
+        "Invest in applications, algorithms, and logical architectures toward production systems with 1,000–10,000 logical qubits and 1–10 billion hard logical operations."
       ],
-      "evidence_signal": "The abstract cites recent error-corrected logical-operation demonstrations and commercial hardware roadmaps as motivation, but reports no new benchmarks or experimental validation.",
-      "watch_item": "The 2028 deployment goal and subsequent scaling to 1,000–10,000 logical qubits remain roadmap targets, not demonstrated capabilities.",
+      "evidence_signal": "The abstract cites recent demonstrations of error-corrected logical operations and commercial hardware roadmaps, but reports deployment targets rather than new benchmark results.",
+      "watch_item": "The 2028 scientific-utility goal remains contingent on hardware scaling, reliable logical operations, and successful facility and software integration.",
       "hashtags": [
         "#QuantumComputing",
         "#QuantumErrorCorrection",
         "#FaultTolerance",
         "#ScientificComputing",
-        "#QuantumSupercomputing"
+        "#DOE"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -1013,61 +1068,7 @@
       "paper_title": "Blueprint for DOE Quantum Supercomputing",
       "paper_date": "2026-11-23",
       "paper_category": "Quantum Error Correction",
-      "generated_at": "2026-11-27T19:21:42",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-11-25-arxiv-tyxonq_a_workflow_layer_for_quantum_computing_in_chemistry",
-    "arxiv_id": "2611.33883v1",
-    "date": "2026-11-25",
-    "title": "TyxonQ: A Workflow Layer for Quantum Computing in Chemistry",
-    "authors": "Xiaoran Li, Zhi Yin, Zhupeng Han, Zhengquan Pan, Kangyu Zheng",
-    "abstract": "Quantum computational chemistry is often framed around a hybrid quantum solver. In practical applications, however, bottlenecks to adoption also lie in the surrounding multiscale workflow. A molecular problem may combine classical molecular mechanics and dynamics, conventional electronic-structure calculations, and a quantum solver for selected orbitals or embedded fragments. This division of work is particularly relevant when a chemically important electronic subspace is strongly correlated. The size of the electronic Hilbert space and the qubit, noise, and circuit-depth constraints of noisy intermediate-scale quantum (NISQ) devices make active-space and embedding choices central to a feasible quantum calculation. The resulting energies and gradients must remain consistent with the surrounding classical simulation. We present TyxonQ, a workflow layer that connects these levels of treatment rather than addressing only the hybrid quantum algorithm. Four integration interfaces link PySCF-compatible energy/force scanners and embedding, solver adapters, simulator and hardware backends, and classical consumers. The implementation combines QM/MM and fragment embedding with conventional CCSD/FCI fragment solvers, variational and sampling-based quantum methods, and adapters for ASE, i-PI, OpenMM, LAMMPS (through i-PI), and MDI. We describe the contracts and audit coverage, and evaluate correctness, switching cost, reproducibility, and artifact portability on small chemistry workflows, distinguishing executed paths from source-level support. The purpose of TyxonQ is to support incremental integration of quantum calculations into existing computational chemistry workflows, including those used in industry, while retaining appropriate classical treatments elsewhere.",
-    "category": "Quantum Simulation",
-    "source": "arXiv",
-    "published": "2026-11-25T06:58:52Z",
-    "updated": "2026-11-25T06:58:52Z",
-    "primary_category": "physics.chem-ph",
-    "categories": [
-      "physics.chem-ph",
-      "quant-ph"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2611.33883v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2611.33883v1"
-      }
-    ],
-    "score": 65,
-    "infographic": {
-      "key_insight": "TyxonQ connects quantum chemistry solvers to multiscale classical workflows, enabling selected electronic subspaces to receive quantum treatment.",
-      "engineering_relevance": "Its workflow interfaces support incremental quantum integration into existing chemistry simulations while retaining classical methods elsewhere.",
-      "method": [
-        "Connect PySCF-compatible energy/force scanners and embedding, solver adapters, backends, and classical consumers.",
-        "Combine QM/MM and fragment embedding with CCSD/FCI, variational, and sampling-based solvers.",
-        "Provide adapters for ASE, i-PI, OpenMM, LAMMPS through i-PI, and MDI."
-      ],
-      "evidence_signal": "The abstract reports evaluation of correctness, switching cost, reproducibility, and artifact portability on small chemistry workflows, distinguishing executed paths from source-level support.",
-      "watch_item": "Small-workflow evaluations do not establish industrial-scale performance or quantum advantage, and supported interfaces are not necessarily execution-tested.",
-      "hashtags": [
-        "#QuantumComputing",
-        "#ComputationalChemistry",
-        "#MultiscaleModeling",
-        "#QuantumSimulation",
-        "#ScientificWorkflows"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-11-25-arxiv-tyxonq_a_workflow_layer_for_quantum_computing_in_chemistry",
-      "paper_title": "TyxonQ: A Workflow Layer for Quantum Computing in Chemistry",
-      "paper_date": "2026-11-25",
-      "paper_category": "Quantum Simulation",
-      "generated_at": "2026-11-27T19:21:44",
+      "generated_at": "2026-11-28T17:58:10",
       "generator": "openai"
     }
   }

@@ -1,6 +1,6 @@
 # AI quantum computing Progress Public Resources
 
-Generated: 2026-11-27
+Generated: 2026-11-28
 Public site: https://dutoaa.github.io/quantum-computing-progress/
 
 ## 1. LatentRL-QAS: Transfer via Latent Reinforcement Learning for Quantum Architecture Search
@@ -51,23 +51,7 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2611.33590v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-25-arxiv-a_scalable_dense_silicon_qubit_architecture_with_logical_operations_infographic.json
 
-## 7. Search-for-Gradient: Search-Based Restarts for Optimisation in Structured Flat Landscapes of Variational Quantum Algorithms
-
-- Date: 2026-11-25
-- Category: Quantum Algorithms
-- arXiv: https://arxiv.org/abs/2611.34291v1
-- PDF: https://arxiv.org/pdf/2611.34291v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-25-arxiv-search_for_gradient_search_based_restarts_for_optimisation_in_structured_flat_landscapes_o_infographic.json
-
-## 8. Fewer Parameters, Longer Runtimes: The Wall-Clock Cost of Hybrid Quantum Physics-Informed Neural Networks
-
-- Date: 2026-11-25
-- Category: Quantum Machine Learning
-- arXiv: https://arxiv.org/abs/2611.34755v1
-- PDF: https://arxiv.org/pdf/2611.34755v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-25-arxiv-fewer_parameters_longer_runtimes_the_wall_clock_cost_of_hybrid_quantum_physics_informed_ne_infographic.json
-
-## 9. Quditology: harnessing many levels for quantum information processing
+## 7. Quditology: harnessing many levels for quantum information processing
 
 - Date: 2026-11-24
 - Category: Quantum Hardware
@@ -75,7 +59,31 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2611.33299v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-24-arxiv-quditology_harnessing_many_levels_for_quantum_information_processing_infographic.json
 
-## 10. Thermal state preparation with shallow quantum circuits
+## 8. Search-for-Gradient: Search-Based Restarts for Optimisation in Structured Flat Landscapes of Variational Quantum Algorithms
+
+- Date: 2026-11-25
+- Category: Quantum Algorithms
+- arXiv: https://arxiv.org/abs/2611.34291v1
+- PDF: https://arxiv.org/pdf/2611.34291v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-25-arxiv-search_for_gradient_search_based_restarts_for_optimisation_in_structured_flat_landscapes_o_infographic.json
+
+## 9. Fewer Parameters, Longer Runtimes: The Wall-Clock Cost of Hybrid Quantum Physics-Informed Neural Networks
+
+- Date: 2026-11-25
+- Category: Quantum Machine Learning
+- arXiv: https://arxiv.org/abs/2611.34755v1
+- PDF: https://arxiv.org/pdf/2611.34755v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-25-arxiv-fewer_parameters_longer_runtimes_the_wall_clock_cost_of_hybrid_quantum_physics_informed_ne_infographic.json
+
+## 10. Neural Network Decoders For Qubit Loss
+
+- Date: 2026-11-25
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2611.34891v1
+- PDF: https://arxiv.org/pdf/2611.34891v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-25-arxiv-neural_network_decoders_for_qubit_loss_infographic.json
+
+## 11. Thermal state preparation with shallow quantum circuits
 
 - Date: 2026-11-24
 - Category: Quantum Hardware
@@ -83,7 +91,7 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2611.32388v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-24-arxiv-thermal_state_preparation_with_shallow_quantum_circuits_infographic.json
 
-## 11. The integrable Lie-Trotter-Suzuki decomposition for nonlinear dynamics: Efficient Hamiltonian simulation of the Stepanoff flow
+## 12. The integrable Lie-Trotter-Suzuki decomposition for nonlinear dynamics: Efficient Hamiltonian simulation of the Stepanoff flow
 
 - Date: 2026-11-25
 - Category: Quantum Simulation
@@ -91,21 +99,13 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2611.34768v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-25-arxiv-the_integrable_lie_trotter_suzuki_decomposition_for_nonlinear_dynamics_efficient_hamiltoni_infographic.json
 
-## 12. A machine learning architecture for scaling of holographic quantum circuits
+## 13. A machine learning architecture for scaling of holographic quantum circuits
 
 - Date: 2026-11-24
 - Category: Quantum Machine Learning
 - arXiv: https://arxiv.org/abs/2611.31867v1
 - PDF: https://arxiv.org/pdf/2611.31867v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-24-arxiv-a_machine_learning_architecture_for_scaling_of_holographic_quantum_circuits_infographic.json
-
-## 13. Neural Network Decoders For Qubit Loss
-
-- Date: 2026-11-25
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2611.34891v1
-- PDF: https://arxiv.org/pdf/2611.34891v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-25-arxiv-neural_network_decoders_for_qubit_loss_infographic.json
 
 ## 14. Native higher-order optimization with entropy quantum computing
 
@@ -131,7 +131,15 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2611.33665v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-25-arxiv-amatlas_a_2d_array_architecture_for_union_find_decoding_without_global_coordination_infographic.json
 
-## 17. NISQ Preparation of Conditional Thermal States for Precision Thermometry
+## 17. Prospects and limitations of adaptive variational quantum algorithms for lattice field theories: a case study in 2+1 dimensions
+
+- Date: 2026-11-24
+- Category: Quantum Algorithms
+- arXiv: https://arxiv.org/abs/2611.33138v1
+- PDF: https://arxiv.org/pdf/2611.33138v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-24-arxiv-prospects_and_limitations_of_adaptive_variational_quantum_algorithms_for_lattice_field_the_infographic.json
+
+## 18. NISQ Preparation of Conditional Thermal States for Precision Thermometry
 
 - Date: 2026-11-24
 - Category: Quantum Algorithms
@@ -139,7 +147,7 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2611.33461v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-24-arxiv-nisq_preparation_of_conditional_thermal_states_for_precision_thermometry_infographic.json
 
-## 18. Improved Quantum Algorithms for TSP and More
+## 19. Improved Quantum Algorithms for TSP and More
 
 - Date: 2026-11-25
 - Category: Quantum Algorithms
@@ -147,18 +155,10 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2611.33730v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-25-arxiv-improved_quantum_algorithms_for_tsp_and_more_infographic.json
 
-## 19. Blueprint for DOE Quantum Supercomputing
+## 20. Blueprint for DOE Quantum Supercomputing
 
 - Date: 2026-11-23
 - Category: Quantum Error Correction
 - arXiv: https://arxiv.org/abs/2611.31514v1
 - PDF: https://arxiv.org/pdf/2611.31514v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-23-arxiv-blueprint_for_doe_quantum_supercomputing_infographic.json
-
-## 20. TyxonQ: A Workflow Layer for Quantum Computing in Chemistry
-
-- Date: 2026-11-25
-- Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2611.33883v1
-- PDF: https://arxiv.org/pdf/2611.33883v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-11-25-arxiv-tyxonq_a_workflow_layer_for_quantum_computing_in_chemistry_infographic.json

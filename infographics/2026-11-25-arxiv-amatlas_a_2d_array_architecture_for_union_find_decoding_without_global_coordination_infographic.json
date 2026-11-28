@@ -1,13 +1,13 @@
 {
-  "key_insight": "Amatlas maps Union-Find surface-code decoding onto a 2D processing-element array without a central controller or array-wide stage synchronization.",
-  "engineering_relevance": "Local neighbor links and per-stabilizer memory make the architecture better suited to planar hardware than a 3D processing-element array.",
+  "key_insight": "Amatlas maps Union-Find surface-code decoding onto a 2D processing-element array that operates without a central controller or array-wide stage synchronization.",
+  "engineering_relevance": "Local links and per-element memory provide a planar hardware architecture for real-time quantum error correction, with the clock as the only global array signal.",
   "method": [
     "Assign one processing element to each stabilizer on the 2D qubit lattice.",
-    "Store measurement-round states in each element’s local memory.",
-    "Advance every element each clock cycle, with the clock as the only global signal."
+    "Store states from all measurement rounds in each element’s local memory.",
+    "Advance every element each clock cycle using only adjacent-element links."
   ],
   "evidence_signal": "Under circuit-level noise, the RTL implementation fits a VCU129 FPGA at code distance 25 and averages 462 ns per round at 0.1% physical error, with a 0.72% threshold versus 0.78% reported for Union-Find under the same noise model.",
-  "watch_item": "Scaling beyond distance 25 remains un demonstrated here, and average latency alone does not establish worst-case real-time performance.",
+  "watch_item": "Scaling beyond distance 25 remains to be demonstrated, particularly as storing measurement-round states increases local memory requirements.",
   "hashtags": [
     "#QuantumErrorCorrection",
     "#SurfaceCode",
@@ -21,6 +21,6 @@
   "paper_title": "Amatlas: A 2D Array Architecture for Union-Find Decoding Without Global Coordination",
   "paper_date": "2026-11-25",
   "paper_category": "Quantum Error Correction",
-  "generated_at": "2026-11-27T19:21:35",
+  "generated_at": "2026-11-28T17:58:02",
   "generator": "openai"
 }

@@ -1,0 +1,56 @@
+{
+  "repo_title": "AI Quantum Computing",
+  "period": "month",
+  "label": "2026-11",
+  "author": "William Sun with help from OpenAI",
+  "paper_count": 249,
+  "analysis": {
+    "author": "William Sun with help from OpenAI",
+    "period": "2026-11",
+    "executive_summary": "The supplied November 2026 papers suggest progress at the AI–quantum computing interface in three connected directions: AI-assisted quantum engineering, more resource-conscious quantum machine learning, and infrastructure for fault-tolerant execution. LLMs and learning-based controllers are being applied to circuit synthesis, parameter selection, architecture search, error mitigation, and laboratory calibration. Quantum learning proposals increasingly shift training toward classical components, fixed quantum features, or reusable calibration rather than relying exclusively on expensive variational optimization. Selected studies report concrete measurement savings, hardware demonstrations, and decoder benchmarks, while complementary work addresses compilation, control latency, and credible classical baselines. However, these developments do not collectively establish practical quantum advantage: direct LLM parameter generation appears sensitive to problem structure, hardware demonstrations remain task-specific, and many supplied abstracts are truncated. This review therefore distinguishes reported results from proposed capabilities and avoids inferring missing outcomes.",
+    "major_themes": [
+      "Agentic quantum engineering: LLM-driven workflows connect program generation to circuit verification, resource evaluation, formal reasoning, and experimental control.",
+      "Structure-dependent parameter programming: LLMs can propose useful variational parameters for interpretable problems, but a companion study reports weaker performance than Adam on general random Hamiltonians.",
+      "Lower-overhead quantum learning: fixed quantum experts, quantum extreme learning machines, and quantum-assisted classical training reduce dependence on quantum-device gradient optimization.",
+      "Learning-guided resource allocation: measurement relevance prediction, latent-space architecture search, and neural surrogates target expensive evaluations and circuit-design bottlenecks.",
+      "Noise-aware trainability: reusable calibration, adaptive mitigation policies, and physically constrained reconstruction address different consequences of hardware noise.",
+      "Fault-tolerant AI infrastructure: machine-learning decoders and agent-designed logical circuits complement advances in frame tracking, runtime routing, and logical operations.",
+      "Hardware-grounded applications: quantum learning and simulation studies explore particle classification, PDE forecasting, and thermal-state preparation, without establishing general application advantage.",
+      "Stronger evaluation standards: evolving classical baselines, software differential testing, and end-to-end resource accounting challenge conclusions based only on circuit size or nominal Hilbert-space dimension."
+    ],
+    "notable_papers": [
+      "Agentic AI for Discovering Fault-Tolerant Quantum Circuits — Formulates logical-circuit discovery as LLM-guided evolutionary program synthesis with a circuit verifier. Its importance lies in coupling generative search to explicit correctness checks across tasks such as logical state preparation, logical gates, and code switching; the supplied excerpt does not establish quantitative improvements.",
+      "Agent-Based Autonomous Calibration and Control of a Neutral-Atom Quantum Processor — Presents an LLM-powered control system that coordinates instruments and executes routine maintenance through expert-derived laboratory Skills. It extends agentic AI from offline circuit design toward experimental operations, although reliability and performance metrics are unavailable in the excerpt.",
+      "Weight-Space Programming of Variational Quantum Circuits: Large Language Models Write Quantum Circuit Parameters Without an Optimizer — Tests direct parameter generation across 139 requests covering classification, molecular and spin-system VQE, and MaxCut QAOA, without returning losses or gradients. The reported usefulness on interpretable parameter structures motivates optimization-free initialization, but the truncated numerical statement cannot support a precise performance claim.",
+      "Programming Quantum Circuit Parameters with Large Language Models — Provides an important qualification to optimizer-free parameter generation: LLM-generated parameters have larger energy errors than Adam on general Hamiltonians, while structured Hamiltonians are more promising and iterative feedback offers limited improvement in the reported setting.",
+      "Variational Relevance-Informed Sparsification of Term Measurements for Variational Quantum Algorithms — Uses a learned controller to select relevant commuting measurement groups. Across 15 molecular VQE settings, it reports a 49.6% reduction in nominal gradient-measurement shots with a mean absolute energy gap of 5.67 mHa relative to Full-QWC, providing a concrete resource–accuracy trade-off.",
+      "Soft Mixture of Quantum Experts for Hybrid Quantum-Classical Learning — Replaces trainable quantum circuits with fixed quantum feature maps combined by an input-dependent classical gating network. Benchmarks on PCA-reduced image tasks explore an architecture that avoids quantum variational training, though comparative outcomes are missing from the supplied excerpt.",
+      "Restoring quantum neural network trainability through reusable calibration — Calibrates a reference circuit with the same gate architecture and reuses regularized feature estimators throughout training. Numerical results and an IBM Quantum experiment support improved optimization under noise, connecting error mitigation directly to trainability rather than only observable accuracy.",
+      "Machine-learning decoders for fusion-based quantum computing in real time — Introduces PRISM, a transformer-based decoder evaluated on surface, color, and quantum LDPC codes at distances up to 24. The abstract reports logical error rates matching integer-programming-based decoders with substantially faster decoding, including at error rates up to 50% of threshold; the truncated excerpt limits assessment of complete real-time implementation results.",
+      "QSim-Arena: an evolving developer for quantum simulation advantage — Proposes an AI-agent framework for implementing, verifying, reproducing, and benchmarking quantum simulation methods against independently crosschecked classical competitors. Its significance is methodological: advantage claims must remain credible as classical algorithms improve.",
+      "Realizing Unstructured PDE Forecasting on Superconducting Quantum Processors — Reports a gradient-free quantum reservoir network using up to 52 superconducting qubits, with partial measurement and reset enabling total circuit runtime around 24 times the qubit coherence time. This is a notable hardware-scale learning demonstration, but large state-space dimension alone does not establish an advantage over classical forecasting."
+    ],
+    "field_progress": [
+      "AI assistance is moving from isolated suggestions toward closed-loop workflows with verifiers, benchmark evaluators, or laboratory measurements. These mechanisms provide stronger foundations for evaluating generated designs than unverified outputs.",
+      "Training efficiency is becoming an architectural objective. Fixed quantum features, classical gating and readouts, quantum-assisted training, and direct parameter proposals offer distinct alternatives to repeatedly optimizing every quantum parameter on hardware.",
+      "Resource savings are being expressed through more operational metrics. Reported measurement-shot reductions, T-gate optimization objectives, decoder throughput, and physical execution latency are more informative than parameter count or circuit depth alone.",
+      "Noise mitigation is increasingly integrated with learning dynamics. Reusable calibration and adaptive mitigation selection treat noise as part of the optimization process, while convex projection addresses the physical validity of reconstructed states.",
+      "Hardware demonstrations broaden the empirical base, but evidence remains heterogeneous. Small-qubit classification, larger reservoir experiments, and logical-qubit operations measure different capabilities and should not be treated as interchangeable demonstrations of computational advantage.",
+      "Foundational infrastructure is advancing alongside AI methods. Software-stack testing, logical control, routing, and hardware-aware compilation address deployment constraints that learning algorithms alone cannot remove."
+    ],
+    "open_questions": [
+      "Which circuit and Hamiltonian structures make direct LLM parameter generation reliable, and do those gains survive unfamiliar problem families and comparisons with strong classical initializers?",
+      "Do learned measurement selection, mitigation, and architecture-search methods retain their savings after accounting for training data, calibration, classical inference, and distribution shift?",
+      "Can fixed-feature and reservoir-based quantum learning outperform well-tuned classical kernels, reservoirs, and neural models at matched accuracy and total execution cost?",
+      "How reliably do verifier-guided agents and laboratory-control agents operate outside curated tasks, particularly under instrument faults, incomplete specifications, and changing noise?",
+      "Can machine-learning decoders meet full end-to-end latency and throughput requirements at larger code distances while remaining robust to realistic correlated errors and hardware drift?",
+      "Which reported gains persist under independent replication, stronger classical baselines, and complete accounting for data loading, sampling, compilation, and error-correction overhead?"
+    ],
+    "outlook": "The strongest near-term direction suggested by this collection is AI helping make quantum computing more efficient, testable, and operable, rather than a general replacement of classical AI by quantum models. Follow-up work should prioritize independently verified circuit discovery, robust decoder deployment, transferable calibration and mitigation, and resource-aware learning architectures. Quantum-enhanced learning and simulation remain promising research directions, but their practical significance will depend on matched classical comparisons and end-to-end costs. Because many abstracts are incomplete, full-paper review is necessary before drawing stronger conclusions about scalability, reproducibility, or advantage.",
+    "model": "gpt-6.1-sol",
+    "service_tier": "ultrafast",
+    "generator": "openai"
+  },
+  "markdown_file": "2026-11.md",
+  "generated_at": "2026-12-02T23:14:43"
+}

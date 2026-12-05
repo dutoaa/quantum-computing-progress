@@ -1,6 +1,6 @@
 # AI quantum computing Progress Public Resources
 
-Generated: 2026-12-04
+Generated: 2026-12-05
 Public site: https://dutoaa.github.io/quantum-computing-progress/
 
 ## 1. Hybrid Quantum--Classical Proximal Policy Optimization with Variational Quantum Circuits
@@ -83,7 +83,15 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.05168v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-03-arxiv-quantum_best_arm_identification_with_limited_round_of_adaptivity_lower_bounds_and_algorith_infographic.json
 
-## 11. Realization of Discrete-Time Quantum Walks via Dynamic Circuits
+## 11. Interpretability in Quantum Machine Learning
+
+- Date: 2026-12-03
+- Category: Quantum Machine Learning
+- arXiv: https://arxiv.org/abs/2612.06245v1
+- PDF: https://arxiv.org/pdf/2612.06245v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-03-arxiv-interpretability_in_quantum_machine_learning_infographic.json
+
+## 12. Realization of Discrete-Time Quantum Walks via Dynamic Circuits
 
 - Date: 2026-12-03
 - Category: Quantum Hardware
@@ -91,7 +99,7 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.05627v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-03-arxiv-realization_of_discrete_time_quantum_walks_via_dynamic_circuits_infographic.json
 
-## 12. An $O(p^{-1})$ Scaling Law for Counterdiabatic-Inspired QAOA
+## 13. An $O(p^{-1})$ Scaling Law for Counterdiabatic-Inspired QAOA
 
 - Date: 2026-12-03
 - Category: Quantum Optimization
@@ -99,7 +107,7 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.04812v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-03-arxiv-an_o_p_1_scaling_law_for_counterdiabatic_inspired_qaoa_infographic.json
 
-## 13. Sampling from Pauli Representations of Quantum States
+## 14. Sampling from Pauli Representations of Quantum States
 
 - Date: 2026-12-03
 - Category: Quantum Algorithms
@@ -107,7 +115,7 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.06260v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-03-arxiv-sampling_from_pauli_representations_of_quantum_states_infographic.json
 
-## 14. Curriculum Learning-Based Agent for Approximate Quantum State Preparation
+## 15. Curriculum Learning-Based Agent for Approximate Quantum State Preparation
 
 - Date: 2026-12-03
 - Category: Quantum Machine Learning
@@ -115,21 +123,13 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.05973v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-03-arxiv-curriculum_learning_based_agent_for_approximate_quantum_state_preparation_infographic.json
 
-## 15. Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks
+## 16. Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks
 
 - Date: 2026-12-03
 - Category: Quantum Hardware
 - arXiv: https://arxiv.org/abs/2612.04756v1
 - PDF: https://arxiv.org/pdf/2612.04756v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-03-arxiv-shots_are_not_enough_mask_coverage_and_shot_precision_in_adversarial_evaluation_of_stochas_infographic.json
-
-## 16. Interpretability in Quantum Machine Learning
-
-- Date: 2026-12-03
-- Category: Quantum Machine Learning
-- arXiv: https://arxiv.org/abs/2612.06245v1
-- PDF: https://arxiv.org/pdf/2612.06245v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-03-arxiv-interpretability_in_quantum_machine_learning_infographic.json
 
 ## 17. Compressibility of randomized quantum measurement records reveals entanglement and criticality
 

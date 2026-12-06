@@ -1,6 +1,6 @@
 # AI quantum computing Progress Public Resources
 
-Generated: 2026-12-05
+Generated: 2026-12-06
 Public site: https://dutoaa.github.io/quantum-computing-progress/
 
 ## 1. Hybrid Quantum--Classical Proximal Policy Optimization with Variational Quantum Circuits

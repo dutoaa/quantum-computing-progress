@@ -1,19 +1,19 @@
 {
-  "key_insight": "Reliable adversarial evaluation of stochastic QNNs requires measuring mask coverage and shot precision separately; increasing shots alone is not enough.",
-  "engineering_relevance": "Benchmark QNN robustness across stochastic coverage, measurement precision, gradient estimator, and physical execution cost rather than a single sampling budget.",
+  "key_insight": "Reliable adversarial evaluation of stochastic QNNs requires both mask coverage and shot precision; increasing measurement budgets alone is not enough.",
+  "engineering_relevance": "Benchmark mask coverage, shot precision, estimator choice, and physical execution cost separately rather than treating shot budget as a complete robustness metric.",
   "method": [
-    "Compare three mask–shot allocations at budgets of 128, 512, and 2048 across two datasets, two architectures, and five seeds.",
-    "Separate shot error from coverage gaps using an exact 512-mask one-qubit oracle and certified two-qubit reference banks.",
-    "Re-score 69,120 saved two-qubit endpoints with common checkpoint references to remove denominator variation."
+    "Evaluate two datasets and two QNN architectures across five seeds, three budgets, and three mask–shot allocations.",
+    "Compare validation-selected SPSA with parameter-shift attacks under matched scientific settings.",
+    "Separate shot error from coverage gaps using an exact 512-mask oracle and certified operational-K references."
   ],
-  "evidence_signal": "Larger budgets modestly strengthened attacks, allocation effects were small and inconsistent, and validation-selected SPSA was weaker than parameter shift in all 18 predeclared strata per dataset.",
-  "watch_item": "Results come from ideal circuits; at budget 2048, downstream tolerances passed in all 12 calibration rows, but gradient-fidelity shortfalls still limited full certification.",
+  "evidence_signal": "Parameter shift outperformed SPSA in all 18 predeclared strata per dataset, and re-scoring 69,120 two-qubit endpoints across three deterministic reference banks preserved the headline conclusions.",
+  "watch_item": "Results come from ideal-circuit evaluation, and gradient-fidelity shortfalls still limit full certification despite all 12 highest-budget calibration rows passing downstream tolerances.",
   "hashtags": [
     "#QuantumComputing",
     "#QuantumNeuralNetworks",
     "#AdversarialRobustness",
-    "#StochasticEvaluation",
-    "#QuantumBenchmarking"
+    "#QuantumBenchmarking",
+    "#StochasticEvaluation"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks",
   "paper_date": "2026-12-03",
   "paper_category": "Quantum Hardware",
-  "generated_at": "2026-12-05T18:38:52",
+  "generated_at": "2026-12-06T18:33:29",
   "generator": "openai"
 }

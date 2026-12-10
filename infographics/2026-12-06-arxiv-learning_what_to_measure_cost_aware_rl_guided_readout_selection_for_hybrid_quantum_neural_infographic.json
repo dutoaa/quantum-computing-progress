@@ -1,19 +1,19 @@
 {
-  "key_insight": "Choosing what to measure is a major HQNN design decision: RL-selected readouts trade a small accuracy loss for substantially lower measurement cost.",
-  "engineering_relevance": "Cost-aware readout selection can reduce measurement settings and shot executions without changing the underlying quantum circuit architecture.",
+  "key_insight": "Choosing what to measure is a major HQNN design decision: cost-aware reinforcement learning can reduce measurement overhead while preserving most predictive accuracy.",
+  "engineering_relevance": "Optimizing readouts alongside the model can lower quantum measurement settings and shot executions rather than relying on fixed Pauli-Z measurements.",
   "method": [
-    "Use a deep Q-network to add or remove single-qubit Pauli observables and ring-neighbor correlations, or terminate selection.",
-    "Train candidate HQNNs with exact expectation values.",
-    "Rank readouts by finite-shot validation accuracy penalized by observable count, commuting measurement settings, and shot executions."
+    "A deep Q-network builds readouts using masked add, remove, and stop actions.",
+    "Candidates combine single-qubit Pauli observables and ring-neighbor correlations.",
+    "Train with exact expectation values; rank by finite-shot validation accuracy penalized by observable count, measurement settings, and shot executions."
   ],
-  "evidence_signal": "On Fashion-MNIST and Ants&Bees, DQN-selected readouts reduced settings and shot executions by 33.3% and normalized measurement cost by approximately 31.0% versus random search, retaining 97.0% and 96.0% of its accuracy, respectively.",
-  "watch_item": "Preferred readouts vary with dataset and operating conditions; exact-expectation training and simulated-noise evaluation do not establish performance on physical quantum hardware.",
+  "evidence_signal": "On Fashion-MNIST and Ants&Bees, DQN-selected readouts used 33.3% fewer measurement settings and shot executions than random search, retaining 97.0% and 96.0% of its accuracy, respectively.",
+  "watch_item": "Preferred readouts vary with dataset and operating conditions; exact-expectation training and simulated-noise evaluation do not establish real-hardware performance.",
   "hashtags": [
     "#QuantumMachineLearning",
     "#HybridQuantumNeuralNetworks",
     "#ReinforcementLearning",
-    "#QuantumMeasurement",
-    "#CostAwareAI"
+    "#MeasurementOptimization",
+    "#QuantumComputing"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Learning What to Measure: Cost-Aware RL-Guided Readout Selection for Hybrid Quantum Neural Networks",
   "paper_date": "2026-12-06",
   "paper_category": "Quantum Machine Learning",
-  "generated_at": "2026-12-08T21:46:13",
+  "generated_at": "2026-12-10T00:37:20",
   "generator": "openai"
 }

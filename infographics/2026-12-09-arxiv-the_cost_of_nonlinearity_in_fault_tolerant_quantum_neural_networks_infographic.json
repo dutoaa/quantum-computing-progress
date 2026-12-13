@@ -1,19 +1,19 @@
 {
-  "key_insight": "Precision-adaptive reversible activation circuits make nonlinearities a small fraction of fault-tolerant quantum neural-network cost, shifting the bottleneck toward arithmetic.",
-  "engineering_relevance": "Replacing activation lookup tables with compiled circuits can save up to 4× in whole-network Toffoli counts for coherent quantum neural-network workloads.",
+  "key_insight": "Precision-adaptive reversible activation circuits make nonlinearity a small share of fault-tolerant quantum neural-network costs, shifting the bottleneck toward arithmetic.",
+  "engineering_relevance": "Replacing activation lookup tables with compiled piecewise-linear circuits can reduce whole-network Toffoli counts by up to 4× in the evaluated models.",
   "method": [
-    "Compile target-error activations into Clifford+T circuits using two dyadic piecewise-linear families: DPWL-0 and DPWL-SM.",
-    "Select the cheapest circuit meeting the requested precision.",
+    "Select the cheapest circuit meeting a target error using adder-free DPWL-0 and slope-multiplexed DPWL-SM families.",
+    "Compile activations into reversible Clifford+T circuits for coherent execution.",
     "Symbolically verify correctness for every input and mid-circuit measurement outcome."
   ],
-  "evidence_signal": "Across 20 cross-validated datasets, smooth-activation circuits matched floating-point accuracy within ±0.25 percentage points; compiled activations used a median 1.5% of MLP Toffolis and about 1% in CNNs.",
-  "watch_item": "These are circuit-resource and accuracy results, not a demonstrated quantum speedup; quantum-register multiplication can dominate the remaining cost.",
+  "evidence_signal": "Across 20 cross-validated benchmark datasets, smooth-activation circuits stayed within ±0.25 percentage points of floating-point accuracy; 16-bit sigmoid circuits used 4.5–14× fewer Toffolis than a measurement-cleaned SELECT-SWAP table.",
+  "watch_item": "Reported circuit-resource savings do not establish hardware runtime gains; quantum-register multiplication can remain the dominant cost.",
   "hashtags": [
     "#QuantumComputing",
     "#FaultTolerance",
     "#QuantumNeuralNetworks",
-    "#ReversibleComputing",
-    "#CircuitOptimization"
+    "#QuantumCompilation",
+    "#ReversibleComputing"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks",
   "paper_date": "2026-12-09",
   "paper_category": "Quantum Error Correction",
-  "generated_at": "2026-12-12T03:01:48",
+  "generated_at": "2026-12-13T01:48:57",
   "generator": "openai"
 }

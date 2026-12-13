@@ -1,6 +1,6 @@
 # AI quantum computing Progress Public Resources
 
-Generated: 2026-12-12
+Generated: 2026-12-13
 Public site: https://dutoaa.github.io/quantum-computing-progress/
 
 ## 1. qSHIFT$^+$: Higher-Order Simulation of Density-Matrix Dynamics via Signed Ensembles
@@ -123,7 +123,15 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.16200v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-optimizing_quantum_error_correction_codes_for_biased_noise_with_spatial_non_uniformity_and_infographic.json
 
-## 16. Logical Compiler for Pauli-based Computation with QLDPC Codes
+## 16. Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals
+
+- Date: 2026-12-10
+- Category: Quantum Machine Learning
+- arXiv: https://arxiv.org/abs/2612.16002v1
+- PDF: https://arxiv.org/pdf/2612.16002v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-physiological_parameter_recovery_from_few_qubit_quantum_encodings_of_biosignals_infographic.json
+
+## 17. Logical Compiler for Pauli-based Computation with QLDPC Codes
 
 - Date: 2026-12-08
 - Category: Quantum Simulation
@@ -131,7 +139,7 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.14103v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-08-arxiv-logical_compiler_for_pauli_based_computation_with_qldpc_codes_infographic.json
 
-## 17. Efficient classical training of bosonic Born machines beyond binary outputs
+## 18. Efficient classical training of bosonic Born machines beyond binary outputs
 
 - Date: 2026-12-10
 - Category: Quantum Machine Learning
@@ -139,7 +147,7 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.16784v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-efficient_classical_training_of_bosonic_born_machines_beyond_binary_outputs_infographic.json
 
-## 18. Benchmarking Boundary-Driven Open-System Simulation with Optimized Circuits and Time Steps
+## 19. Benchmarking Boundary-Driven Open-System Simulation with Optimized Circuits and Time Steps
 
 - Date: 2026-12-10
 - Category: Quantum Simulation
@@ -147,18 +155,10 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.15922v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-benchmarking_boundary_driven_open_system_simulation_with_optimized_circuits_and_time_steps_infographic.json
 
-## 19. Quantum Simulation of Wave Propagation in Heterogeneous Media: Logarithmic Gate Counts per Time-step on General Hardware Topology
+## 20. Quantum Simulation of Wave Propagation in Heterogeneous Media: Logarithmic Gate Counts per Time-step on General Hardware Topology
 
 - Date: 2026-12-09
 - Category: Quantum Simulation
 - arXiv: https://arxiv.org/abs/2612.15363v1
 - PDF: https://arxiv.org/pdf/2612.15363v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-09-arxiv-quantum_simulation_of_wave_propagation_in_heterogeneous_media_logarithmic_gate_counts_per_infographic.json
-
-## 20. Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery
-
-- Date: 2026-12-10
-- Category: Quantum Error Correction
-- arXiv: https://arxiv.org/abs/2612.16840v1
-- PDF: https://arxiv.org/pdf/2612.16840v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-glutathione_reactivity_of_covalent_warheads_laying_the_groundwork_for_fault_tolerant_quant_infographic.json

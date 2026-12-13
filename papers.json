@@ -24,22 +24,22 @@
         "url": "https://arxiv.org/pdf/2612.16733v1"
       }
     ],
-    "score": 84,
+    "score": 79,
     "infographic": {
-      "key_insight": "qSHIFT+ uses signed ensembles and auxiliary gates to achieve higher-order density-matrix simulation while bounding signed-sampling overhead.",
-      "engineering_relevance": "The protocol offers a tunable circuit-length–sampling-cost trade-off without ancillary qubits or controlled operations, targeting early fault-tolerant quantum hardware.",
+      "key_insight": "qSHIFT⁺ uses auxiliary gates and signed ensembles to achieve higher-order density-matrix simulation while balancing circuit depth against sampling cost.",
+      "engineering_relevance": "The protocol offers explicit resource bounds for early fault-tolerant dynamics estimation without ancillary qubits or controlled operations.",
       "method": [
         "Match the ideal dynamics’ Taylor expansion using signed sampling weights.",
-        "Use auxiliary gates to balance circuit length against signed-sampling overhead.",
-        "Compute weights from a Hamiltonian-independent linear system whose dimension equals the matching order."
+        "Use auxiliary gates to control signed-sampling overhead.",
+        "Compute weights from a Hamiltonian-independent linear system with dimension equal to the matching order."
       ],
-      "evidence_signal": "The abstract reports proofs that cubic-in-order auxiliary-gate counts suffice for constant signed-sampling overhead, with polylogarithmic per-circuit gate complexity in inverse bias tolerance and quadratic sampling complexity in inverse statistical tolerance.",
-      "watch_item": "The reported guarantees are theoretical; the abstract provides no hardware benchmarks establishing practical costs or noise robustness.",
+      "evidence_signal": "The abstract reports proofs that cubic-in-order auxiliary-gate counts suffice for constant signed-sampling overhead, with polylogarithmic per-circuit gate scaling in inverse bias tolerance and quadratic sampling scaling in inverse statistical tolerance.",
+      "watch_item": "Signed weights can create a sign problem; the abstract provides theoretical bounds but no empirical assessment of practical resource constants.",
       "hashtags": [
         "#QuantumSimulation",
         "#DensityMatrixDynamics",
         "#FaultTolerantQuantumComputing",
-        "#SignedEnsembles",
+        "#SignedSampling",
         "#QuantumAlgorithms"
       ],
       "model": "gpt-6.1-sol",
@@ -48,7 +48,7 @@
       "paper_title": "qSHIFT$^+$: Higher-Order Simulation of Density-Matrix Dynamics via Signed Ensembles",
       "paper_date": "2026-12-10",
       "paper_category": "Quantum Simulation",
-      "generated_at": "2026-12-12T03:01:41",
+      "generated_at": "2026-12-13T01:48:50",
       "generator": "openai"
     }
   },
@@ -77,23 +77,23 @@
         "url": "https://arxiv.org/pdf/2612.17014v1"
       }
     ],
-    "score": 83,
+    "score": 78,
     "infographic": {
-      "key_insight": "ASCEND uses one causal, multi-scale convolutional architecture to decode surface-code errors with atom loss and guide targeted atom replacement.",
-      "engineering_relevance": "The approach could unify streaming quantum error correction and closed-loop atom management in neutral-atom processors while reducing replacement overhead.",
+      "key_insight": "ASCEND uses one causal, multi-scale neural architecture to decode surface-code errors and estimate atom loss for targeted replacement in neutral-atom quantum processors.",
+      "engineering_relevance": "Feed-forward streaming decoding and loss-aware replacement could support continuous error correction while reducing atom-replacement overhead.",
       "method": [
-        "Progressively grow the neural decoder from code distance 3 to 19.",
-        "Decode continuously with feed-forward convolutions, evaluating each round once without recurrent state.",
-        "Add a per-site loss-probability head to guide atom replacement."
+        "Grow a multi-scale convolutional decoder progressively from code distance 3 to 19.",
+        "Decode each syndrome round once in streaming mode without recurrent state.",
+        "Add a per-site loss-probability head to guide closed-loop atom replacement."
       ],
-      "evidence_signal": "Under circuit-level noise at distance 19, ASCEND achieves 0.15× the logical error rate of envelope matching and 0.44× that of its correlated variant; at distance 7 under a projected rubidium noise model, targeted replacement nearly halves logical error per round with about one-sixth as many replacements as the best periodic schedule.",
-      "watch_item": "Closed-loop replacement results rely on a projected noise model and one-round feedback delay; hardware latency and model mismatch remain implementation concerns.",
+      "evidence_signal": "Under evaluated noise models, ASCEND achieves 0.15× envelope matching’s logical error rate at distance 19, remains stable over 1,025 rounds at distance 9, and nearly halves logical error per round versus the best periodic replacement schedule at distance 7 using about one-sixth as many replacements.",
+      "watch_item": "Closed-loop replacement results use a projected rubidium noise model and one-round feedback delay; hardware performance and latency remain to be validated.",
       "hashtags": [
         "#QuantumErrorCorrection",
         "#NeutralAtomComputing",
         "#NeuralDecoders",
         "#SurfaceCodes",
-        "#FaultTolerantQuantumComputing"
+        "#AIForQuantum"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -101,7 +101,7 @@
       "paper_title": "Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction",
       "paper_date": "2026-12-10",
       "paper_category": "Quantum Error Correction",
-      "generated_at": "2026-12-12T03:01:43",
+      "generated_at": "2026-12-13T01:48:53",
       "generator": "openai"
     }
   },
@@ -132,17 +132,17 @@
         "url": "https://arxiv.org/pdf/2612.15807v1"
       }
     ],
-    "score": 83,
+    "score": 78,
     "infographic": {
-      "key_insight": "Large-scale quantum-annealer priors improve image generation over a Bernoulli-prior baseline, with the best results at annealing times dominated by coherent evolution.",
-      "engineering_relevance": "Quantum-derived distributions can serve as useful generative priors, but integrating them requires specialized bridges between discrete quantum samples and continuous model representations.",
+      "key_insight": "Large-scale quantum-annealer priors improve image generation, with the best performance at annealing times where coherent evolution dominates critical correlation generation.",
+      "engineering_relevance": "Quantum priors offer a promising generative resource, but integrating them requires specialized methods for aligning discrete quantum samples with continuous image representations.",
       "method": [
-        "Generate spin-glass priors on a 4096-qubit subgraph of an Advantage2 quantum annealer across varied annealing times.",
+        "Generate non-Boltzmann priors on a 4096-qubit subgraph of an Advantage2 quantum annealer across varied annealing times.",
         "Integrate priors into an image autoencoder using Hamiltonian-informed bridges, mixed-space distribution matching, and a projected discriminator.",
-        "Introduce correlation capacity to characterize correlation structure and explain FID trends versus annealing time."
+        "Introduce correlation capacity to characterize correlation structure and effective dimensionality."
       ],
-      "evidence_signal": "Across multiple image datasets, the model achieves considerably lower Fréchet Inception Distance (FID) than a Bernoulli-prior baseline and competitive performance with state-of-the-art methods.",
-      "watch_item": "The abstract does not quantify end-to-end computational costs or establish a practical quantum speedup.",
+      "evidence_signal": "Across multiple image datasets, the model reports considerably lower Fréchet Inception Distance (FID) than a Bernoulli-prior baseline and competitive performance with state-of-the-art models; correlation capacity tracks FID behavior versus annealing time.",
+      "watch_item": "The abstract does not establish end-to-end computational advantage or quantify quantum sampling costs and hardware-access overhead.",
       "hashtags": [
         "#QuantumMachineLearning",
         "#GenerativeAI",
@@ -156,7 +156,7 @@
       "paper_title": "Performant Generative AI with Quantum Priors",
       "paper_date": "2026-12-09",
       "paper_category": "Quantum Machine Learning",
-      "generated_at": "2026-12-12T03:01:45",
+      "generated_at": "2026-12-13T01:48:55",
       "generator": "openai"
     }
   },
@@ -187,23 +187,23 @@
         "url": "https://arxiv.org/pdf/2612.14542v1"
       }
     ],
-    "score": 83,
+    "score": 78,
     "infographic": {
-      "key_insight": "Precision-adaptive reversible activation circuits make nonlinearities a small fraction of fault-tolerant quantum neural-network cost, shifting the bottleneck toward arithmetic.",
-      "engineering_relevance": "Replacing activation lookup tables with compiled circuits can save up to 4× in whole-network Toffoli counts for coherent quantum neural-network workloads.",
+      "key_insight": "Precision-adaptive reversible activation circuits make nonlinearity a small share of fault-tolerant quantum neural-network costs, shifting the bottleneck toward arithmetic.",
+      "engineering_relevance": "Replacing activation lookup tables with compiled piecewise-linear circuits can reduce whole-network Toffoli counts by up to 4× in the evaluated models.",
       "method": [
-        "Compile target-error activations into Clifford+T circuits using two dyadic piecewise-linear families: DPWL-0 and DPWL-SM.",
-        "Select the cheapest circuit meeting the requested precision.",
+        "Select the cheapest circuit meeting a target error using adder-free DPWL-0 and slope-multiplexed DPWL-SM families.",
+        "Compile activations into reversible Clifford+T circuits for coherent execution.",
         "Symbolically verify correctness for every input and mid-circuit measurement outcome."
       ],
-      "evidence_signal": "Across 20 cross-validated datasets, smooth-activation circuits matched floating-point accuracy within ±0.25 percentage points; compiled activations used a median 1.5% of MLP Toffolis and about 1% in CNNs.",
-      "watch_item": "These are circuit-resource and accuracy results, not a demonstrated quantum speedup; quantum-register multiplication can dominate the remaining cost.",
+      "evidence_signal": "Across 20 cross-validated benchmark datasets, smooth-activation circuits stayed within ±0.25 percentage points of floating-point accuracy; 16-bit sigmoid circuits used 4.5–14× fewer Toffolis than a measurement-cleaned SELECT-SWAP table.",
+      "watch_item": "Reported circuit-resource savings do not establish hardware runtime gains; quantum-register multiplication can remain the dominant cost.",
       "hashtags": [
         "#QuantumComputing",
         "#FaultTolerance",
         "#QuantumNeuralNetworks",
-        "#ReversibleComputing",
-        "#CircuitOptimization"
+        "#QuantumCompilation",
+        "#ReversibleComputing"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -211,7 +211,7 @@
       "paper_title": "The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks",
       "paper_date": "2026-12-09",
       "paper_category": "Quantum Error Correction",
-      "generated_at": "2026-12-12T03:01:48",
+      "generated_at": "2026-12-13T01:48:57",
       "generator": "openai"
     }
   },
@@ -240,17 +240,17 @@
         "url": "https://arxiv.org/pdf/2612.17296v1"
       }
     ],
-    "score": 82,
+    "score": 77,
     "infographic": {
-      "key_insight": "Optimized code layouts and realistic noise simulations identify hardware targets for implementing high-rate qLDPC codes on near-term shuttling spin-qubit processors.",
-      "engineering_relevance": "Break-even studies suggest shuttling speeds above 2 m/s, CZ gates below 260 ns, and pulse error probabilities below 3×10⁻³, while readout durations up to 30 μs may remain tolerable.",
+      "key_insight": "Optimized shuttling layouts can map small quantum LDPC codes onto a 54-dot spin-qubit device, but coherent correlated noise can raise logical failure rates beyond Pauli-twirled predictions.",
+      "engineering_relevance": "Break-even simulations suggest shuttling speeds above 2 m/s, CZ gates below 260 ns, and pulse errors below 3×10⁻³, while readout times up to 30 μs remain tolerable.",
       "method": [
         "Optimize stabilizer-code mappings onto 2×N and 3×N quantum-dot arrays with conveyor-mode shuttling.",
-        "Model device-specific coherent, spatiotemporally correlated noise, with stochastic Pauli errors for state preparation and measurement.",
-        "Simulate logical memories with dynamical decoupling and examine logical Bell-state preparation."
+        "Model device-specific coherent, spatiotemporally correlated noise, with stochastic Pauli SPAM errors.",
+        "Simulate circuit-level quantum memories with dynamical decoupling and explore logical Bell-state preparation."
       ],
-      "evidence_signal": "Circuit-level simulations of small codes mapped to a 54-dot device found higher logical failure rates under coherent correlated noise than under Pauli-twirled noise for [[7,1,3]], [[12,2,3]]BB, and [[12,3,3]].",
-      "watch_item": "Results are simulation-based; experimental break-even performance depends on achieving the modeled device parameters and controlling correlated noise.",
+      "evidence_signal": "Circuit-level simulations found higher logical failure rates under coherent correlated noise than under Pauli-twirled noise for the [[7,1,3]], [[12,2,3]] BB, and [[12,3,3]] codes.",
+      "watch_item": "The results are simulation-based for small codes; hardware break-even performance depends on meeting demanding transport, gate, and pulse-error requirements.",
       "hashtags": [
         "#QuantumErrorCorrection",
         "#QuantumLDPC",
@@ -264,7 +264,7 @@
       "paper_title": "High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise",
       "paper_date": "2026-12-10",
       "paper_category": "Quantum Error Correction",
-      "generated_at": "2026-12-12T03:01:50",
+      "generated_at": "2026-12-13T01:48:59",
       "generator": "openai"
     }
   },
@@ -295,23 +295,23 @@
         "url": "https://arxiv.org/pdf/2612.16842v1"
       }
     ],
-    "score": 82,
+    "score": 77,
     "infographic": {
-      "key_insight": "EnsembleCut scales quantum neural network inference beyond individual processor limits by combining ensemble learning, circuit cutting, and pipelined execution across heterogeneous quantum chiplets.",
-      "engineering_relevance": "The framework offers a resource-aware execution strategy for larger QNNs on qubit-constrained quantum systems while improving inference throughput.",
+      "key_insight": "EnsembleCut scales quantum neural network inference beyond individual processors’ qubit limits by combining ensemble learning, circuit cutting, and pipelined execution.",
+      "engineering_relevance": "The framework offers a resource-aware execution strategy for larger QNNs across heterogeneous quantum chiplets.",
       "method": [
         "Assign each ensemble model to a dedicated quantum chiplet.",
-        "Cut each model into subcircuits that fit available quantum resources.",
-        "Pipeline subcircuit execution and combine ensemble predictions."
+        "Cut each model into subcircuits that fit device resources.",
+        "Pipeline subcircuit execution to improve inference throughput."
       ],
-      "evidence_signal": "Evaluation on MNIST, Fashion-MNIST, and Digits using ideal simulation, hardware-calibrated IBM noisy backends, and real IBM hardware reports up to 8% higher classification accuracy and up to 8.9× speedup over sequential execution under a hardware-calibrated analytical timing model.",
-      "watch_item": "The reported speedup is model-based rather than a demonstrated end-to-end multi-chiplet hardware speedup; practical gains depend on circuit-cutting overhead and orchestration costs.",
+      "evidence_signal": "Evaluation on MNIST, Fashion-MNIST, and Digits using ideal simulation, IBM-calibrated noisy backends, and real IBM hardware reports up to 8% higher classification accuracy and up to 8.9× speedup over sequential execution under a hardware-calibrated analytical timing model.",
+      "watch_item": "The reported speedup is model-based; practical gains depend on circuit-cutting overhead and coordination across heterogeneous devices.",
       "hashtags": [
         "#QuantumMachineLearning",
         "#QuantumComputing",
         "#CircuitCutting",
         "#HeterogeneousComputing",
-        "#QuantumSystems"
+        "#QuantumChiplets"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -319,7 +319,7 @@
       "paper_title": "EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles",
       "paper_date": "2026-12-10",
       "paper_category": "Quantum Machine Learning",
-      "generated_at": "2026-12-12T03:01:53",
+      "generated_at": "2026-12-13T01:49:01",
       "generator": "openai"
     }
   },
@@ -348,22 +348,22 @@
         "url": "https://arxiv.org/pdf/2612.15933v1"
       }
     ],
-    "score": 79,
+    "score": 74,
     "infographic": {
-      "key_insight": "QuantumBenchPhase benchmarks quantum methods across Hamiltonian parameter families using phase diagrams rather than isolated circuits.",
-      "engineering_relevance": "A modular Python interface lets engineers vary models, geometry, observables, solvers, backends, and mitigation independently while checking quantum results against classical or exact references.",
+      "key_insight": "QuantumBenchPhase benchmarks quantum methods across Hamiltonian parameter families, using phase diagrams rather than isolated circuits to assess behavior.",
+      "engineering_relevance": "Its modular Python interface lets engineers vary models, geometry, observables, solvers, backends, and mitigation independently while checking results against classical or exact references.",
       "method": [
-        "Configure Hamiltonian sweeps with built-in lattice models or HamLib inputs.",
-        "Run VQE, IQPE, or DMRG with open or periodic boundaries and parallel execution.",
-        "Apply modular error mitigation and compare observables across parameterized families."
+        "Configure parameter sweeps over built-in lattice models or HamLib Hamiltonians.",
+        "Run VQE, IQPE, or DMRG with boundary-condition controls and parallel execution.",
+        "Apply modular error mitigation and compare observables across the resulting phase diagrams."
       ],
-      "evidence_signal": "On IQM Garnet, mitigation reduced mean energy error from 2.08 to 0.79; for the analytic Haldane energy landscape, VQE achieved 0.90 mean absolute error versus DMRG's 0.011.",
-      "watch_item": "Accuracy varies substantially by model and solver, and the abstract does not establish scalability to larger systems or consistent mitigation gains across hardware.",
+      "evidence_signal": "On IQM Garnet, mitigation reduced mean energy error from 2.08 to 0.79; for the analytic Haldane energy landscape, VQE achieved 0.90 mean absolute error versus DMRG’s 0.011.",
+      "watch_item": "Accuracy remains method- and problem-dependent; the reported demonstrations do not establish scalability or quantum advantage.",
       "hashtags": [
         "#QuantumComputing",
         "#QuantumBenchmarking",
-        "#PhaseDiagrams",
         "#QuantumSimulation",
+        "#PhaseDiagrams",
         "#ErrorMitigation"
       ],
       "model": "gpt-6.1-sol",
@@ -372,7 +372,7 @@
       "paper_title": "QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams",
       "paper_date": "2026-12-10",
       "paper_category": "Quantum Hardware",
-      "generated_at": "2026-12-12T03:01:54",
+      "generated_at": "2026-12-13T01:49:03",
       "generator": "openai"
     }
   },
@@ -401,21 +401,21 @@
         "url": "https://arxiv.org/pdf/2612.14303v1"
       }
     ],
-    "score": 79,
+    "score": 74,
     "infographic": {
-      "key_insight": "Accurate bath modeling alone does not ensure accurate quantum simulation: finite-dimensional bosonic encoding introduces an independent truncation error that can dominate circuit errors.",
-      "engineering_relevance": "Resetting and reusing ancilla qubits at each time step keeps qubit overhead from growing with simulation time, while explicit error separation guides resource allocation.",
+      "key_insight": "Accurate non-Markovian quantum simulation requires controlling bosonic encoding truncation independently of bath-representation and circuit errors.",
+      "engineering_relevance": "Resetting and reusing ancilla qubits at each time step prevents qubit overhead from growing with simulation time.",
       "method": [
         "Represent the environment with coupled-Lindblad pseudomodes.",
-        "Implement dynamics through a gate-based collision model with reusable ancillas.",
-        "Separately assess bosonic truncation, collision-model embedding, and Trotter errors."
+        "Embed dissipative dynamics in a gate-based collision model with reusable ancillas.",
+        "Separately quantify bosonic truncation, collision-embedding, and Trotter errors."
       ],
-      "evidence_signal": "Spin-boson evaluations with up to six pseudomodes show that increasing encoding from one to two qubits per mode reduces truncation error by several orders of magnitude, below 10⁻⁴ in the converged regimes studied.",
-      "watch_item": "Long-time Trotter errors remain bounded in amplitude, but their cumulative effect continues to grow.",
+      "evidence_signal": "Spin-boson simulations with up to six pseudomodes showed that increasing encoding from one to two qubits per mode reduced truncation error by several orders of magnitude, below 10⁻⁴ in the converged regimes studied.",
+      "watch_item": "An exact bath correlation function does not eliminate encoding error, and bounded Trotter-error amplitude does not prevent cumulative error growth over long evolution.",
       "hashtags": [
         "#QuantumSimulation",
-        "#OpenQuantumSystems",
         "#NonMarkovianDynamics",
+        "#OpenQuantumSystems",
         "#QuantumComputing",
         "#ErrorAnalysis"
       ],
@@ -425,7 +425,7 @@
       "paper_title": "Quantum Simulation of Non-Markovian Open Quantum Dynamics",
       "paper_date": "2026-12-09",
       "paper_category": "Quantum Simulation",
-      "generated_at": "2026-12-12T03:01:56",
+      "generated_at": "2026-12-13T01:49:05",
       "generator": "openai"
     }
   },
@@ -454,22 +454,22 @@
         "url": "https://arxiv.org/pdf/2612.17131v1"
       }
     ],
-    "score": 77,
+    "score": 72,
     "infographic": {
-      "key_insight": "A distributed trapped-ion architecture can match the expected runtime of monolithic fault-tolerant quantum computing under the evaluated conditions.",
-      "engineering_relevance": "Modular construction enables independent fabrication, testing and replacement without necessarily sacrificing computational speed.",
+      "key_insight": "A distributed trapped-ion architecture can match the expected runtime of monolithic walking cat architecture (WCA) for the studied fault-tolerant quantum simulation circuits.",
+      "engineering_relevance": "The design supports independently fabricated, tested, and replaceable modules without a runtime penalty under the studied interconnect conditions.",
       "method": [
-        "Adapt the walking cat architecture (WCA) to distributed trapped-ion modules.",
+        "Distribute fault-tolerant trapped-ion computation across WCA-based modules.",
         "Connect modules through distributed Bell-state entanglement.",
-        "Evaluate quantum Hamiltonian simulation circuits against monolithic WCA runtime."
+        "Evaluate expected runtime against monolithic WCA for quantum Hamiltonian simulation."
       ],
-      "evidence_signal": "The abstract reports matching expected runtime for 418 logical qubits across 19 modules using 97.6%-fidelity Bell states and 2.1 kHz entanglement distribution per module, close to experimentally demonstrated values.",
-      "watch_item": "The runtime result is workload- and parameter-dependent; integrated hardware must sustain the required entanglement fidelity and rate.",
+      "evidence_signal": "The abstract reports matching expected runtime for circuits with 418 logical qubits across 19 modules, using 97.6%-fidelity Bell states at an entanglement distribution rate of 2.1 kHz per module.",
+      "watch_item": "These results depend on achieving the specified Bell-state fidelity and distribution rate across the modular system; the abstract does not report an integrated hardware demonstration.",
       "hashtags": [
         "#QuantumErrorCorrection",
-        "#FaultTolerantQuantumComputing",
         "#DistributedQuantumComputing",
         "#TrappedIons",
+        "#FaultTolerance",
         "#QuantumArchitecture"
       ],
       "model": "gpt-6.1-sol",
@@ -478,7 +478,7 @@
       "paper_title": "A Distributed Fault-Tolerant Quantum Computing Architecture Matching Monolithic Running Times",
       "paper_date": "2026-12-10",
       "paper_category": "Quantum Error Correction",
-      "generated_at": "2026-12-12T03:01:58",
+      "generated_at": "2026-12-13T01:49:07",
       "generator": "openai"
     }
   },
@@ -507,23 +507,23 @@
         "url": "https://arxiv.org/pdf/2612.17243v1"
       }
     ],
-    "score": 76,
+    "score": 71,
     "infographic": {
-      "key_insight": "Embedding small resource-state codes into high-rate qLDPC blocks enables targeted non-Clifford gates while retaining the host codes’ encoding advantage.",
-      "engineering_relevance": "The framework could reduce fault-tolerant quantum computing overhead for arithmetic and quantum-simulation circuits.",
+      "key_insight": "Embedding cultivated small-code resource states into high-rate qLDPC blocks enables addressable non-Clifford gates while retaining efficient logical-qubit storage.",
+      "engineering_relevance": "The framework could reduce resource overhead for fault-tolerant arithmetic and quantum simulation using high-rate quantum memories.",
       "method": [
-        "Prepare small codes in resource states using magic-state cultivation.",
-        "Embed them into a larger host qLDPC code through postselected code switching under suitable conditions.",
-        "Transversally entangle the host with an identical data code, then measure the host to implement selected logical gates."
+        "Prepare small-code resource states using magic-state cultivation.",
+        "Embed their qubits into a larger host qLDPC code and perform postselected code switching.",
+        "Transversally entangle the host with an identical data code, then measure the host to apply selected logical gates."
       ],
-      "evidence_signal": "Across bicycle, tricycle, and ultra-high-rate code families, the abstract reports up to 8× lower spacetime volume and up to 40× lower logical error rate than state-of-the-art protocols.",
-      "watch_item": "Practical gains depend on compatible embeddings, reliable resource-state preparation, and the overhead of postselection.",
+      "evidence_signal": "Across bicycle, tricycle, and ultra-high-rate code families, the abstract reports up to 8× lower spacetime volume and 40× lower logical error rate than state-of-the-art protocols.",
+      "watch_item": "Embedding requires compatible code conditions, and practical benefits depend on postselection success and hardware support for the required operations.",
       "hashtags": [
         "#QuantumErrorCorrection",
         "#qLDPC",
         "#FaultTolerantQuantumComputing",
-        "#MagicStates",
-        "#QuantumComputing"
+        "#MagicStateCultivation",
+        "#QuantumResourceEfficiency"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -531,7 +531,7 @@
       "paper_title": "Parallel embedding for efficient magic in high-rate qLDPC codes",
       "paper_date": "2026-12-10",
       "paper_category": "Quantum Error Correction",
-      "generated_at": "2026-12-12T03:02:00",
+      "generated_at": "2026-12-13T01:49:08",
       "generator": "openai"
     }
   },
@@ -561,21 +561,21 @@
         "url": "https://arxiv.org/pdf/2612.17060v1"
       }
     ],
-    "score": 76,
+    "score": 71,
     "infographic": {
-      "key_insight": "An exact quadratic MMD boosting objective combines shallow IQP circuit Born machines into more expressive ensembles while penalizing point-mass solutions.",
-      "engineering_relevance": "Ensembling hardware-native shallow circuits improves distribution modeling without increasing individual circuit depth, while keeping training classical.",
+      "key_insight": "An exact quadratic MMD boosting objective combines shallow IQP circuits into more expressive Born machines while discouraging point-mass solutions.",
+      "engineering_relevance": "Ensembling increases model expressivity without increasing individual circuit depth, while classically estimable Pauli-Z moments enable training without quantum-circuit sampling.",
       "method": [
-        "Derive an exact residual objective for a prescribed ensemble mixing weight.",
-        "Balance data attraction, ensemble repulsion and self-energy through a dual-MMD loss.",
-        "Estimate IQP loss terms classically from Pauli-Z moments and fully correct ensemble weights."
+        "Derive the exact residual loss for a prescribed mixing weight from squared MMD's quadratic structure.",
+        "Balance attraction to data, repulsion from the current ensemble, and a self-energy penalty.",
+        "Train shallow IQP components classically and fully correct ensemble weights."
       ],
-      "evidence_signal": "On 20-qubit benchmarks, ensembles reduced exact total variation distance by up to 83% versus compute-matched single circuits; on a 54-qubit processor, an ensemble maintained balanced mode coverage and nearly halved mean nearest-target-mode Hamming distance versus its first component.",
-      "watch_item": "Classical training requires tractable Pauli-Z moment estimation; the reported results do not establish a computational quantum advantage.",
+      "evidence_signal": "On 20-qubit benchmarks, ensembles reduced exact total variation distance by up to 83% versus compute-matched single circuits; on a 54-qubit processor, they maintained balanced mode coverage and nearly halved mean nearest-mode Hamming distance versus the first component.",
+      "watch_item": "Classical training requires efficiently estimable Pauli-Z moments; these results do not establish a sampling advantage over classical methods.",
       "hashtags": [
         "#QuantumComputing",
         "#IQPCircuits",
-        "#BornMachines",
+        "#QuantumBornMachines",
         "#EnsembleLearning",
         "#QuantumHardware"
       ],
@@ -585,7 +585,7 @@
       "paper_title": "Exact Quadratic Functional Boosting for IQP Circuit Born Machines",
       "paper_date": "2026-12-10",
       "paper_category": "Quantum Hardware",
-      "generated_at": "2026-12-12T03:02:02",
+      "generated_at": "2026-12-13T01:49:10",
       "generator": "openai"
     }
   },
@@ -614,23 +614,23 @@
         "url": "https://arxiv.org/pdf/2612.17210v1"
       }
     ],
-    "score": 75,
+    "score": 70,
     "infographic": {
-      "key_insight": "A formal framework lets quantum error-correction decoders reuse a decoder for a related code by mapping the decoding problem there and mapping the solution back.",
-      "engineering_relevance": "This approach offers a route to building decoders for additional quantum codes without designing each decoder from scratch.",
+      "key_insight": "A formal framework lets quantum codes reuse other codes’ decoders by mapping decoding problems through local deformations and mapping solutions back.",
+      "engineering_relevance": "This approach offers a flexible route to building quantum error-correction decoders without designing a new algorithm for every code.",
       "method": [
-        "Formalize decoding equivalences induced by local code deformations and characterize conditions for preserving a non-zero threshold.",
+        "Characterize when decoding equivalences preserve a non-zero threshold.",
         "Extend equivalences from code-capacity noise to data and measurement noise.",
-        "Construct equivalences for homological constructions, including quantum–classical tensor products under assumptions on the classical code."
+        "Construct equivalences for homological codes, including quantum–classical tensor products under assumptions on the classical factor."
       ],
-      "evidence_signal": "The abstract reports numerical decoding simulations alongside formal results, but provides no quantitative performance metrics.",
-      "watch_item": "Applicability and threshold preservation depend on the equivalence conditions; practical mapping overhead must also be assessed.",
+      "evidence_signal": "The abstract reports formal results and numerical decoding simulations, but gives no quantitative performance or runtime figures.",
+      "watch_item": "Threshold preservation is conditional; practical accuracy and speed require checking the equivalence assumptions and mapping overhead for each code.",
       "hashtags": [
         "#QuantumErrorCorrection",
         "#QuantumComputing",
+        "#DecodingAlgorithms",
         "#FaultTolerance",
-        "#QuantumDecoding",
-        "#DecodingEquivalences"
+        "#QuantumCodes"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -638,7 +638,7 @@
       "paper_title": "A General Framework for Decoding Equivalences",
       "paper_date": "2026-12-10",
       "paper_category": "Quantum Error Correction",
-      "generated_at": "2026-12-12T03:02:04",
+      "generated_at": "2026-12-13T01:49:12",
       "generator": "openai"
     }
   },
@@ -667,17 +667,17 @@
         "url": "https://arxiv.org/pdf/2612.16311v1"
       }
     ],
-    "score": 75,
+    "score": 70,
     "infographic": {
-      "key_insight": "LA-CNN uses syndromes and delayed atom-loss heralds to decode quantum LDPC codes accurately without reconstructing shot-specific error models or iterative decoding.",
+      "key_insight": "LA-CNN uses syndrome data and delayed atom-loss heralds to decode quantum LDPC codes accurately without reconstructing a shot-specific error model or running iterative decoding.",
       "engineering_relevance": "A fixed computational graph and stateless sliding windows support predictable GPU latency and continuous decoding with constant inference memory.",
       "method": [
         "Infer logical errors directly from syndromes and delayed erasure information.",
         "Use a loss-aware neural decoder with a fixed computational graph.",
-        "Apply stateless sliding-window inference for long-running operation."
+        "Apply stateless sliding-window inference to long syndrome streams."
       ],
-      "evidence_signal": "Circuit-level simulations of a bivariate bicycle code achieved a per-round, per-logical-qubit error rate of 3.9×10⁻⁸ at physical error rate 10⁻³ and 60% loss fraction—4.4× better than uniform-mixture Relay-BP—with six-round GPU decoding averaging 0.249 ms and sustained inference over 9,216 rounds.",
-      "watch_item": "Results are simulation-based; robustness to hardware noise mismatch and end-to-end real-time integration remain to be established.",
+      "evidence_signal": "Circuit-level simulations report a per-round, per-logical-qubit error rate of 3.9×10⁻⁸ at physical error rate 10⁻³ and 60% loss fraction—4.4× lower than uniform-mixture Relay-BP—plus 0.249 ms mean and 0.306 ms 99th-percentile GPU latency for six rounds, with sustained decoding over 9,216 rounds.",
+      "watch_item": "Results are simulation-based; robustness to hardware noise mismatch and end-to-end real-time integration remains to be established.",
       "hashtags": [
         "#QuantumErrorCorrection",
         "#QuantumLDPC",
@@ -691,7 +691,7 @@
       "paper_title": "Streaming Neural Decoding of Quantum LDPC Codes with Delayed Erasures Information",
       "paper_date": "2026-12-10",
       "paper_category": "Quantum Error Correction",
-      "generated_at": "2026-12-12T03:02:06",
+      "generated_at": "2026-12-13T01:49:14",
       "generator": "openai"
     }
   },
@@ -721,17 +721,17 @@
         "url": "https://arxiv.org/pdf/2612.17208v1"
       }
     ],
-    "score": 74,
+    "score": 69,
     "infographic": {
-      "key_insight": "For every fixed depth p, constructed oracle problems let p-layer QAOA find an optimum with near certainty while any quantum algorithm using fewer than p evaluation queries has exponentially small average success.",
-      "engineering_relevance": "The results establish circuit depth as a provable computational resource for standard QAOA, motivating depth-aware algorithm design without demonstrating practical hardware advantage.",
+      "key_insight": "For every fixed depth p, constructed oracle problems are solved by p-layer QAOA with near-certain success but have exponentially small success probability for any quantum algorithm using fewer than p evaluation queries.",
+      "engineering_relevance": "The result establishes circuit depth as a provable computational resource for standard QAOA, without demonstrating an advantage on practical optimization tasks.",
       "method": [
-        "Construct classically hard ensembles of oracle optimization objectives on N-bit strings.",
-        "Use uniform initialization, the standard transverse-field mixer, and fixed instance-independent angles in p-layer QAOA.",
-        "Prove evaluation-query lower bounds and construct a single oracle exhibiting strict QAOA and quantum-search hierarchies."
+        "Construct hard ensembles of oracle objectives on N-bit strings.",
+        "Use a uniform initial state, standard transverse-field mixer, and fixed instance-independent QAOA angles.",
+        "Prove quantum and classical query lower bounds and strict depth hierarchies."
       ],
-      "evidence_signal": "Theoretical proofs give p-layer QAOA success of 1−2^{−Ω(N)} on every ensemble instance, versus at most 2^{−Ω(N)} average success for quantum algorithms with fewer than p queries or randomized adaptive classical algorithms with 2^{o(N)} queries.",
-      "watch_item": "The separation concerns constructed oracle problems under coherent modular-addition evaluation access, so it does not establish advantage on practical optimization workloads or noisy hardware.",
+      "evidence_signal": "Theoretical proofs show success of 1−2^{−Ω(N)} for p-layer QAOA on every constructed instance, versus at most 2^{−Ω(N)} ensemble-average success for quantum algorithms using fewer than p queries or adaptive randomized classical algorithms using 2^{o(N)} queries.",
+      "watch_item": "These separations rely on constructed oracles and a specified evaluation-access model; practical oracle implementation costs and noisy-hardware performance remain unestablished.",
       "hashtags": [
         "#QAOA",
         "#QuantumAlgorithms",
@@ -745,7 +745,7 @@
       "paper_title": "The Power of Depth in QAOA",
       "paper_date": "2026-12-10",
       "paper_category": "Quantum Algorithms",
-      "generated_at": "2026-12-12T03:02:07",
+      "generated_at": "2026-12-13T01:49:16",
       "generator": "openai"
     }
   },
@@ -774,20 +774,20 @@
         "url": "https://arxiv.org/pdf/2612.16200v1"
       }
     ],
-    "score": 74,
+    "score": 69,
     "infographic": {
       "key_insight": "Tailoring quantum error correction codes to device-specific biased, spatially non-uniform, and correlated noise can substantially improve logical performance.",
-      "engineering_relevance": "Optimizing a small repeating patch offers a low-cost route to better QEC performance, with a search space that does not grow with code size.",
+      "engineering_relevance": "Small repeating-patch Clifford deformations offer a low-cost route to better QEC performance without a search space that grows with code size.",
       "method": [
-        "Optimize local Clifford deformations on a repeating qubit patch.",
+        "Optimize a repeating qubit patch using Clifford deformations.",
         "Compare with global Clifford deformation and direct code search.",
         "Evaluate surface, color, and bivariate bicycle codes under code-capacity and circuit-level noise."
       ],
-      "evidence_signal": "Under strong bias, patch deformation improved logical performance by 30–90× for the largest codes studied and approached the gains from global deformation.",
-      "watch_item": "Optimization requires representative device-noise models: code-capacity results transfer poorly to circuit-level settings, and underestimating noise bias can hurt performance.",
+      "evidence_signal": "Under strong noise bias, patch deformation improved logical performance by 30–90× for the largest codes studied, while direct search often found the best small codes.",
+      "watch_item": "Optimization requires a representative noise model: code-capacity deformations transfer poorly to circuit-level settings, and underestimating noise bias can hurt performance.",
       "hashtags": [
-        "#QuantumComputing",
         "#QuantumErrorCorrection",
+        "#QuantumComputing",
         "#BiasedNoise",
         "#QuantumHardware",
         "#CodeOptimization"
@@ -798,7 +798,61 @@
       "paper_title": "Optimizing Quantum Error Correction Codes for Biased Noise with Spatial Non-Uniformity and Correlations",
       "paper_date": "2026-12-10",
       "paper_category": "Quantum Hardware",
-      "generated_at": "2026-12-12T03:02:10",
+      "generated_at": "2026-12-13T01:49:18",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-10-arxiv-physiological_parameter_recovery_from_few_qubit_quantum_encodings_of_biosignals",
+    "arxiv_id": "2612.16002v1",
+    "date": "2026-12-10",
+    "title": "Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals",
+    "authors": "Deepak Bolleddu, Yan Li, Prabal Datta Barua, Edward J. Ciaccio, U Rajendra Acharya",
+    "abstract": "Quantum machine learning models for biosignals encode signal descriptors into a few qubits, but it is unclear how accurately physiological parameters can be recovered after this step. We compared five quantum encoders across voice, electrocardiography (ECG), photoplethysmography (PPG) and electroencephalography (EEG). Synthetic signals with 33 known generating parameters enabled recovery assessment. Separate analyses evaluated prediction changes on four clinical datasets. At 12 qubits, half-range product encoding kept 85\\% of raw-descriptor recovery for voice and at least 95\\% for ECG, PPG and EEG. Classical principal component analysis (PCA) matched to the product-state dimension bound lost at most 6\\%. Angle encoding after PCA kept 33--80\\%. Halving the rotation range raised mean recovery in all four signals. Moving qubits towards the vocal-tract register increased F1 and F3 recovery by 8\\% and 19\\% but reduced speed-quotient and return-phase recovery by 18\\% and 28\\% relative to equal allocation. These directions recurred on a separately generated 1,500-item test set. In angle-PCA with fixed inputs, adding controlled-Z (CZ) gates lowered mean recovery by 5--43\\% relative to no CZ under the standard readout. Adjusting the observables restored no-CZ scores. Half-range product encoding changed clinical breathiness and PPG age $R^2$ by $-0.049$ (95\\% paired interval $[-0.080,-0.018]$) and $-0.064$ ($[-0.127,-0.007]$), approximately 11\\% below raw scores. Angle-PCA lowered these scores by 79\\% and 85\\%. Encoder studies should report rotation range, qubit allocation and measured observables.",
+    "category": "Quantum Machine Learning",
+    "source": "arXiv",
+    "published": "2026-12-10T02:14:31Z",
+    "updated": "2026-12-10T02:14:31Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "quant-ph"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.16002v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.16002v1"
+      }
+    ],
+    "score": 69,
+    "infographic": {
+      "key_insight": "At 12 qubits, half-range product encoding retained 85% of raw-descriptor physiological parameter recovery for voice and at least 95% for ECG, PPG and EEG.",
+      "engineering_relevance": "Rotation range, qubit allocation and measured observables materially affect information recovery, making encoder configuration a critical engineering choice.",
+      "method": [
+        "Compare five quantum encoders across synthetic voice, ECG, PPG and EEG signals with 33 known generating parameters.",
+        "Benchmark recovery against raw descriptors and dimension-matched classical PCA.",
+        "Vary rotation range, qubit allocation and CZ gates; separately assess prediction changes on four clinical datasets."
+      ],
+      "evidence_signal": "Recovery trends recurred on a separately generated 1,500-item test set; clinically, half-range product encoding reduced breathiness and PPG age R² by approximately 11% relative to raw scores.",
+      "watch_item": "High synthetic recovery does not guarantee preserved clinical prediction, and dimension-matched classical PCA lost at most 6%, providing a strong nonquantum baseline.",
+      "hashtags": [
+        "#QuantumMachineLearning",
+        "#Biosignals",
+        "#QuantumEncoding",
+        "#PhysiologicalModeling",
+        "#ComputationalEngineering"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-10-arxiv-physiological_parameter_recovery_from_few_qubit_quantum_encodings_of_biosignals",
+      "paper_title": "Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals",
+      "paper_date": "2026-12-10",
+      "paper_category": "Quantum Machine Learning",
+      "generated_at": "2026-12-13T01:49:20",
       "generator": "openai"
     }
   },
@@ -829,22 +883,22 @@
         "url": "https://arxiv.org/pdf/2612.14103v1"
       }
     ],
-    "score": 74,
+    "score": 69,
     "infographic": {
-      "key_insight": "A logical compiler for QLDPC codes reduces Pauli-based computation depth by parallelizing commuting non-Clifford operations while adapting execution to limited magic-state supply.",
-      "engineering_relevance": "Jointly optimizing operation schedules and Pauli representations can reduce logical runtime and code-surgery space overhead in fault-tolerant quantum architectures.",
+      "key_insight": "A QLDPC-aware logical compiler reduces Pauli-based computation depth by parallelizing commuting non-Clifford operations while adapting execution to limited magic-state supply.",
+      "engineering_relevance": "Co-optimizing execution schedules and Pauli representations can reduce logical runtime and code-surgery space overhead in fault-tolerant quantum architectures.",
       "method": [
-        "Use graph-based scheduling to group commuting operations into minimum-depth batches.",
-        "Exploit gaps between magic-state deliveries to lower Pauli weights through generator shuffling and selective Clifford reintroduction.",
+        "Use graph-based scheduling to batch commuting operations under magic-state factory supply constraints.",
+        "Exploit delivery gaps to lower Pauli weights through generator shuffling and selective Clifford reintroduction.",
         "Formally verify key compiler transformations in Lean 4."
       ],
-      "evidence_signal": "Across 63 QASMBench and 11 FTCircuitBench Hamiltonian-simulation circuits, the compiler reports average logical-depth reductions of 30–70% versus a greedy parallelizer, plus 18.6–25.0% lower space overhead through canonicalization for a representative factory and code configuration.",
-      "watch_item": "Benefits depend on magic-state throughput and code configuration; reported logical-resource savings do not establish end-to-end hardware performance.",
+      "evidence_signal": "Across 63 QASMBench and 11 FTCircuitBench Hamiltonian-simulation circuits, reported average logical-depth reductions are 30–70% versus a greedy parallelizer, with canonicalization further reducing space overhead by 18.6–25.0% for a representative factory and code configuration.",
+      "watch_item": "Benefits depend on factory throughput and code configuration; logical-level improvements do not alone establish end-to-end hardware performance.",
       "hashtags": [
         "#QuantumComputing",
-        "#FaultTolerance",
         "#QLDPC",
         "#QuantumCompilation",
+        "#FaultTolerance",
         "#PauliBasedComputation"
       ],
       "model": "gpt-6.1-sol",
@@ -853,7 +907,7 @@
       "paper_title": "Logical Compiler for Pauli-based Computation with QLDPC Codes",
       "paper_date": "2026-12-08",
       "paper_category": "Quantum Simulation",
-      "generated_at": "2026-12-12T03:02:12",
+      "generated_at": "2026-12-13T01:49:21",
       "generator": "openai"
     }
   },
@@ -882,22 +936,22 @@
         "url": "https://arxiv.org/pdf/2612.16784v1"
       }
     ],
-    "score": 72,
+    "score": 67,
     "infographic": {
       "key_insight": "Bosonic Born machines can be trained entirely classically on integer-valued outputs, including photon collisions, while reserving quantum hardware for sampling.",
-      "engineering_relevance": "This approach avoids quantum measurement costs during training and may reduce the number of modes needed by retaining non-binary outputs.",
+      "engineering_relevance": "The framework avoids quantum measurement costs during training and suggests that non-binary outputs can reduce mode requirements without compromising training performance.",
       "method": [
         "Express maximum mean discrepancy through target and model characteristic functions.",
-        "Choose kernels and group structures suited to integer-valued data.",
-        "Efficiently estimate phase-shifter expectations classically for Boson Sampling and displaced Gaussian Boson Sampling."
+        "Choose kernels and underlying group structures to suit integer-valued data.",
+        "Classically estimate phase-shifter expectation values for Boson Sampling and displaced Gaussian Boson Sampling."
       ],
-      "evidence_signal": "Experiments on synthetic and real-world datasets used models with up to 1,024 modes and 6,297,600 parameters, suggesting fewer modes can preserve training performance when non-binary outcomes are retained.",
-      "watch_item": "The efficient classical training result applies to specified model families and loss formulations, not arbitrary quantum generative models.",
+      "evidence_signal": "Synthetic and real-world evaluations used models with up to 1,024 modes and 6,297,600 parameters.",
+      "watch_item": "Efficient classical training is established for specific bosonic models and compatible losses, not arbitrary quantum generative architectures.",
       "hashtags": [
         "#QuantumMachineLearning",
         "#BornMachines",
         "#BosonSampling",
-        "#GenerativeModels",
+        "#GenerativeModeling",
         "#ClassicalTraining"
       ],
       "model": "gpt-6.1-sol",
@@ -906,7 +960,7 @@
       "paper_title": "Efficient classical training of bosonic Born machines beyond binary outputs",
       "paper_date": "2026-12-10",
       "paper_category": "Quantum Machine Learning",
-      "generated_at": "2026-12-12T03:02:13",
+      "generated_at": "2026-12-13T01:49:23",
       "generator": "openai"
     }
   },
@@ -935,23 +989,23 @@
         "url": "https://arxiv.org/pdf/2612.15922v1"
       }
     ],
-    "score": 71,
+    "score": 66,
     "infographic": {
-      "key_insight": "Sampling one compensated boundary jump per step and optimizing time steps reduces circuit overhead and steady-state preparation steps in boundary-driven quantum spin chains.",
-      "engineering_relevance": "Endpoint-local circuits using N+2 qubits offer a lower-overhead route to simulating dissipative transport on quantum hardware.",
+      "key_insight": "Sampling one compensated boundary jump per step and optimizing time steps reduces circuit overhead for preparing nonequilibrium steady states in open spin chains.",
+      "engineering_relevance": "Endpoint-local circuits using N+2 qubits lower entangling-gate and reset overhead, helping make dissipative quantum simulations more practical on constrained hardware.",
       "method": [
-        "Benchmark coherent shared-label, dynamic feed-forward, and rate-weighted randomized dissipation circuits.",
-        "Sample one compensated boundary jump per Lie–Trotter step to reduce two-qubit gates and resets.",
-        "Optimize an offline warped-cosine schedule with coarse early steps and fine final steps, validated by exact covariance propagation."
+        "Benchmark shared-label dilations, dynamic feed-forward circuits, and rate-weighted randomized dissipation.",
+        "Sample one compensated boundary jump per Lie–Trotter step.",
+        "Optimize an offline warped-cosine schedule with coarse initial steps and fine final steps."
       ],
-      "evidence_signal": "Resource scaling through N=100 and ten-site IBM-Phoenix experiments support the approach, with time-step scheduling reducing step counts by over 80%, reaching 85.6% at N=100, and transferring effectively to interacting XXZ chains.",
-      "watch_item": "Per-circuit compression must be weighed against statistical sampling costs and observable-dependent error mitigation.",
+      "evidence_signal": "Exact covariance validation and resource scaling through N=100 show step-count reductions up to 85.6%, alongside ten-site IBM-Phoenix experiments and transfer to interacting XXZ chains.",
+      "watch_item": "Per-circuit compression must be balanced against statistical sampling costs, stationary-state bias, and observable-dependent error mitigation.",
       "hashtags": [
         "#QuantumSimulation",
         "#OpenQuantumSystems",
         "#QuantumComputing",
         "#CircuitOptimization",
-        "#QuantumTransport"
+        "#NonequilibriumPhysics"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -959,7 +1013,7 @@
       "paper_title": "Benchmarking Boundary-Driven Open-System Simulation with Optimized Circuits and Time Steps",
       "paper_date": "2026-12-10",
       "paper_category": "Quantum Simulation",
-      "generated_at": "2026-12-12T03:02:15",
+      "generated_at": "2026-12-13T01:49:25",
       "generator": "openai"
     }
   },
@@ -988,23 +1042,23 @@
         "url": "https://arxiv.org/pdf/2612.15363v1"
       }
     ],
-    "score": 71,
+    "score": 66,
     "infographic": {
-      "key_insight": "Directly exploiting finite-difference stencils enables O(log N) two-qubit gates and depth per wave-simulation time step at fixed coefficient-approximation size, even with nearest-neighbor routing on a line.",
-      "engineering_relevance": "The construction offers a hardware-aware route to quantum simulation of waves in heterogeneous media, where varying wave speed prevents Fourier diagonalization.",
+      "key_insight": "At fixed coefficient-approximation complexity, variable-speed wave propagation can be simulated with O(log N) two-qubit gates and depth per Strang time step, even on nearest-neighbor line hardware.",
+      "engineering_relevance": "The construction reduces per-step circuit costs for heterogeneous-wave simulations without requiring all-to-all qubit connectivity.",
       "method": [
-        "Use controlled shifts to align amplitudes coupled across grid edges.",
-        "Implement each weighted-shift factor with a position-dependent rotation, exactly for arbitrary edge weights.",
-        "Compile smooth variable-speed coefficients using piecewise-linear interpolation on K intervals and combine factors with Strang time stepping."
+        "Exploit the finite-difference stencil directly rather than expanding the wave operator into Pauli strings.",
+        "Use controlled shifts and position-dependent rotations to implement weighted grid-edge couplings exactly.",
+        "Compile smooth variable-speed coefficients using piecewise-linear approximation over K intervals."
       ],
-      "evidence_signal": "Simulations and transpilation to IBM Miami, Torino, and Brisbane support logarithmic depth per time step; analysis bounds coefficient-interpolation displacement error by O(K⁻²), growing at most linearly in time and independently of grid resolution.",
-      "watch_item": "The logarithmic resource scaling assumes fixed K; tighter coefficient accuracy requires increasing K, and transpilation does not establish noisy-hardware performance or quantum advantage.",
+      "evidence_signal": "Simulations and transpilation to IBM Miami, Torino, and Brisbane support logarithmic per-step depth; the analysis bounds coefficient-interpolation displacement error by O(K⁻²), growing at most linearly in time independently of grid resolution.",
+      "watch_item": "Logarithmic scaling assumes fixed K; tighter accuracy targets may require more intervals, and transpilation results do not establish noisy-hardware performance or end-to-end quantum advantage.",
       "hashtags": [
         "#QuantumSimulation",
         "#WavePropagation",
         "#QuantumAlgorithms",
         "#ScientificComputing",
-        "#HardwareAwareComputing"
+        "#QuantumHardware"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -1012,62 +1066,7 @@
       "paper_title": "Quantum Simulation of Wave Propagation in Heterogeneous Media: Logarithmic Gate Counts per Time-step on General Hardware Topology",
       "paper_date": "2026-12-09",
       "paper_category": "Quantum Simulation",
-      "generated_at": "2026-12-12T03:02:17",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-10-arxiv-glutathione_reactivity_of_covalent_warheads_laying_the_groundwork_for_fault_tolerant_quant",
-    "arxiv_id": "2612.16840v1",
-    "date": "2026-12-10",
-    "title": "Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery",
-    "authors": "Borna Zandkarimi, Christopher Malbon, Abhishek Mitra, Buu Pham, Cristian Cortes, Paola Bisignano",
-    "abstract": "Fault-tolerant quantum computing (FTQC) could improve molecular electronic-structure predictions, but its near-term value for drug discovery requires experimentally grounded targets. We develop a quantum-classical workflow for predicting glutathione (GSH) reactivity of covalent warheads and benchmark activation free energies against measurements for 50 compounds. Density functional theory (DFT) gives a mean absolute error (MAE) of 6.0 kcal/mol and systematically underestimates reaction barriers. Coupled-cluster singles and doubles with complete-basis-set correction (CCSD/CBS) lowers the MAE to 1.9 kcal/mol and gives a Spearman rank correlation of 0.70. For four diverse warheads, density matrix renormalization group (DMRG) calculations extrapolated to infinite bond dimension reveal coupled-cluster correlation-energy errors of up to 7 kcal/mol. Nevertheless, reactant and transition-state errors largely cancel, keeping barrier errors at or below 0.6 kcal/mol across these cases. Thus, accurate barriers alone do not establish that coupled-cluster correlation energies are accurate, and the extent of cancellation cannot be known in advance. We use these results to define an Additive-Subtractive Composite Reaction-Energy (A-SCORE) workflow that combines full-system coupled-cluster energies, complete-basis-set corrections, active-space corrections, and DFT thermal and entropic contributions. The active-space correction maps to quantum phase estimation. Resource estimates for four transition states span 247-1224 logical qubits, depending on the space-time tradeoff; even the largest active space (84 electrons in 59 orbitals) requires 426 logical qubits at maximum batching, suggesting that all targets may fall within the logical-qubit budgets projected for near-term FTQC hardware. These results establish GSH reactivity as an experimentally validated benchmark for FTQC in drug discovery.",
-    "category": "Quantum Error Correction",
-    "source": "arXiv",
-    "published": "2026-12-10T14:35:54Z",
-    "updated": "2026-12-10T14:35:54Z",
-    "primary_category": "physics.chem-ph",
-    "categories": [
-      "physics.chem-ph",
-      "physics.comp-ph",
-      "quant-ph"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.16840v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.16840v1"
-      }
-    ],
-    "score": 70,
-    "infographic": {
-      "key_insight": "Glutathione reactivity provides an experimentally grounded drug-discovery benchmark for fault-tolerant quantum computing, while accurate reaction barriers can conceal substantial electronic-energy errors.",
-      "engineering_relevance": "Estimated requirements of 247–1224 logical qubits identify concrete molecular targets for FTQC planning, with batching trading runtime for lower qubit counts.",
-      "method": [
-        "Benchmark DFT and CCSD/CBS activation free energies against measurements for 50 covalent warheads.",
-        "Use extrapolated DMRG calculations on four warheads to assess correlation-energy errors and barrier-error cancellation.",
-        "Combine coupled-cluster, basis-set, active-space, and DFT thermal corrections in A-SCORE, mapping the active-space correction to quantum phase estimation."
-      ],
-      "evidence_signal": "CCSD/CBS reduced barrier MAE from DFT’s 6.0 to 1.9 kcal/mol with Spearman correlation 0.70; four DMRG cases showed correlation-energy errors up to 7 kcal/mol but barrier errors no greater than 0.6 kcal/mol.",
-      "watch_item": "Error cancellation is not predictable in advance, and logical-qubit estimates alone do not establish practical runtime or physical-hardware feasibility.",
-      "hashtags": [
-        "#FaultTolerantQuantumComputing",
-        "#QuantumChemistry",
-        "#DrugDiscovery",
-        "#CovalentWarheads",
-        "#QuantumResourceEstimation"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-10-arxiv-glutathione_reactivity_of_covalent_warheads_laying_the_groundwork_for_fault_tolerant_quant",
-      "paper_title": "Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery",
-      "paper_date": "2026-12-10",
-      "paper_category": "Quantum Error Correction",
-      "generated_at": "2026-12-12T03:02:19",
+      "generated_at": "2026-12-13T01:49:27",
       "generator": "openai"
     }
   }

@@ -1,12 +1,12 @@
 {
-  "key_insight": "LA-CNN uses syndrome data and delayed atom-loss heralds to decode quantum LDPC codes accurately without reconstructing a shot-specific error model or running iterative decoding.",
-  "engineering_relevance": "A fixed computational graph and stateless sliding windows support predictable GPU latency and continuous decoding with constant inference memory.",
+  "key_insight": "LA-CNN uses syndromes and delayed atom-loss heralds to predict logical errors directly, combining accurate quantum LDPC decoding with predictable latency and continuous operation.",
+  "engineering_relevance": "A fixed computational graph avoids shot-dependent error-model reconstruction and iterative decoding, supporting low-latency processing for neutral-atom quantum error correction.",
   "method": [
-    "Infer logical errors directly from syndromes and delayed erasure information.",
-    "Use a loss-aware neural decoder with a fixed computational graph.",
-    "Apply stateless sliding-window inference to long syndrome streams."
+    "Infer logical errors from syndromes and delayed erasure information with a loss-aware neural decoder.",
+    "Decode six syndrome rounds per shot using a fixed computational graph.",
+    "Use stateless sliding-window inference for long-running decoding with constant inference memory."
   ],
-  "evidence_signal": "Circuit-level simulations report a per-round, per-logical-qubit error rate of 3.9×10⁻⁸ at physical error rate 10⁻³ and 60% loss fraction—4.4× lower than uniform-mixture Relay-BP—plus 0.249 ms mean and 0.306 ms 99th-percentile GPU latency for six rounds, with sustained decoding over 9,216 rounds.",
+  "evidence_signal": "Circuit-level bivariate bicycle code simulations report a per-round, per-logical-qubit error rate of 3.9×10⁻⁸ at physical error rate 10⁻³ and 60% loss fraction, 4.4× better than uniform-mixture Relay-BP; consumer-GPU latency averages 0.249 ms (99th percentile: 0.306 ms), with sustained decoding over 9,216 rounds.",
   "watch_item": "Results are simulation-based; robustness to hardware noise mismatch and end-to-end real-time integration remains to be established.",
   "hashtags": [
     "#QuantumErrorCorrection",
@@ -21,6 +21,6 @@
   "paper_title": "Streaming Neural Decoding of Quantum LDPC Codes with Delayed Erasures Information",
   "paper_date": "2026-12-10",
   "paper_category": "Quantum Error Correction",
-  "generated_at": "2026-12-13T01:49:14",
+  "generated_at": "2026-12-14T01:34:22",
   "generator": "openai"
 }

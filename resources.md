@@ -1,6 +1,6 @@
 # AI quantum computing Progress Public Resources
 
-Generated: 2026-12-13
+Generated: 2026-12-14
 Public site: https://dutoaa.github.io/quantum-computing-progress/
 
 ## 1. qSHIFT$^+$: Higher-Order Simulation of Density-Matrix Dynamics via Signed Ensembles

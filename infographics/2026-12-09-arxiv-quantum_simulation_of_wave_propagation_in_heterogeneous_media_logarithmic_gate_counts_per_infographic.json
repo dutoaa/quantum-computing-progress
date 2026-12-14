@@ -1,13 +1,13 @@
 {
-  "key_insight": "At fixed coefficient-approximation complexity, variable-speed wave propagation can be simulated with O(log N) two-qubit gates and depth per Strang time step, even on nearest-neighbor line hardware.",
-  "engineering_relevance": "The construction reduces per-step circuit costs for heterogeneous-wave simulations without requiring all-to-all qubit connectivity.",
+  "key_insight": "Exploiting finite-difference stencil structure enables variable-speed wave simulation with O(log N) two-qubit gates and depth per Strang time step at fixed interpolation complexity.",
+  "engineering_relevance": "The construction supports heterogeneous-wave simulation on connectivity-limited quantum hardware, requiring only a path of 2 log(N) qubits.",
   "method": [
-    "Exploit the finite-difference stencil directly rather than expanding the wave operator into Pauli strings.",
-    "Use controlled shifts and position-dependent rotations to implement weighted grid-edge couplings exactly.",
-    "Compile smooth variable-speed coefficients using piecewise-linear approximation over K intervals."
+    "Use controlled shifts to align amplitudes coupled across grid edges.",
+    "Implement each weighted-shift factor with a position-dependent rotation, exactly for arbitrary edge weights.",
+    "Compile smooth variable-speed rotations using piecewise-linear interpolation over K intervals."
   ],
-  "evidence_signal": "Simulations and transpilation to IBM Miami, Torino, and Brisbane support logarithmic per-step depth; the analysis bounds coefficient-interpolation displacement error by O(K⁻²), growing at most linearly in time independently of grid resolution.",
-  "watch_item": "Logarithmic scaling assumes fixed K; tighter accuracy targets may require more intervals, and transpilation results do not establish noisy-hardware performance or end-to-end quantum advantage.",
+  "evidence_signal": "Simulations and transpilation to IBM Miami, Torino, and Brisbane support O(log N) depth per time step; analysis bounds interpolation-induced displacement error by O(K⁻²), growing at most linearly with time and independently of grid resolution.",
+  "watch_item": "The logarithmic scaling assumes fixed K; tighter accuracy targets may require more interpolation intervals, and transpilation does not establish noisy-hardware performance.",
   "hashtags": [
     "#QuantumSimulation",
     "#WavePropagation",
@@ -21,6 +21,6 @@
   "paper_title": "Quantum Simulation of Wave Propagation in Heterogeneous Media: Logarithmic Gate Counts per Time-step on General Hardware Topology",
   "paper_date": "2026-12-09",
   "paper_category": "Quantum Simulation",
-  "generated_at": "2026-12-13T01:49:27",
+  "generated_at": "2026-12-14T01:34:34",
   "generator": "openai"
 }

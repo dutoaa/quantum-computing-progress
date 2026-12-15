@@ -1,164 +1,164 @@
 # AI quantum computing Progress Public Resources
 
-Generated: 2026-12-14
+Generated: 2026-12-15
 Public site: https://dutoaa.github.io/quantum-computing-progress/
 
-## 1. qSHIFT$^+$: Higher-Order Simulation of Density-Matrix Dynamics via Signed Ensembles
+## 1. ArcQML: A Rust-native Quantum Machine Learning Framework
 
-- Date: 2026-12-10
-- Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2612.16733v1
-- PDF: https://arxiv.org/pdf/2612.16733v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-qshift_higher_order_simulation_of_density_matrix_dynamics_via_signed_ensembles_infographic.json
-
-## 2. Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction
-
-- Date: 2026-12-10
-- Category: Quantum Error Correction
-- arXiv: https://arxiv.org/abs/2612.17014v1
-- PDF: https://arxiv.org/pdf/2612.17014v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-learning_atom_loss_with_scalable_neural_decoders_for_quantum_error_correction_infographic.json
-
-## 3. Performant Generative AI with Quantum Priors
-
-- Date: 2026-12-09
-- Category: Quantum Machine Learning
-- arXiv: https://arxiv.org/abs/2612.15807v1
-- PDF: https://arxiv.org/pdf/2612.15807v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-09-arxiv-performant_generative_ai_with_quantum_priors_infographic.json
-
-## 4. The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks
-
-- Date: 2026-12-09
-- Category: Quantum Error Correction
-- arXiv: https://arxiv.org/abs/2612.14542v1
-- PDF: https://arxiv.org/pdf/2612.14542v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-09-arxiv-the_cost_of_nonlinearity_in_fault_tolerant_quantum_neural_networks_infographic.json
-
-## 5. High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise
-
-- Date: 2026-12-10
-- Category: Quantum Error Correction
-- arXiv: https://arxiv.org/abs/2612.17296v1
-- PDF: https://arxiv.org/pdf/2612.17296v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-high_rate_quantum_ldpc_codes_on_a_near_term_shuttling_spin_qubit_processor_under_correlate_infographic.json
-
-## 6. EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles
-
-- Date: 2026-12-10
-- Category: Quantum Machine Learning
-- arXiv: https://arxiv.org/abs/2612.16842v1
-- PDF: https://arxiv.org/pdf/2612.16842v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-ensemblecut_a_hierarchical_execution_framework_for_resource_constrained_heterogeneous_quan_infographic.json
-
-## 7. QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams
-
-- Date: 2026-12-10
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.15933v1
-- PDF: https://arxiv.org/pdf/2612.15933v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-quantumbenchphase_a_quantum_simulation_and_benchmarking_library_for_generating_phase_diagr_infographic.json
-
-## 8. Quantum Simulation of Non-Markovian Open Quantum Dynamics
-
-- Date: 2026-12-09
-- Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2612.14303v1
-- PDF: https://arxiv.org/pdf/2612.14303v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-09-arxiv-quantum_simulation_of_non_markovian_open_quantum_dynamics_infographic.json
-
-## 9. A Distributed Fault-Tolerant Quantum Computing Architecture Matching Monolithic Running Times
-
-- Date: 2026-12-10
-- Category: Quantum Error Correction
-- arXiv: https://arxiv.org/abs/2612.17131v1
-- PDF: https://arxiv.org/pdf/2612.17131v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-a_distributed_fault_tolerant_quantum_computing_architecture_matching_monolithic_running_ti_infographic.json
-
-## 10. Parallel embedding for efficient magic in high-rate qLDPC codes
-
-- Date: 2026-12-10
-- Category: Quantum Error Correction
-- arXiv: https://arxiv.org/abs/2612.17243v1
-- PDF: https://arxiv.org/pdf/2612.17243v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-parallel_embedding_for_efficient_magic_in_high_rate_qldpc_codes_infographic.json
-
-## 11. Exact Quadratic Functional Boosting for IQP Circuit Born Machines
-
-- Date: 2026-12-10
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.17060v1
-- PDF: https://arxiv.org/pdf/2612.17060v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-exact_quadratic_functional_boosting_for_iqp_circuit_born_machines_infographic.json
-
-## 12. A General Framework for Decoding Equivalences
-
-- Date: 2026-12-10
-- Category: Quantum Error Correction
-- arXiv: https://arxiv.org/abs/2612.17210v1
-- PDF: https://arxiv.org/pdf/2612.17210v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-a_general_framework_for_decoding_equivalences_infographic.json
-
-## 13. Streaming Neural Decoding of Quantum LDPC Codes with Delayed Erasures Information
-
-- Date: 2026-12-10
-- Category: Quantum Error Correction
-- arXiv: https://arxiv.org/abs/2612.16311v1
-- PDF: https://arxiv.org/pdf/2612.16311v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-streaming_neural_decoding_of_quantum_ldpc_codes_with_delayed_erasures_information_infographic.json
-
-## 14. The Power of Depth in QAOA
-
-- Date: 2026-12-10
+- Date: 2026-12-14
 - Category: Quantum Algorithms
-- arXiv: https://arxiv.org/abs/2612.17208v1
-- PDF: https://arxiv.org/pdf/2612.17208v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-the_power_of_depth_in_qaoa_infographic.json
+- arXiv: https://arxiv.org/abs/2612.22530v1
+- PDF: https://arxiv.org/pdf/2612.22530v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-arcqml_a_rust_native_quantum_machine_learning_framework_infographic.json
 
-## 15. Optimizing Quantum Error Correction Codes for Biased Noise with Spatial Non-Uniformity and Correlations
+## 2. Variational quantum algorithms for charge diffusion through multi-layered electrolyzer membranes
 
-- Date: 2026-12-10
+- Date: 2026-12-14
+- Category: Quantum Algorithms
+- arXiv: https://arxiv.org/abs/2612.22181v1
+- PDF: https://arxiv.org/pdf/2612.22181v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-variational_quantum_algorithms_for_charge_diffusion_through_multi_layered_electrolyzer_mem_infographic.json
+
+## 3. Agentic AI Optimization of a Verifiable $1/\sqrt{x}$ Quantum Circuit
+
+- Date: 2026-12-12
+- Category: Quantum Optimization
+- arXiv: https://arxiv.org/abs/2612.20052v1
+- PDF: https://arxiv.org/pdf/2612.20052v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-12-arxiv-agentic_ai_optimization_of_a_verifiable_1_sqrt_x_quantum_circuit_infographic.json
+
+## 4. Coherent Quantum Hamiltonian Optimization
+
+- Date: 2026-12-14
+- Category: Quantum Simulation
+- arXiv: https://arxiv.org/abs/2612.22259v1
+- PDF: https://arxiv.org/pdf/2612.22259v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-coherent_quantum_hamiltonian_optimization_infographic.json
+
+## 5. QFedSGD: A Quantum Federated SGD with Bounded Latency
+
+- Date: 2026-12-12
+- Category: Quantum Algorithms
+- arXiv: https://arxiv.org/abs/2612.19836v1
+- PDF: https://arxiv.org/pdf/2612.19836v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-12-arxiv-qfedsgd_a_quantum_federated_sgd_with_bounded_latency_infographic.json
+
+## 6. From Optical Noise to Fault-Tolerant Logical Gates in Photonic Quantum Computing
+
+- Date: 2026-12-14
+- Category: Quantum Error Correction
+- arXiv: https://arxiv.org/abs/2612.22642v1
+- PDF: https://arxiv.org/pdf/2612.22642v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-from_optical_noise_to_fault_tolerant_logical_gates_in_photonic_quantum_computing_infographic.json
+
+## 7. Simultaneous CZ Gates on Overlapping Fluxonium Pairs
+
+- Date: 2026-12-14
+- Category: Quantum Algorithms
+- arXiv: https://arxiv.org/abs/2612.22109v1
+- PDF: https://arxiv.org/pdf/2612.22109v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-simultaneous_cz_gates_on_overlapping_fluxonium_pairs_infographic.json
+
+## 8. The computational cost of learning quantum processes
+
+- Date: 2026-12-14
+- Category: Quantum Algorithms
+- arXiv: https://arxiv.org/abs/2612.22786v1
+- PDF: https://arxiv.org/pdf/2612.22786v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-the_computational_cost_of_learning_quantum_processes_infographic.json
+
+## 9. BloqSeed: a matched-control hardware test of a quantum seeding stage for low-autocorrelation binary sequences up to N = 67
+
+- Date: 2026-12-14
 - Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.16200v1
-- PDF: https://arxiv.org/pdf/2612.16200v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-optimizing_quantum_error_correction_codes_for_biased_noise_with_spatial_non_uniformity_and_infographic.json
+- arXiv: https://arxiv.org/abs/2612.22202v1
+- PDF: https://arxiv.org/pdf/2612.22202v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-bloqseed_a_matched_control_hardware_test_of_a_quantum_seeding_stage_for_low_autocorrelatio_infographic.json
 
-## 16. Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals
+## 10. Structure-Aware Exact Peeling for the Minimum Birkhoff Decomposition, with a Controlled Test of QAOA Proposals
 
-- Date: 2026-12-10
-- Category: Quantum Machine Learning
-- arXiv: https://arxiv.org/abs/2612.16002v1
-- PDF: https://arxiv.org/pdf/2612.16002v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-physiological_parameter_recovery_from_few_qubit_quantum_encodings_of_biosignals_infographic.json
+- Date: 2026-12-14
+- Category: Quantum Algorithms
+- arXiv: https://arxiv.org/abs/2612.22172v1
+- PDF: https://arxiv.org/pdf/2612.22172v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-structure_aware_exact_peeling_for_the_minimum_birkhoff_decomposition_with_a_controlled_tes_infographic.json
 
-## 17. Logical Compiler for Pauli-based Computation with QLDPC Codes
+## 11. Unified Reconstruction of Bare- and Normal-Mode Hamiltonians in Superconducting Quantum Circuits
 
-- Date: 2026-12-08
+- Date: 2026-12-14
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.21910v1
+- PDF: https://arxiv.org/pdf/2612.21910v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-unified_reconstruction_of_bare_and_normal_mode_hamiltonians_in_superconducting_quantum_cir_infographic.json
+
+## 12. Demonstration of low-overhead logical operations on a bivariate bicycle code
+
+- Date: 2026-12-14
+- Category: Quantum Error Correction
+- arXiv: https://arxiv.org/abs/2612.22522v1
+- PDF: https://arxiv.org/pdf/2612.22522v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-demonstration_of_low_overhead_logical_operations_on_a_bivariate_bicycle_code_infographic.json
+
+## 13. Complexity bounds for counterdiabatic Hamiltonian simulation with application to optimal-scaling quantum linear-system solving
+
+- Date: 2026-12-14
 - Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2612.14103v1
-- PDF: https://arxiv.org/pdf/2612.14103v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-08-arxiv-logical_compiler_for_pauli_based_computation_with_qldpc_codes_infographic.json
+- arXiv: https://arxiv.org/abs/2612.22336v1
+- PDF: https://arxiv.org/pdf/2612.22336v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-complexity_bounds_for_counterdiabatic_hamiltonian_simulation_with_application_to_optimal_s_infographic.json
 
-## 18. Efficient classical training of bosonic Born machines beyond binary outputs
+## 14. Fault-tolerant single-shot quantum error correction under general local circuit noise
 
-- Date: 2026-12-10
-- Category: Quantum Machine Learning
-- arXiv: https://arxiv.org/abs/2612.16784v1
-- PDF: https://arxiv.org/pdf/2612.16784v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-efficient_classical_training_of_bosonic_born_machines_beyond_binary_outputs_infographic.json
+- Date: 2026-12-14
+- Category: Quantum Error Correction
+- arXiv: https://arxiv.org/abs/2612.22323v1
+- PDF: https://arxiv.org/pdf/2612.22323v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-fault_tolerant_single_shot_quantum_error_correction_under_general_local_circuit_noise_infographic.json
 
-## 19. Benchmarking Boundary-Driven Open-System Simulation with Optimized Circuits and Time Steps
+## 15. Hamiltonian-informed feedback control of spin qubits through parameter estimation
 
-- Date: 2026-12-10
+- Date: 2026-12-14
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.21669v1
+- PDF: https://arxiv.org/pdf/2612.21669v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-hamiltonian_informed_feedback_control_of_spin_qubits_through_parameter_estimation_infographic.json
+
+## 16. Exact quantum-pulse scattering and time-delayed feedback for quantum emitters with non-Markovian phonon baths
+
+- Date: 2026-12-14
+- Category: Quantum Optimization
+- arXiv: https://arxiv.org/abs/2612.22697v1
+- PDF: https://arxiv.org/pdf/2612.22697v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-exact_quantum_pulse_scattering_and_time_delayed_feedback_for_quantum_emitters_with_non_mar_infographic.json
+
+## 17. Machine-checked limits of topological qubits
+
+- Date: 2026-12-14
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.22532v1
+- PDF: https://arxiv.org/pdf/2612.22532v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-machine_checked_limits_of_topological_qubits_infographic.json
+
+## 18. Dynamical readout enrichment for quantum reservoir computing
+
+- Date: 2026-12-14
 - Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2612.15922v1
-- PDF: https://arxiv.org/pdf/2612.15922v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-10-arxiv-benchmarking_boundary_driven_open_system_simulation_with_optimized_circuits_and_time_steps_infographic.json
+- arXiv: https://arxiv.org/abs/2612.21893v1
+- PDF: https://arxiv.org/pdf/2612.21893v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-dynamical_readout_enrichment_for_quantum_reservoir_computing_infographic.json
 
-## 20. Quantum Simulation of Wave Propagation in Heterogeneous Media: Logarithmic Gate Counts per Time-step on General Hardware Topology
+## 19. A Gravitational Ceiling in Quantum Computing
 
-- Date: 2026-12-09
+- Date: 2026-12-14
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.22014v1
+- PDF: https://arxiv.org/pdf/2612.22014v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-a_gravitational_ceiling_in_quantum_computing_infographic.json
+
+## 20. Free-Reflection Quantum Signal Processing
+
+- Date: 2026-12-14
 - Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2612.15363v1
-- PDF: https://arxiv.org/pdf/2612.15363v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-09-arxiv-quantum_simulation_of_wave_propagation_in_heterogeneous_media_logarithmic_gate_counts_per_infographic.json
+- arXiv: https://arxiv.org/abs/2612.21570v1
+- PDF: https://arxiv.org/pdf/2612.21570v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-free_reflection_quantum_signal_processing_infographic.json

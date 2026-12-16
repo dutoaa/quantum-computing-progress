@@ -1,6 +1,6 @@
 # AI quantum computing Progress Public Resources
 
-Generated: 2026-12-15
+Generated: 2026-12-16
 Public site: https://dutoaa.github.io/quantum-computing-progress/
 
 ## 1. ArcQML: A Rust-native Quantum Machine Learning Framework
@@ -19,15 +19,39 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.22181v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-variational_quantum_algorithms_for_charge_diffusion_through_multi_layered_electrolyzer_mem_infographic.json
 
-## 3. Agentic AI Optimization of a Verifiable $1/\sqrt{x}$ Quantum Circuit
+## 3. Hybrid Quantum Machine Learning for Passive OS Fingerprinting
 
-- Date: 2026-12-12
-- Category: Quantum Optimization
-- arXiv: https://arxiv.org/abs/2612.20052v1
-- PDF: https://arxiv.org/pdf/2612.20052v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-12-arxiv-agentic_ai_optimization_of_a_verifiable_1_sqrt_x_quantum_circuit_infographic.json
+- Date: 2026-12-15
+- Category: Quantum Machine Learning
+- arXiv: https://arxiv.org/abs/2612.23556v1
+- PDF: https://arxiv.org/pdf/2612.23556v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-hybrid_quantum_machine_learning_for_passive_os_fingerprinting_infographic.json
 
-## 4. Coherent Quantum Hamiltonian Optimization
+## 4. Analysis of Block-Encoding Strategies for QSVT-Based Quantum Simulation of Linearized Vlasov Dynamics
+
+- Date: 2026-12-15
+- Category: Quantum Simulation
+- arXiv: https://arxiv.org/abs/2612.24858v1
+- PDF: https://arxiv.org/pdf/2612.24858v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-analysis_of_block_encoding_strategies_for_qsvt_based_quantum_simulation_of_linearized_vlas_infographic.json
+
+## 5. A Hybrid QAOA-Rodeo Algorithm Framework for Solving Combinatorial Optimization Problems
+
+- Date: 2026-12-15
+- Category: Quantum Algorithms
+- arXiv: https://arxiv.org/abs/2612.24008v1
+- PDF: https://arxiv.org/pdf/2612.24008v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-a_hybrid_qaoa_rodeo_algorithm_framework_for_solving_combinatorial_optimization_problems_infographic.json
+
+## 6. Efficient quantum circuits for spin-adapted fermionic double excitation operators
+
+- Date: 2026-12-15
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.24372v1
+- PDF: https://arxiv.org/pdf/2612.24372v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-efficient_quantum_circuits_for_spin_adapted_fermionic_double_excitation_operators_infographic.json
+
+## 7. Coherent Quantum Hamiltonian Optimization
 
 - Date: 2026-12-14
 - Category: Quantum Simulation
@@ -35,15 +59,31 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.22259v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-coherent_quantum_hamiltonian_optimization_infographic.json
 
-## 5. QFedSGD: A Quantum Federated SGD with Bounded Latency
+## 8. An autoformalization of Haar measure tools in quantum information using Lean
 
-- Date: 2026-12-12
-- Category: Quantum Algorithms
-- arXiv: https://arxiv.org/abs/2612.19836v1
-- PDF: https://arxiv.org/pdf/2612.19836v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-12-arxiv-qfedsgd_a_quantum_federated_sgd_with_bounded_latency_infographic.json
+- Date: 2026-12-14
+- Category: Quantum Machine Learning
+- arXiv: https://arxiv.org/abs/2612.23385v1
+- PDF: https://arxiv.org/pdf/2612.23385v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-an_autoformalization_of_haar_measure_tools_in_quantum_information_using_lean_infographic.json
 
-## 6. From Optical Noise to Fault-Tolerant Logical Gates in Photonic Quantum Computing
+## 9. Circuit Optimization for Quantum Oracle Sketching via Address Transformations and ESOP Synthesis
+
+- Date: 2026-12-15
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.23962v1
+- PDF: https://arxiv.org/pdf/2612.23962v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-circuit_optimization_for_quantum_oracle_sketching_via_address_transformations_and_esop_syn_infographic.json
+
+## 10. PACS: Pairwise Architecture-Aware Synthesis of Clifford Circuits from Tableaus
+
+- Date: 2026-12-14
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.23349v1
+- PDF: https://arxiv.org/pdf/2612.23349v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-pacs_pairwise_architecture_aware_synthesis_of_clifford_circuits_from_tableaus_infographic.json
+
+## 11. From Optical Noise to Fault-Tolerant Logical Gates in Photonic Quantum Computing
 
 - Date: 2026-12-14
 - Category: Quantum Error Correction
@@ -51,114 +91,74 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.22642v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-from_optical_noise_to_fault_tolerant_logical_gates_in_photonic_quantum_computing_infographic.json
 
-## 7. Simultaneous CZ Gates on Overlapping Fluxonium Pairs
+## 12. Indefinite causal order in qubit--boson interactions
 
-- Date: 2026-12-14
+- Date: 2026-12-15
+- Category: Quantum Simulation
+- arXiv: https://arxiv.org/abs/2612.24763v1
+- PDF: https://arxiv.org/pdf/2612.24763v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-indefinite_causal_order_in_qubit_boson_interactions_infographic.json
+
+## 13. Spectral Packing and Algorithmic Alignment for Mixed Quantum Registers
+
+- Date: 2026-12-15
 - Category: Quantum Algorithms
-- arXiv: https://arxiv.org/abs/2612.22109v1
-- PDF: https://arxiv.org/pdf/2612.22109v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-simultaneous_cz_gates_on_overlapping_fluxonium_pairs_infographic.json
+- arXiv: https://arxiv.org/abs/2612.24696v1
+- PDF: https://arxiv.org/pdf/2612.24696v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-spectral_packing_and_algorithmic_alignment_for_mixed_quantum_registers_infographic.json
 
-## 8. The computational cost of learning quantum processes
+## 14. Spin and spatial spectroscopy of an implanted antimony molecule in silicon
 
-- Date: 2026-12-14
-- Category: Quantum Algorithms
-- arXiv: https://arxiv.org/abs/2612.22786v1
-- PDF: https://arxiv.org/pdf/2612.22786v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-the_computational_cost_of_learning_quantum_processes_infographic.json
+- Date: 2026-12-15
+- Category: Quantum Simulation
+- arXiv: https://arxiv.org/abs/2612.24411v1
+- PDF: https://arxiv.org/pdf/2612.24411v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-spin_and_spatial_spectroscopy_of_an_implanted_antimony_molecule_in_silicon_infographic.json
 
-## 9. BloqSeed: a matched-control hardware test of a quantum seeding stage for low-autocorrelation binary sequences up to N = 67
-
-- Date: 2026-12-14
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.22202v1
-- PDF: https://arxiv.org/pdf/2612.22202v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-bloqseed_a_matched_control_hardware_test_of_a_quantum_seeding_stage_for_low_autocorrelatio_infographic.json
-
-## 10. Structure-Aware Exact Peeling for the Minimum Birkhoff Decomposition, with a Controlled Test of QAOA Proposals
-
-- Date: 2026-12-14
-- Category: Quantum Algorithms
-- arXiv: https://arxiv.org/abs/2612.22172v1
-- PDF: https://arxiv.org/pdf/2612.22172v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-structure_aware_exact_peeling_for_the_minimum_birkhoff_decomposition_with_a_controlled_tes_infographic.json
-
-## 11. Unified Reconstruction of Bare- and Normal-Mode Hamiltonians in Superconducting Quantum Circuits
-
-- Date: 2026-12-14
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.21910v1
-- PDF: https://arxiv.org/pdf/2612.21910v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-unified_reconstruction_of_bare_and_normal_mode_hamiltonians_in_superconducting_quantum_cir_infographic.json
-
-## 12. Demonstration of low-overhead logical operations on a bivariate bicycle code
-
-- Date: 2026-12-14
-- Category: Quantum Error Correction
-- arXiv: https://arxiv.org/abs/2612.22522v1
-- PDF: https://arxiv.org/pdf/2612.22522v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-demonstration_of_low_overhead_logical_operations_on_a_bivariate_bicycle_code_infographic.json
-
-## 13. Complexity bounds for counterdiabatic Hamiltonian simulation with application to optimal-scaling quantum linear-system solving
+## 15. Trained classically, deployed on 100-qubit processors: quantum generative models for spin-ensemble thermometry
 
 - Date: 2026-12-14
 - Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2612.22336v1
-- PDF: https://arxiv.org/pdf/2612.22336v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-complexity_bounds_for_counterdiabatic_hamiltonian_simulation_with_application_to_optimal_s_infographic.json
+- arXiv: https://arxiv.org/abs/2612.23165v1
+- PDF: https://arxiv.org/pdf/2612.23165v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-trained_classically_deployed_on_100_qubit_processors_quantum_generative_models_for_spin_en_infographic.json
 
-## 14. Fault-tolerant single-shot quantum error correction under general local circuit noise
+## 16. Depth-optimal qubit routing with constraint programming
 
-- Date: 2026-12-14
-- Category: Quantum Error Correction
-- arXiv: https://arxiv.org/abs/2612.22323v1
-- PDF: https://arxiv.org/pdf/2612.22323v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-fault_tolerant_single_shot_quantum_error_correction_under_general_local_circuit_noise_infographic.json
-
-## 15. Hamiltonian-informed feedback control of spin qubits through parameter estimation
-
-- Date: 2026-12-14
+- Date: 2026-12-15
 - Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.21669v1
-- PDF: https://arxiv.org/pdf/2612.21669v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-hamiltonian_informed_feedback_control_of_spin_qubits_through_parameter_estimation_infographic.json
+- arXiv: https://arxiv.org/abs/2612.24816v1
+- PDF: https://arxiv.org/pdf/2612.24816v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-depth_optimal_qubit_routing_with_constraint_programming_infographic.json
 
-## 16. Exact quantum-pulse scattering and time-delayed feedback for quantum emitters with non-Markovian phonon baths
+## 17. Near-term quantum computing using photons: boson sampling and emerging paradigms
 
-- Date: 2026-12-14
-- Category: Quantum Optimization
-- arXiv: https://arxiv.org/abs/2612.22697v1
-- PDF: https://arxiv.org/pdf/2612.22697v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-exact_quantum_pulse_scattering_and_time_delayed_feedback_for_quantum_emitters_with_non_mar_infographic.json
+- Date: 2026-12-15
+- Category: Quantum Machine Learning
+- arXiv: https://arxiv.org/abs/2612.24567v1
+- PDF: https://arxiv.org/pdf/2612.24567v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-near_term_quantum_computing_using_photons_boson_sampling_and_emerging_paradigms_infographic.json
 
-## 17. Machine-checked limits of topological qubits
+## 18. Where to Place and When to Operate an Optical Ground Station: a Machine Learning Based Approach
 
-- Date: 2026-12-14
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.22532v1
-- PDF: https://arxiv.org/pdf/2612.22532v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-machine_checked_limits_of_topological_qubits_infographic.json
+- Date: 2026-12-15
+- Category: Quantum Machine Learning
+- arXiv: https://arxiv.org/abs/2612.24177v1
+- PDF: https://arxiv.org/pdf/2612.24177v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-where_to_place_and_when_to_operate_an_optical_ground_station_a_machine_learning_based_appr_infographic.json
 
-## 18. Dynamical readout enrichment for quantum reservoir computing
+## 19. Thermodynamics of Quantum Information Flows at Arbitrary Coupling
 
-- Date: 2026-12-14
+- Date: 2026-12-15
 - Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2612.21893v1
-- PDF: https://arxiv.org/pdf/2612.21893v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-dynamical_readout_enrichment_for_quantum_reservoir_computing_infographic.json
+- arXiv: https://arxiv.org/abs/2612.23909v1
+- PDF: https://arxiv.org/pdf/2612.23909v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-thermodynamics_of_quantum_information_flows_at_arbitrary_coupling_infographic.json
 
-## 19. A Gravitational Ceiling in Quantum Computing
+## 20. Pure three-qubit entanglement already needs infinitely many currencies
 
-- Date: 2026-12-14
+- Date: 2026-12-15
 - Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.22014v1
-- PDF: https://arxiv.org/pdf/2612.22014v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-a_gravitational_ceiling_in_quantum_computing_infographic.json
-
-## 20. Free-Reflection Quantum Signal Processing
-
-- Date: 2026-12-14
-- Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2612.21570v1
-- PDF: https://arxiv.org/pdf/2612.21570v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-free_reflection_quantum_signal_processing_infographic.json
+- arXiv: https://arxiv.org/abs/2612.23769v1
+- PDF: https://arxiv.org/pdf/2612.23769v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-pure_three_qubit_entanglement_already_needs_infinitely_many_currencies_infographic.json

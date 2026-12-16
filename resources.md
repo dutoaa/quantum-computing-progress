@@ -51,15 +51,7 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.24372v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-efficient_quantum_circuits_for_spin_adapted_fermionic_double_excitation_operators_infographic.json
 
-## 7. Coherent Quantum Hamiltonian Optimization
-
-- Date: 2026-12-14
-- Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2612.22259v1
-- PDF: https://arxiv.org/pdf/2612.22259v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-coherent_quantum_hamiltonian_optimization_infographic.json
-
-## 8. An autoformalization of Haar measure tools in quantum information using Lean
+## 7. An autoformalization of Haar measure tools in quantum information using Lean
 
 - Date: 2026-12-14
 - Category: Quantum Machine Learning
@@ -67,21 +59,29 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.23385v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-an_autoformalization_of_haar_measure_tools_in_quantum_information_using_lean_infographic.json
 
-## 9. Circuit Optimization for Quantum Oracle Sketching via Address Transformations and ESOP Synthesis
+## 8. Coherent Quantum Hamiltonian Optimization
 
-- Date: 2026-12-15
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.23962v1
-- PDF: https://arxiv.org/pdf/2612.23962v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-circuit_optimization_for_quantum_oracle_sketching_via_address_transformations_and_esop_syn_infographic.json
+- Date: 2026-12-14
+- Category: Quantum Simulation
+- arXiv: https://arxiv.org/abs/2612.22259v1
+- PDF: https://arxiv.org/pdf/2612.22259v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-coherent_quantum_hamiltonian_optimization_infographic.json
 
-## 10. PACS: Pairwise Architecture-Aware Synthesis of Clifford Circuits from Tableaus
+## 9. PACS: Pairwise Architecture-Aware Synthesis of Clifford Circuits from Tableaus
 
 - Date: 2026-12-14
 - Category: Quantum Hardware
 - arXiv: https://arxiv.org/abs/2612.23349v1
 - PDF: https://arxiv.org/pdf/2612.23349v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-pacs_pairwise_architecture_aware_synthesis_of_clifford_circuits_from_tableaus_infographic.json
+
+## 10. Circuit Optimization for Quantum Oracle Sketching via Address Transformations and ESOP Synthesis
+
+- Date: 2026-12-15
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.23962v1
+- PDF: https://arxiv.org/pdf/2612.23962v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-circuit_optimization_for_quantum_oracle_sketching_via_address_transformations_and_esop_syn_infographic.json
 
 ## 11. From Optical Noise to Fault-Tolerant Logical Gates in Photonic Quantum Computing
 
@@ -91,7 +91,15 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.22642v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-from_optical_noise_to_fault_tolerant_logical_gates_in_photonic_quantum_computing_infographic.json
 
-## 12. Indefinite causal order in qubit--boson interactions
+## 12. Dissipative cat qubits without buffer modes
+
+- Date: 2026-12-15
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.24978v1
+- PDF: https://arxiv.org/pdf/2612.24978v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-dissipative_cat_qubits_without_buffer_modes_infographic.json
+
+## 13. Indefinite causal order in qubit--boson interactions
 
 - Date: 2026-12-15
 - Category: Quantum Simulation
@@ -99,7 +107,7 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.24763v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-indefinite_causal_order_in_qubit_boson_interactions_infographic.json
 
-## 13. Spectral Packing and Algorithmic Alignment for Mixed Quantum Registers
+## 14. Spectral Packing and Algorithmic Alignment for Mixed Quantum Registers
 
 - Date: 2026-12-15
 - Category: Quantum Algorithms
@@ -107,7 +115,7 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.24696v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-spectral_packing_and_algorithmic_alignment_for_mixed_quantum_registers_infographic.json
 
-## 14. Spin and spatial spectroscopy of an implanted antimony molecule in silicon
+## 15. Spin and spatial spectroscopy of an implanted antimony molecule in silicon
 
 - Date: 2026-12-15
 - Category: Quantum Simulation
@@ -115,7 +123,23 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.24411v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-spin_and_spatial_spectroscopy_of_an_implanted_antimony_molecule_in_silicon_infographic.json
 
-## 15. Trained classically, deployed on 100-qubit processors: quantum generative models for spin-ensemble thermometry
+## 16. Spectrally reconfigurable, deterministically separated, and high-purity integrated photon-pair source
+
+- Date: 2026-12-14
+- Category: AI quantum computing
+- arXiv: https://arxiv.org/abs/2612.23429v1
+- PDF: https://arxiv.org/pdf/2612.23429v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-spectrally_reconfigurable_deterministically_separated_and_high_purity_integrated_photon_pa_infographic.json
+
+## 17. Q-SPARSE: Quantum Subspace Projection with Spectral Filtering for Unknown Eigenstates in Near-Field Range-Angle Estimation
+
+- Date: 2026-12-14
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.23260v1
+- PDF: https://arxiv.org/pdf/2612.23260v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-q_sparse_quantum_subspace_projection_with_spectral_filtering_for_unknown_eigenstates_in_ne_infographic.json
+
+## 18. Trained classically, deployed on 100-qubit processors: quantum generative models for spin-ensemble thermometry
 
 - Date: 2026-12-14
 - Category: Quantum Simulation
@@ -123,7 +147,7 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.23165v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-14-arxiv-trained_classically_deployed_on_100_qubit_processors_quantum_generative_models_for_spin_en_infographic.json
 
-## 16. Depth-optimal qubit routing with constraint programming
+## 19. Depth-optimal qubit routing with constraint programming
 
 - Date: 2026-12-15
 - Category: Quantum Hardware
@@ -131,34 +155,10 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.24816v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-depth_optimal_qubit_routing_with_constraint_programming_infographic.json
 
-## 17. Near-term quantum computing using photons: boson sampling and emerging paradigms
+## 20. Near-term quantum computing using photons: boson sampling and emerging paradigms
 
 - Date: 2026-12-15
 - Category: Quantum Machine Learning
 - arXiv: https://arxiv.org/abs/2612.24567v1
 - PDF: https://arxiv.org/pdf/2612.24567v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-near_term_quantum_computing_using_photons_boson_sampling_and_emerging_paradigms_infographic.json
-
-## 18. Where to Place and When to Operate an Optical Ground Station: a Machine Learning Based Approach
-
-- Date: 2026-12-15
-- Category: Quantum Machine Learning
-- arXiv: https://arxiv.org/abs/2612.24177v1
-- PDF: https://arxiv.org/pdf/2612.24177v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-where_to_place_and_when_to_operate_an_optical_ground_station_a_machine_learning_based_appr_infographic.json
-
-## 19. Thermodynamics of Quantum Information Flows at Arbitrary Coupling
-
-- Date: 2026-12-15
-- Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2612.23909v1
-- PDF: https://arxiv.org/pdf/2612.23909v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-thermodynamics_of_quantum_information_flows_at_arbitrary_coupling_infographic.json
-
-## 20. Pure three-qubit entanglement already needs infinitely many currencies
-
-- Date: 2026-12-15
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.23769v1
-- PDF: https://arxiv.org/pdf/2612.23769v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-15-arxiv-pure_three_qubit_entanglement_already_needs_infinitely_many_currencies_infographic.json

@@ -22,7 +22,7 @@
     <header>
       <div>
         <h1>AI quantum computing Research Papers - Daily Top 20</h1>
-        <p class="sub">Collected 2026-12-16. Ranked from recent arXiv AI quantum computing papers, with OpenAI infographic summaries where credentials are available.</p>
+        <p class="sub">Collected 2026-12-17. Ranked from recent arXiv AI quantum computing papers, with OpenAI infographic summaries where credentials are available.</p>
       </div>
       <nav class="actions">
         <a href="papers.json">Data JSON</a>
@@ -31,58 +31,39 @@
     </header>
     <section class="grid">
       <article class="paper">
-        <div class="meta"><span>Quantum Algorithms</span><span>arXiv</span><strong>121</strong></div>
-        <p class="date">2026-12-14</p>
-        <h2>ArcQML: A Rust-native Quantum Machine Learning Framework</h2>
-        <p class="authors">Songtao Liu, Xiangzhen Zhou, Fanxu Meng, Zhengyi Liu, Mingyu Huang, Xianglong Liu</p>
-        <p class="abstract">Variational Quantum Algorithms (VQAs) combine a quantum ansatz with classical optimization of a task-dependent loss function. To simplify their implementation, we present ArcQML, a quantum machine learning framework implemented natively in Rust. ArcQML provides core capabilities for quantum circuit construction, state vector simulation, observable expectation evaluation, automatic differentiation, and parameter optimization. ArcQML supports single-state and batched-state vector simulation and represents observables as real linear combinations of Pauli strings. During gradient-based optimization, expectation values are returned as differentiable tensors that can be directly composed with classical operations and loss functions. Reverse-mode automatic differentiation propagates the derivatives of loss function through the classical operations, while a customized adjoint backward rule computes the gradients of circuit parameters. ArcQML supports applications including Variational Quantum Eigensolver (VQE), Quantum Neural Network (QNN), quantum state analysis, unitary synthesis, etc. We benchmark ArcQML against four baseline quantum machine learning frameworks: MindQuantum, PennyLane, TensorCircuit, and TensorFlow Quantum. Across 27 shared VQE benchmark configurations covering six molecular systems with 4-14 qubits and 6-134 circuit layers, ArcQML achieves average speedups of up to 4.17x and uses as little as approximately 1/90 of the peak resident memory required by the selected baseline quantum frameworks. For ten-qubit QNN across 25 configurations with 1-40 circuit layers and 4-64 CPU workers, ArcQML achieves average training speedups of up to 51.89x. These results demonstrate ArcQML&#x27;s high computational efficiency across the evaluated workloads. The source code is available at https://quantumquill.arclightquantum.com/en/modules/arcqml/index.html.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.22530v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.22530v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <div class="meta"><span>Quantum Hardware</span><span>arXiv</span><strong>89</strong></div>
+        <p class="date">2026-12-16</p>
+        <h2>Improving Shot Efficiency of a Perceptron-inspired Quantum Neural Network</h2>
+        <p class="authors">Emiliano Tolotti, Sebastian Nagies, Enrico Blanzieri</p>
+        <p class="abstract">The output of a quantum neural network (QNN) is typically an expectation value estimated from a finite number of measurement repetitions, or shots, making the required shot count a central practical cost. How this cost depends on the architecture has received far less attention than expressivity or trainability. We study it for perceptron-like QNNs that use the SWAP test to measure the similarity between an encoded input and trainable weights on a single auxiliary qubit. We show that their poor low-shot performance stems not from limited expressivity but from a built-in signal-to-noise problem: the measured probability never drops below one half, so weakly overlapping inputs, the typical case, land where shot noise is largest. We remove this bottleneck by entangling the input and weight states before readout, which unlocks the full output range, and by adding a structured circuit layer that exposes phase and population information the standard SWAP test discards. On spiral and Iris classification benchmarks, the modified architecture reaches the original&#x27;s accuracy with up to two orders of magnitude fewer shots, and its best configurations match or exceed standard variational quantum circuits, at the cost of additional circuit depth. More broadly, our results show that shot efficiency can be built into QNN architectures and should be weighed alongside expressivity in their design.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.26842v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.26842v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> ArcQML is a Rust-native quantum machine learning framework that combines differentiable quantum simulation with classical optimization and reports substantial speed and memory gains on evaluated workloads.</p>
-          <p><b>Engineering relevance:</b> Engineers can build and train variational quantum models using integrated circuit construction, state-vector simulation, observable evaluation, and parameter optimization.</p>
-          <ul><li>Supports single-state and batched state-vector simulation with observables expressed as real linear combinations of Pauli strings.</li><li>Returns expectation values as differentiable tensors composable with classical operations and loss functions.</li><li>Combines reverse-mode automatic differentiation for classical operations with a customized adjoint rule for circuit-parameter gradients.</li></ul>
-          <p><b>Evidence signal:</b> Against four baseline frameworks, evaluations report average speedups up to 4.17× across 27 VQE configurations (4–14 qubits), peak resident memory as low as approximately 1/90 of selected baselines, and average training speedups up to 51.89× across 25 ten-qubit QNN configurations.</p>
-          <p><b>Watch item:</b> Results cover selected state-vector simulation workloads; performance at larger qubit counts or on quantum hardware is not established by the abstract.</p>
-          <div class="tags"><span>#QuantumMachineLearning</span> <span>#Rust</span> <span>#VariationalQuantumAlgorithms</span> <span>#AutomaticDifferentiation</span> <span>#QuantumSimulation</span></div>
+          <p><b>Key insight:</b> Redesigning a SWAP-test-based quantum neural network improves its measurement signal, matching the original architecture’s accuracy with up to 100× fewer shots.</p>
+          <p><b>Engineering relevance:</b> Shot-efficient QNN architectures can reduce measurement costs, but their benefits must be balanced against added circuit depth.</p>
+          <ul><li>Identify the standard SWAP test’s probability floor of 0.5 as a low-shot signal-to-noise bottleneck.</li><li>Entangle input and weight states before readout to unlock the full output range.</li><li>Add a structured circuit layer to expose phase and population information discarded by the standard SWAP test.</li></ul>
+          <p><b>Evidence signal:</b> On spiral and Iris classification benchmarks, the modified architecture matches the original’s accuracy with up to two orders of magnitude fewer shots, while its best configurations match or exceed standard variational quantum circuits.</p>
+          <p><b>Watch item:</b> Additional circuit depth may offset measurement savings on noisy hardware and requires device-level evaluation.</p>
+          <div class="tags"><span>#QuantumComputing</span> <span>#QuantumMachineLearning</span> <span>#QuantumNeuralNetworks</span> <span>#ShotEfficiency</span> <span>#QuantumHardware</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Quantum Algorithms</span><span>arXiv</span><strong>98</strong></div>
-        <p class="date">2026-12-14</p>
-        <h2>Variational quantum algorithms for charge diffusion through multi-layered electrolyzer membranes</h2>
-        <p class="authors">Timur Gubaev, Gabriele Eichfelder, Christian Dreßler, Jörg Schumacher</p>
-        <p class="abstract">We present a hybrid quantum-classical variational algorithm that solves a one-dimensional ion diffusion problem with a diffusion constant that depends nonlinearly on the water concentration. This process is relevant for the exchange of hydroxide ions across a three-layer membrane in alkaline electrolyzers, where the ion concentration determines the chemical stability for longer time periods. We use $8$ to $32$ grid points across the membrane which are, respectively, resolved by $n = 3$ to $5$ data qubits for ideal state-vector and shot-based quantum simulations using the Qiskit software. We demonstrate the applicability of the variational algorithm to a problem with nontrivial boundary conditions and a practically realistic water concentration-dependence of the diffusion constant. This class of membrane transport problems allows an incremental increase of the physical complexity to explore the possibilities and limitations of variational quantum computing. We introduce cardinality-constrained optimization as a potential tool for the optimization of the architecture of the parameterized quantum circuits and demonstrate its applicability using a heuristic algorithm.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.22181v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.22181v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A hybrid quantum-classical variational algorithm models ion diffusion across a three-layer electrolyzer membrane with a water-concentration-dependent diffusion constant.</p>
-          <p><b>Engineering relevance:</b> The approach targets hydroxide-ion transport relevant to the long-term chemical stability of alkaline electrolyzer membranes.</p>
-          <ul><li>Discretize one-dimensional membrane diffusion on 8–32 grid points encoded with 3–5 data qubits.</li><li>Use parameterized quantum circuits to solve transport with nontrivial boundary conditions and nonlinear concentration dependence.</li><li>Explore circuit architecture optimization through a heuristic for cardinality-constrained optimization.</li></ul>
-          <p><b>Evidence signal:</b> Qiskit ideal state-vector and shot-based simulations demonstrate applicability on 8–32 grid points with a practically realistic water-concentration dependence of diffusivity.</p>
-          <p><b>Watch item:</b> The abstract reports small-scale simulations, not hardware validation or a demonstrated quantum advantage.</p>
-          <div class="tags"><span>#QuantumAlgorithms</span> <span>#VariationalQuantumComputing</span> <span>#Electrolyzers</span> <span>#MembraneTransport</span> <span>#ScientificComputing</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Quantum Machine Learning</span><span>arXiv</span><strong>97</strong></div>
+        <div class="meta"><span>Quantum Algorithms</span><span>arXiv</span><strong>84</strong></div>
         <p class="date">2026-12-15</p>
-        <h2>Hybrid Quantum Machine Learning for Passive OS Fingerprinting</h2>
-        <p class="authors">Jae Sung Kim, La Alsulaim, Daniel Justice</p>
-        <p class="abstract">We apply a hybrid quantum-classical classifier to passive operating system fingerprinting, a task well solved by classical machine learning but not previously attempted with variational quantum circuits. Packets from the CIC-IDS 2017 capture are converted to nPrint bit vectors, stripped of label-leaking columns, and reduced to 20 features by XGBoost gain ranking. The circuit assigns one feature per qubit under a ternary angle encoding, then applies four variational layers, each re-uploading the input and combining trainable $R_Y$ and $R_Z$ rotations with a CNOT ring augmented by fixed long-range shortcuts at offsets 5 and 10. Over 12 OS versions on a stratified held-out split, the model reaches parity with a feature-matched XGBoost baseline (0.365 against 0.348 macro F1; 48.8 against 49.8 percent accuracy). We claim no quantum advantage: the margin is single-seed, and a residual path to the classifier head means the circuit&#x27;s own contribution is not isolated. Under a random packet split, 20 inputs recover only 52 percent of the macro F1 this data supports, so the binding constraint is register width rather than ansatz design. Beyond the scores, the paper is a worked path from packet captures to qubits, a use of quantum computing in security other than cryptography and an evaluation protocol for testing whether such a layer earns its cost.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.23556v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.23556v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <h2>UV/Vis Absorption Spectra from Short Quantum Circuits via a Dual-Measurement Scheme</h2>
+        <p class="authors">Ludwig Nützel, Nina Stockinger, Michael Kühn, Michael J. Hartmann</p>
+        <p class="abstract">Accurate prediction of ultraviolet-visible absorption spectra is crucial for developing photocatalysts and light-harvesting materials, yet classical computational approaches fail to scale efficiently or maintain accuracy for strongly correlated molecular systems. We introduce Autocorrelation and Transition Hadamard tests for ENergies and Absorption (ATHENA), a dual-measurement quantum algorithm that simultaneously determines both excitation energies and transition dipole moments required for constructing such spectra, reducing circuit depths by up to 2 orders of magnitude compared to phase estimation. Our protocol separates the measurement of vertical excitation energies from those of transition dipole moments by time-evolving specific trial states. First, we extract excitation energies and eigenbasis expansion coefficients through autocorrelation function measurements. Second, we measure unitarily evolved dipole operator components using the same trial states to determine transition dipole moments that are scaled by eigenbasis expansion coefficients. By combining amplitudes from both measurement channels, the a priori unknown expansion coefficients cancel out, isolating the transition dipole moments. Classical simulations confirm the approach&#x27;s viability by successfully reconstructing absorption spectra of azulene in active spaces up to 20 qubits. The algorithm is thus a promising candidate for early fault-tolerant quantum computers, which can execute only a limited number of logical gates per circuit at sufficiently low logical error rates.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.25298v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.25298v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A hybrid quantum-classical model roughly matches feature-matched XGBoost for passive OS fingerprinting, without demonstrating quantum advantage.</p>
-          <p><b>Engineering relevance:</b> The study provides a packet-to-qubit workflow for network security and highlights limited input width as a practical bottleneck.</p>
-          <ul><li>Convert CIC-IDS 2017 packets to nPrint bit vectors, remove label-leaking columns, and select 20 features using XGBoost gain.</li><li>Encode one feature per qubit using ternary angles in a 20-qubit circuit.</li><li>Apply four input-reuploading layers with trainable RY/RZ rotations, a CNOT ring, and fixed shortcuts at offsets 5 and 10.</li></ul>
-          <p><b>Evidence signal:</b> Across 12 OS versions on a stratified held-out split, the hybrid model scores 0.365 macro F1 and 48.8% accuracy versus XGBoost&#x27;s 0.348 and 49.8%.</p>
-          <p><b>Watch item:</b> Results are single-seed, and a residual path to the classifier head prevents isolating the quantum circuit&#x27;s contribution.</p>
-          <div class="tags"><span>#QuantumMachineLearning</span> <span>#HybridQuantumClassical</span> <span>#OSFingerprinting</span> <span>#NetworkSecurity</span> <span>#VariationalQuantumCircuits</span></div>
+          <p><b>Key insight:</b> ATHENA combines two quantum measurement channels to recover excitation energies and transition dipole moments for UV/Vis spectra, with circuit depths up to 100× lower than phase estimation.</p>
+          <p><b>Engineering relevance:</b> Shallower circuits could make molecular absorption predictions more accessible on early fault-tolerant quantum computers, supporting photocatalyst and light-harvesting material design.</p>
+          <ul><li>Extract excitation energies and eigenbasis expansion coefficients from trial-state autocorrelation measurements.</li><li>Measure time-evolved dipole operator components using the same trial states.</li><li>Combine channel amplitudes to cancel unknown expansion coefficients and isolate transition dipole moments.</li></ul>
+          <p><b>Evidence signal:</b> Classical simulations reconstructed azulene absorption spectra in active spaces requiring up to 20 qubits.</p>
+          <p><b>Watch item:</b> Validation is simulation-based; practical performance still depends on logical error rates and the measurement cost needed for accurate spectra.</p>
+          <div class="tags"><span>#QuantumComputing</span> <span>#QuantumAlgorithms</span> <span>#QuantumChemistry</span> <span>#UVVisSpectroscopy</span> <span>#FaultTolerantQuantum</span></div>
         </section>
       </article>
     
@@ -96,37 +77,113 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.24858v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.24858v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> QROM-style block-encoding lowers circuit depth for QSVT simulation of linearized Vlasov dynamics, with especially large gains from exploiting magnetized-system structure.</p>
-          <p><b>Engineering relevance:</b> Choosing block-encoding jointly for normalization, qubit count, and circuit depth can substantially reduce quantum simulation resources.</p>
-          <ul><li>Compare four block-encoding strategies for electrostatic and magnetized Vlasov systems.</li><li>Develop structure-aware QROM-style encoding for the magnetized Hamiltonian.</li><li>Validate electric-field dynamics against classical solutions and test electrostatic zero-noise extrapolation.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports approximately 8× lower two-qubit depth per QSVT evolution step for electrostatic QROM-style encoding and over 100× lower block-encoding two-qubit depth for the magnetized variant versus unitary dilation, alongside agreement with classical dynamics.</p>
-          <p><b>Watch item:</b> Depth reductions alone do not establish end-to-end quantum advantage; normalization, qubit overhead, and hardware noise remain important.</p>
+          <p><b>Key insight:</b> Structure-aware QROM-style block-encoding substantially reduces circuit depth for QSVT-based quantum simulation of linearized Vlasov dynamics.</p>
+          <p><b>Engineering relevance:</b> Choosing block-encoding jointly for normalization and circuit cost can lower quantum simulation resources without changing the target dynamics.</p>
+          <ul><li>Compare four block-encoding approaches by normalization, qubit requirements, and circuit depth.</li><li>Use lookup-assisted state preparation and exploit magnetized-system structure.</li><li>Validate electric-field dynamics against classical solutions and test zero-noise extrapolation.</li></ul>
+          <p><b>Evidence signal:</b> QROM-style encoding yields approximately 8× lower two-qubit depth per electrostatic QSVT evolution step and over 100× lower magnetized block-encoding two-qubit depth than unitary dilation, while simulated dynamics agree with classical solutions.</p>
+          <p><b>Watch item:</b> Depth reductions alone do not establish practical quantum advantage; normalization-dependent query counts, qubit overhead, and hardware noise also matter.</p>
           <div class="tags"><span>#QuantumSimulation</span> <span>#QSVT</span> <span>#BlockEncoding</span> <span>#PlasmaPhysics</span> <span>#QuantumAlgorithms</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Quantum Algorithms</span><span>arXiv</span><strong>82</strong></div>
+        <div class="meta"><span>Quantum Machine Learning</span><span>arXiv</span><strong>80</strong></div>
         <p class="date">2026-12-15</p>
-        <h2>A Hybrid QAOA-Rodeo Algorithm Framework for Solving Combinatorial Optimization Problems</h2>
-        <p class="authors">Christopher I. Timms</p>
-        <p class="abstract">This article proposes a hybrid quantum algorithm that combines Multi-Angle QAOA (MA-QAOA) with the Rodeo Algorithm (RA) to yield high fidelity solutions to combinatorial optimization problems in the presence of simulated noise. MA-QAOA serves to steer the initial wave function towards the solution state and the Rodeo Algorithm then amplifies this state exponentially. The hybrid approach allows for reduced exposure of the MA-QAOA algorithm to noise by limiting the number of layers required and for the Rodeo Algorithm to work efficiently by filtering a wave function with an already strengthened fidelity with the target state. The precise eigenvalues, which are required for the Rodeo Algorithm to amplify the target state consistently, can be determined by a proposed extension of the Rodeo Algorithm that uses additional control qubits as well as interference to exponentially suppress fluctuations in the cost function that hide the signal. This extended version enables an exponential increase in eigenvalue precision given a linear increase in quantum resources when cost Hamiltonians are examined due to the ease with which modular angles can be computed from very large ones. Both versions of the Rodeo Algorithm can be employed together to minimize the number of shots needed to acquire information about eigenvalues and also correct for readout errors that corrupt the solution being searched for on a qubit by qubit basis. If the problem&#x27;s cost Hamiltonian involves relatively few eigenvalues, such as for the Max-Cut problem involving unweighted, 3-Regular graphs, the eigenvalue tomography techniques can be bypassed altogether by simply observing the behavior of the traditional Rodeo Algorithm for each of the relevant eigenvalues. The outcomes imply the possibility of solving combinatorial optimization problems with substantially elevated logical error rates compared with competing approaches.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.24008v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.24008v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <h2>The power of fractional IQP circuits</h2>
+        <p class="authors">Bence Bakó, Zoltán Kolarovszki, Zsófia Kallus, Zoltán Zimborás</p>
+        <p class="abstract">Instantaneous quantum polynomial-time (IQP) circuits are a well-understood family of non-universal quantum circuits built from commuting gates. While sampling from them is believed to be hard, their expectation values can be estimated efficiently classically, which enables applications such as generative modeling and the validation of devices. In this work, we study how a continuous generalization of the IQP circuit class affects its most important properties. Namely, we replace the simple Hadamard transform by its fractional counterpart, whose orders interpolate between trivial and ordinary IQP circuits, opening up a natural resource-theoretic perspective. We show that the hardness of computing output probabilities carries over to every fixed nonzero order, and that for circuits of $Z$ and $CZ$ gates, which are classically simulable at the IQP order, approximating output probabilities becomes $\#\mathsf P$-hard. Consequently, these circuits admit no efficient classical sampler with constant multiplicative error, unless the polynomial hierarchy collapses. Fractional orders also make the circuits strictly more expressive, a separation that persists for one- and two-qubit gates with any number of hidden qubits. This comes at a cost in classical estimation: at generic orders, the natural generalization of the IQP estimator for the Fourier coefficients of the output distribution requires a number of samples that grows exponentially with the support of the observable, and thus remains efficient only for observables of logarithmic support. Marginal probabilities, however, can be estimated as efficiently as for ordinary IQP circuits at every order, which gives polynomial-time classical estimates of the squared maximum mean discrepancy with a Gaussian kernel, and thereby enables the classical training of the associated generative models and the validation of imperfect devices.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.25409v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.25409v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Combining Multi-Angle QAOA with Rodeo Algorithm filtering aims to produce high-fidelity optimization solutions while limiting noise exposure.</p>
-          <p><b>Engineering relevance:</b> The framework could reduce required QAOA depth and improve tolerance to logical errors in quantum combinatorial optimization.</p>
-          <ul><li>Use shallow Multi-Angle QAOA to increase overlap with the target solution state.</li><li>Apply Rodeo Algorithm filtering to exponentially amplify the target-state contribution.</li><li>Estimate target eigenvalues with extended Rodeo circuits, or test candidate eigenvalues directly when few exist.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports promising outcomes under simulated noise and identifies unweighted 3-regular Max-Cut as a case that can bypass eigenvalue tomography, but provides no numerical benchmarks.</p>
-          <p><b>Watch item:</b> Reliable filtering requires sufficiently precise target eigenvalues; additional control qubits and interference circuits introduce implementation overhead.</p>
-          <div class="tags"><span>#QuantumComputing</span> <span>#QAOA</span> <span>#RodeoAlgorithm</span> <span>#CombinatorialOptimization</span> <span>#QuantumNoise</span></div>
+          <p><b>Key insight:</b> Replacing Hadamard transforms with fractional counterparts makes IQP circuits more expressive while retaining efficient classical estimation of marginals for generative-model training and device validation.</p>
+          <p><b>Engineering relevance:</b> Fractional IQP circuits enable classically trainable quantum generative models using Gaussian-kernel discrepancy estimates, despite conditional hardness of sampling their full output distributions.</p>
+          <ul><li>Continuously interpolate between trivial and ordinary IQP circuits using fractional Hadamard transforms.</li><li>Analyze output-probability hardness, sampling complexity, and expressivity across fractional orders.</li><li>Study classical estimators for Fourier coefficients, marginals, and squared maximum mean discrepancy.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports theoretical hardness and expressivity results, plus polynomial-time marginal and Gaussian-kernel discrepancy estimation, rather than empirical benchmarks.</p>
+          <p><b>Watch item:</b> At generic fractional orders, the generalized Fourier-coefficient estimator requires samples exponential in observable support, remaining efficient only for logarithmic-support observables.</p>
+          <div class="tags"><span>#QuantumMachineLearning</span> <span>#IQPCircuits</span> <span>#QuantumGenerativeModels</span> <span>#ComputationalComplexity</span> <span>#QuantumVerification</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Quantum Hardware</span><span>arXiv</span><strong>81</strong></div>
+        <div class="meta"><span>Quantum Algorithms</span><span>arXiv</span><strong>79</strong></div>
+        <p class="date">2026-12-16</p>
+        <h2>Recursive Stabilizer Decompositions for Faster Classical Simulation of Quantum Circuits</h2>
+        <p class="authors">Ziao Tang, Chengkai Zhu, Ge Bai, Xin Wang</p>
+        <p class="abstract">Magic states are a fundamental resource for fault-tolerant quantum computation, and their stabilizer rank plays a central role in determining the efficiency of classical simulation of quantum circuits. In this work, we develop recursive stabilizer decompositions that yield improved upper bounds on the exact stabilizer rank of qubit and qutrit magic states. In particular, we construct a common set of $O(2^{(0.39-δ)n})$ stabilizer states whose span contains the entire symmetric subspace of $n$ qubits, for some constant $δ&gt;0$. This improves the upper bound on the generic qubit stabilizer-rank exponent from $1/2$ to below $0.39$, surpassing even the previous bound of $(\log_2 3)/4\approx 0.3962$ for the qubit $T$ state. For the qutrit $T$ state, we further improve the upper bound on the base-three exponent from $1/2$ to below $0.471$. Our approach exploits polynomial interpolation for qubits and Fourier analysis of ternary carries for qutrits. Furthermore, we establish deterministic polynomial-space algorithms for computing exact amplitudes of Clifford+$T$ circuits with the corresponding exponential rates in the number of $T$ gates. For qubit circuits, our algorithm computes the entire amplitude polynomial in a shared phase parameter in a single run.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.26983v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.26983v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Recursive stabilizer decompositions lower exact stabilizer-rank exponent upper bounds to below 0.39 for generic qubit magic states and below 0.471 in base three for the qutrit T state.</p>
+          <p><b>Engineering relevance:</b> These bounds enable deterministic, polynomial-space exact amplitude simulation of Clifford+T circuits at improved exponential rates in the number of T gates.</p>
+          <ul><li>Use polynomial interpolation to recursively decompose qubit states.</li><li>Construct a shared stabilizer set spanning the entire n-qubit symmetric subspace.</li><li>Analyze ternary carries with Fourier methods for qutrit decompositions.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports theoretical upper-bound improvements and corresponding simulation algorithms, but no empirical runtime benchmarks.</p>
+          <p><b>Watch item:</b> Simulation remains exponential in T-gate count, and practical gains depend on constants and implementation overhead not quantified in the abstract.</p>
+          <div class="tags"><span>#QuantumComputing</span> <span>#ClassicalSimulation</span> <span>#StabilizerRank</span> <span>#MagicStates</span> <span>#QuantumAlgorithms</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Quantum Machine Learning</span><span>arXiv</span><strong>79</strong></div>
+        <p class="date">2026-12-15</p>
+        <h2>Efficient Classical Simulation of Quantum Kernels Based on Instantaneous Quantum Polynomial Embeddings</h2>
+        <p class="authors">Sebastian Egginger, Alexander Mandl, Richard Kueng, Johannes Kofler</p>
+        <p class="abstract">Instantaneous Quantum Polynomial (IQP) circuits are a prominent family of quantum circuits which are conjectured to be hard to simulate classically. As such, they form essential building blocks in the quest for quantum advantage. In quantum machine learning, IQP embeddings are widely used to encode classical data into $n$-qubit circuits and quantum states. In this work, we exploit the specific product form present in parametrized IQP embeddings, which makes them more structured than general IQP circuits. For quantum kernel methods based on these embeddings, we derive a provably efficient classical simulation protocol via Fourier-based Linear Combination of Unitaries. We subsequently use importance sampling to further improve resource requirements and complement these theoretical results with empirical evaluations of IQP kernel functions for up to 300 qubits. While our findings do put into question the widespread use of structured IQP embeddings (in their current form) in quantum machine learning, they do not threaten the classical hardness of general IQP circuits.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.25597v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.25597v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Quantum kernels based on structured IQP embeddings admit a provably efficient classical simulation protocol, challenging their potential for quantum advantage.</p>
+          <p><b>Engineering relevance:</b> Efficient classical simulation provides a baseline for evaluating whether structured IQP quantum kernels justify quantum hardware resources.</p>
+          <ul><li>Exploit the product structure of parametrized IQP embeddings.</li><li>Construct a classical simulation protocol using Fourier-based Linear Combination of Unitaries.</li><li>Use importance sampling to reduce resource requirements.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports theoretical efficiency guarantees and empirical evaluations of IQP kernel functions for up to 300 qubits.</p>
+          <p><b>Watch item:</b> The result applies to the studied structured embeddings, not general IQP circuits, whose conjectured classical hardness remains intact.</p>
+          <div class="tags"><span>#QuantumMachineLearning</span> <span>#QuantumKernels</span> <span>#IQPCircuits</span> <span>#ClassicalSimulation</span> <span>#QuantumAdvantage</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Quantum Hardware</span><span>arXiv</span><strong>78</strong></div>
+        <p class="date">2026-12-15</p>
+        <h2>Constraint preserving quantum circuits for credit line optimization</h2>
+        <p class="authors">Andras Ferenczi, Dagen Wang, Mariya Bessonova, Guillermo Mijares Vilariño, Alberto Maldonado Romo, Vaibhaw Kumar</p>
+        <p class="abstract">In the banking sector, credit line optimization can be formulated as a constrained combinatorial optimization problem. Here, customers are assigned credit levels subject to budget, risk, and return constraints. The resulting models are typically solved with classical optimization solvers, such as CPLEX. However, as the number of customers grows, classical solvers can struggle to find optimal credit level assignments. Here, we show a full end-to-end pipeline to tackle these constrained optimization problems with quantum computers. In particular, we combine multiple constraint encoding strategies, such as one-hot encodings with iterative XY-mixers, and unbalanced penalization to handle each constraint in a hardware-friendly fashion. We show on quantum hardware with up to 120 qubits that our unbalanced penalization, supporting multiple penalty factors, beats a hinge-loss encoding. Our results show that credit line optimization may be an interesting problem to investigate further to seek a practical quantum advantage.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.25371v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.25371v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Constraint-preserving quantum circuits offer a hardware-oriented approach to assigning customer credit levels under budget, risk, and return constraints.</p>
+          <p><b>Engineering relevance:</b> The work provides an end-to-end quantum optimization pipeline for a banking problem typically handled by classical solvers such as CPLEX.</p>
+          <ul><li>Represent credit-level assignments with one-hot encodings.</li><li>Use iterative XY-mixers to preserve assignment constraints.</li><li>Handle additional constraints through unbalanced penalization with multiple penalty factors.</li></ul>
+          <p><b>Evidence signal:</b> Experiments on quantum hardware with up to 120 qubits showed that the proposed unbalanced penalization outperformed a hinge-loss encoding.</p>
+          <p><b>Watch item:</b> The abstract does not establish practical quantum advantage over classical solvers; larger-scale performance and penalty tuning remain important validation needs.</p>
+          <div class="tags"><span>#QuantumComputing</span> <span>#QuantumOptimization</span> <span>#ConstraintPreservingCircuits</span> <span>#CreditLineOptimization</span> <span>#QuantumHardware</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Quantum Algorithms</span><span>arXiv</span><strong>76</strong></div>
+        <p class="date">2026-12-16</p>
+        <h2>Efficient Quantum Time Evolution of Burgers&#x27; and Navier-Stokes Equations via Tensor Networks</h2>
+        <p class="authors">Moshe Inger, Steven Frankel</p>
+        <p class="abstract">Simulating the nonlinear, non-unitary convection of fluid flow on quantum hardware is fundamentally hindered by exponential state preparation costs and the incompatibility of convective advection with unitary quantum mechanics. We propose an end-to-end quantum algorithmic framework for the incompressible Navier-Stokes equations that addresses these bottlenecks, and we also validate many of its components. By utilizing a Matrix Product State (MPS) architecture with sequential Singular Value Decomposition (SVD) truncation, we bound global entanglement and reduce the circuit complexity of dense fluid state preparation. The core nonlinear evolution is developed and validated on the two dimensional Burgers&#x27; equation, where spatial derivatives are discretized, block-encoded as Matrix Product Operators (MPOs), and advanced via a Trotterized Linear Combination of Unitaries (LCU). To lift this scheme to a fully coherent Navier-Stokes solver, we enforce fluid incompressibility using the Harrow-Hassidim-Lloyd (HHL) algorithm for the pressure Poisson equation, which we test numerically and validate, and execute the fractional-step update through a purely coherent LCU state-addition circuit. Stabilized by Fixed-Point Amplitude Amplification (FPAA) to prevent exponential success probability decay, our proposed framework tracks convective nonlinearities and viscous dissipation across multiple time steps. This approach could achieve significant memory compression while controlling circuit depth, establishing a pathway for computational fluid dynamics on fault-tolerant quantum architectures, which becomes scalable conditional on developing a fast-forwarding algorithm and preconditioning of the pressure solve.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.26683v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.26683v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> A tensor-network quantum framework combines compressed fluid-state preparation with nonlinear evolution and pressure correction toward an incompressible Navier–Stokes solver.</p>
+          <p><b>Engineering relevance:</b> The approach could reduce memory requirements and control circuit depth for computational fluid dynamics on fault-tolerant quantum hardware.</p>
+          <ul><li>Compress fluid states using Matrix Product States and sequential SVD truncation.</li><li>Encode spatial derivatives as Matrix Product Operators and evolve Burgers’ dynamics with Trotterized Linear Combination of Unitaries.</li><li>Combine an HHL pressure solve, coherent state addition, and fixed-point amplitude amplification for Navier–Stokes updates.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports validation of nonlinear evolution on two-dimensional Burgers’ dynamics and numerical testing of the HHL pressure solve, rather than a demonstrated end-to-end Navier–Stokes solver.</p>
+          <p><b>Watch item:</b> Scalability remains conditional on developing fast-forwarding and pressure-solve preconditioning.</p>
+          <div class="tags"><span>#QuantumComputing</span> <span>#TensorNetworks</span> <span>#QuantumAlgorithms</span> <span>#ComputationalFluidDynamics</span> <span>#NavierStokes</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Quantum Hardware</span><span>arXiv</span><strong>76</strong></div>
         <p class="date">2026-12-15</p>
         <h2>Efficient quantum circuits for spin-adapted fermionic double excitation operators</h2>
         <p class="authors">Oskar Graulund Lentz Rasmussen, Irfansha Shaik, Erik Kjellgren</p>
@@ -134,278 +191,221 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.24372v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.24372v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Sector decomposition enables exact, ancilla-free circuits for spin-adapted fermionic double excitations with up to 80% fewer two-qubit gates than previous circuits.</p>
-          <p><b>Engineering relevance:</b> Lower two-qubit gate counts could reduce hardware error exposure and improve the practicality of near-term quantum chemistry simulations.</p>
-          <ul><li>Decompose spin-adapted excitation operators into sectors.</li><li>Construct exact quantum circuits without ancilla qubits.</li><li>Use agentic tools to accelerate circuit discovery and optimization.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports up to 80% fewer two-qubit gates relative to previous circuits, but gives no benchmark details or hardware results.</p>
-          <p><b>Watch item:</b> Practical gains depend on device connectivity and native gates, since compilation overhead may reduce the reported savings.</p>
-          <div class="tags"><span>#QuantumComputing</span> <span>#QuantumCircuits</span> <span>#QuantumChemistry</span> <span>#SpinAdaptation</span> <span>#AgenticAI</span></div>
+          <p><b>Key insight:</b> Sector decomposition enables exact, ancilla-free quantum circuits for spin-adapted fermionic double excitations with up to 80% fewer two-qubit gates than previous circuits.</p>
+          <p><b>Engineering relevance:</b> Lower two-qubit gate counts could reduce hardware execution costs and noise exposure in near-term quantum chemistry computations.</p>
+          <ul><li>Decompose spin-adapted double excitation operators into sectors.</li><li>Construct exact circuits without ancilla qubits.</li><li>Use agentic tools to accelerate circuit discovery and optimization.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports up to 80% fewer two-qubit gates than previous circuits, but provides no hardware execution results or detailed benchmark conditions.</p>
+          <p><b>Watch item:</b> Device connectivity and native gate compilation may affect how much of the reported gate reduction translates to practical hardware benefits.</p>
+          <div class="tags"><span>#QuantumComputing</span> <span>#QuantumCircuits</span> <span>#QuantumChemistry</span> <span>#CircuitOptimization</span> <span>#AgenticAI</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Quantum Machine Learning</span><span>arXiv</span><strong>78</strong></div>
-        <p class="date">2026-12-14</p>
-        <h2>An autoformalization of Haar measure tools in quantum information using Lean</h2>
-        <p class="authors">Melody Lee, Yanting Teng</p>
-        <p class="abstract">We present a Lean 4 library that formalizes the framework for performing integrals over Haar random unitaries. We formalize the core mathematical foundation of Schur-Weyl duality and its application to Weingarten calculus. In particular, Haar averages under conjugation by tensor powers of random unitaries admit an expansion in terms of permutation operators. These calculations involve $k!$ permutation operators acting on a tensor product space of dimension $d^k$, making higher-order calculations increasingly cumbersome to verify manually. We verify the associated trace equations for arbitrary tensor order and dimension, the standard inverse-Gram formula for $k\leq d$, and explicit expressions for the first, second, and fourth Haar moments. We demonstrate their use in quantum machine learning, classical shadows, and random quantum circuits. More broadly, lean-haar is a step toward a community Lean codebase for quantum information theory involving Haar averaging.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.23385v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.23385v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <div class="meta"><span>Quantum Hardware</span><span>arXiv</span><strong>75</strong></div>
+        <p class="date">2026-12-16</p>
+        <h2>Experimental Demonstration of Control-Assisted Interleaved Randomized Benchmarking in a Superconducting Circuit</h2>
+        <p class="authors">De-Jian Pan, Yu Zhao, Wei-Xin Zhang, Yuan-Ke Zhu, Qing-Xian Lv, Ji Chu</p>
+        <p class="abstract">Quantum gates constitute the fundamental building blocks of quantum computing, with gate fidelity governing the performance and reliability of quantum processors. Although standard interleaved randomized benchmarking is widely adopted to quantify gate fidelities, this standard protocol delivers trustworthy results solely for Clifford gates but cannot faithfully characterize non-Clifford operations. This constraint drastically limits its utility for benchmarking arbitrary quantum gates essential to quantum information processing. Here, we propose an efficient control-assisted interleaved randomized benchmarking method for characterizing arbitrary quantum gates and experimentally demonstrate its performance in a superconducting circuit. We begin with benchmarking non-Clifford single-qubit gates to validate our protocol, where measured fidelities saturate near the decoherence limit of the device. Furthermore, we benchmark the two-qubit controlled-Z gate, where we perform parallel measurements using our proposed and conventional protocols, obtaining consistent fidelity values. Finally, we confirm the generality of our control-assisted framework by characterizing universal single-qutrit gates. Therefore, our protocol offers a versatile benchmarking method for arbitrary quantum operations, laying an essential experimental foundation for the advancement of the near-term quantum information hardware.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.26147v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.26147v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> The lean-haar Lean 4 library formalizes Haar-random unitary integration using Schur–Weyl duality and Weingarten calculus.</p>
-          <p><b>Engineering relevance:</b> Machine-checked Haar-average identities support reliable calculations in quantum machine learning, classical shadows, and random quantum circuits.</p>
-          <ul><li>Formalize the mathematical foundations of Schur–Weyl duality.</li><li>Expand tensor-power Haar conjugation averages using permutation operators.</li><li>Verify trace equations, inverse-Gram formulas, and explicit Haar moments in Lean 4.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports verified trace equations for arbitrary tensor order and dimension, the inverse-Gram formula for k ≤ d, and explicit first, second, and fourth Haar moments.</p>
-          <p><b>Watch item:</b> Higher-order calculations involve k! permutation operators on a d^k-dimensional space; formal verification does not by itself establish computational scalability.</p>
-          <div class="tags"><span>#QuantumInformation</span> <span>#QuantumMachineLearning</span> <span>#Lean4</span> <span>#FormalVerification</span> <span>#HaarMeasure</span></div>
+          <p><b>Key insight:</b> Control-assisted interleaved randomized benchmarking extends gate-fidelity characterization beyond Clifford operations to arbitrary quantum gates.</p>
+          <p><b>Engineering relevance:</b> The protocol could broaden fidelity testing for superconducting quantum processors, including non-Clifford qubit gates and qutrit operations.</p>
+          <ul><li>Introduce control-assisted interleaved randomized benchmarking for arbitrary gates.</li><li>Test non-Clifford single-qubit gates and compare controlled-Z results with conventional benchmarking.</li><li>Extend experimental characterization to universal single-qutrit gates.</li></ul>
+          <p><b>Evidence signal:</b> In a superconducting circuit, measured non-Clifford single-qubit fidelities approached the device’s decoherence limit, controlled-Z fidelities agreed across protocols, and universal single-qutrit gates were characterized.</p>
+          <p><b>Watch item:</b> The abstract does not quantify added control overhead or robustness to control errors, leaving practical scalability uncertain.</p>
+          <div class="tags"><span>#QuantumComputing</span> <span>#QuantumHardware</span> <span>#RandomizedBenchmarking</span> <span>#SuperconductingQubits</span> <span>#Qutrits</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Quantum Simulation</span><span>arXiv</span><strong>77</strong></div>
-        <p class="date">2026-12-14</p>
-        <h2>Coherent Quantum Hamiltonian Optimization</h2>
-        <p class="authors">Raffaele Santagati, Michael Streif, Gian-Luca R. Anselmetti, Matthias Degroote, Nikolaj Moll, Sophia Simon</p>
-        <p class="abstract">The cost of quantum simulation by qubitization depends linearly on the induced coefficient one-norm $λ$ of the Hamiltonian, with a smaller value implying a lower cost. Existing methods for reducing $λ$ include compression techniques such as double factorization, tensor hyper-contraction, and related factorizations, which yield a compressed Hamiltonian that aims to accurately represent the original one on the full Hilbert space. However, in many applications we only require accurate simulations for specified quantum states and evolution times. Here, we provide a framework for minimizing $λ$ that exploits this observation. In particular, we find the coefficients of a compressed Hamiltonian, which is accurate only for specific states and evolution times, by applying the coherent quantum optimizer of Catli et al.~to an objective function which combines the gradient of a log-likelihood function, obtained from a selected set of training states and evolution times, with a penalty on $λ$. For the case in which the objective function is convex, we provide upper bounds on the asymptotic computational cost of block-encoding the objective function as well as implementing the Hamiltonian compression through the quantum optimization algorithm. We find that the number of queries to the original uncompressed Hamiltonian block encoding scales inversely with the required precision $ε$ and is independent of the number of training initial states and number of training times. These results show that coherent quantum optimization can construct, in polynomial time, compressed Hamiltonians that can have a smaller $λ$, and hence a lower simulation cost, when tailored to specific initial states and evolution times.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.22259v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.22259v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <div class="meta"><span>Quantum Hardware</span><span>arXiv</span><strong>75</strong></div>
+        <p class="date">2026-12-16</p>
+        <h2>Trained IQP Born machines are classically sampleable at their training precision</h2>
+        <p class="authors">Jian Xu, Chao Li, Delu Zeng, Qibin Zhao</p>
+        <p class="abstract">Classically trained, quantum deployed generative models built on instantaneous quantum polynomial (IQP) circuits now reach a thousand qubits, on the premise that quantum hardware is needed to sample from the trained circuit. For circuits with one- and two-body gates we give a closed-form classical sampler that reads only the trained parameters and needs neither data nor training. It matches every parity moment up to $4\sum_{i&lt;j\in S}θ_{ij}^2$, and for dense couplings of order $n^{-1/2}$, the regime trained models occupy, its kernel discrepancy decays as $n^{-2}$, with an exact prefactor for random couplings. Every marginal on $k$ qubits agrees with the circuit&#x27;s in total variation up to $O(k^2/n)$, so every training objective that is Lipschitz in few-qubit marginals is reproduced, while a global parity can tell the two apart. On four public models with 484 to 1000 qubits it reaches MMD$^2$ between $10^{-7}$ and $4\times10^{-6}$.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.25784v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.25784v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Tailoring compressed Hamiltonians to selected initial states and evolution times can reduce the coefficient one-norm λ and thus lower qubitization-based simulation costs.</p>
-          <p><b>Engineering relevance:</b> State- and time-specific compression offers a route to cheaper quantum simulations when full-Hilbert-space accuracy is unnecessary.</p>
-          <ul><li>Select training states and evolution times to define the required simulation behavior.</li><li>Apply coherent quantum optimization to an objective combining a log-likelihood gradient with a penalty on λ.</li><li>Derive block-encoding and optimization cost bounds for convex objectives.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports theoretical bounds: queries to the original Hamiltonian block encoding scale inversely with precision ε and are independent of the numbers of training states and times.</p>
-          <p><b>Watch item:</b> The cost guarantees assume a convex objective, and accuracy beyond the selected states and evolution times is not established.</p>
-          <div class="tags"><span>#QuantumComputing</span> <span>#QuantumSimulation</span> <span>#HamiltonianCompression</span> <span>#CoherentOptimization</span> <span>#Qubitization</span></div>
+          <p><b>Key insight:</b> Trained IQP Born machines with one- and two-body gates can be sampled classically at their training precision, without reproducing the full quantum distribution.</p>
+          <p><b>Engineering relevance:</b> Quantum deployment may offer no sampling advantage when success is judged by few-qubit marginal objectives already matched by a classical sampler.</p>
+          <ul><li>Construct a closed-form classical sampler directly from trained circuit parameters, without data or retraining.</li><li>Bound parity-moment errors and show O(k²/n) total-variation error for k-qubit marginals under dense O(n⁻¹ᐟ²) couplings.</li><li>Establish n⁻² kernel-discrepancy scaling in this regime, with an exact prefactor for random couplings.</li></ul>
+          <p><b>Evidence signal:</b> Across four public models with 484–1,000 qubits, the sampler achieves MMD² between 10⁻⁷ and 4 × 10⁻⁶.</p>
+          <p><b>Watch item:</b> The guarantees concern one- and two-body IQP circuits and local training precision; global parity can still distinguish classical and quantum samples.</p>
+          <div class="tags"><span>#QuantumComputing</span> <span>#IQPCircuits</span> <span>#BornMachines</span> <span>#ClassicalSampling</span> <span>#GenerativeModels</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Quantum Hardware</span><span>arXiv</span><strong>74</strong></div>
-        <p class="date">2026-12-14</p>
-        <h2>PACS: Pairwise Architecture-Aware Synthesis of Clifford Circuits from Tableaus</h2>
-        <p class="authors">Lauri Vuorenkoski</p>
-        <p class="abstract">Clifford circuits are an important part of many quantum algorithms and quantum error correction, and making them as compact as possible is essential for reducing errors on current hardware. Most algorithms for synthesizing Clifford circuits from Clifford tableaus assume a fully connected device, so their output must be routed to the target architecture afterwards, which adds many CNOT gates. We present a new architecture-aware algorithm (Pairwise Architecture-aware Clifford Synthesis, PACS) that synthesizes a Clifford tableau directly into a circuit that uses only CNOT gates allowed by the connectivity graph of the device. The algorithm disentangles the qubits one at a time, reducing each stabilizer row and its destabilizer row simultaneously, column by column, using decision rules based on a classification of column types. We benchmarked it against six existing algorithms on square-lattice architectures with 4 to 100 qubits. Our algorithm produced several times fewer CNOT gates than architecture-agnostic algorithms combined with routing, and 26-27% fewer than the previous state-of-the-art architecture-aware algorithm, while running significantly faster. The previous algorithm retained a slightly lower CNOT depth.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.23349v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.23349v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <div class="meta"><span>Quantum Algorithms</span><span>arXiv</span><strong>74</strong></div>
+        <p class="date">2026-12-16</p>
+        <h2>Early measurement and truncation of QAOA light cones: exact rules and worst-case error bounds</h2>
+        <p class="authors">Quoc Chuong Nguyen</p>
+        <p class="abstract">In the quantum approximate optimization algorithm (QAOA) for Max-Cut, the probability that an edge is cut depends only on its light cone, the nodes within distance $p$, where $p$ is the depth. We study the error made when nodes of the light cone are replaced by classical bits too early. Our main results are worst-case error bounds with explicit constants for two such rules, for nodes at any distance and for weighted graphs. The first rule replaces a node by a classical Markov chain and is a form of Pauli-path truncation; the second deletes the later links of the node. The bounds show a simple mechanism: at fixed angles, every neighbour in the outer shell that has no other link into the light cone records the bit of the node and multiplies the Markov error by $|\cosγ_1|$, where $γ_1$ is the first cost angle. Explicit examples on three and four nodes attain both bounds at $p=2$. The exact rule behind the truncation is known: a node at distance $r$ can be measured right after mixer layer $p-r$. At $p=2$ the register then depends on how the neighbours of the edge are linked to each other, not on their degrees, and our schedule needs at most 7 qubits per edge on four of five test graphs and 21 on the fifth. At $p=3$ it needs far more on a graph with hubs. The bounds are often loose, rarely certify a useful truncation, and should not be used to choose between the two rules. All theorems, propositions and corollaries are formally verified in the proof assistant Lean.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.26572v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.26572v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> PACS synthesizes Clifford circuits directly for hardware connectivity, reducing CNOT counts by 26–27% versus the previous state-of-the-art architecture-aware method.</p>
-          <p><b>Engineering relevance:</b> Connectivity-aware synthesis avoids routing overhead and reduces two-qubit gate counts, potentially lowering error exposure on quantum hardware.</p>
-          <ul><li>Convert a Clifford tableau into a circuit using only connectivity-allowed CNOT gates.</li><li>Disentangle qubits one at a time by jointly reducing each stabilizer–destabilizer row pair.</li><li>Apply column-type decision rules to guide column-by-column reduction.</li></ul>
-          <p><b>Evidence signal:</b> Benchmarks against six existing algorithms on 4–100-qubit square lattices showed several-fold fewer CNOTs than architecture-agnostic synthesis plus routing, and significantly faster runtime than the previous architecture-aware leader.</p>
-          <p><b>Watch item:</b> The previous architecture-aware method retained slightly lower CNOT depth, so fewer gates may not mean shorter execution time.</p>
-          <div class="tags"><span>#QuantumComputing</span> <span>#CliffordCircuits</span> <span>#QuantumCompilation</span> <span>#ArchitectureAware</span> <span>#QuantumHardware</span></div>
+          <p><b>Key insight:</b> QAOA light-cone nodes admit exact distance-based early measurement, while two premature classical-replacement rules have explicit worst-case error bounds.</p>
+          <p><b>Engineering relevance:</b> Exact measurement scheduling can reduce active qubit requirements for Max-Cut QAOA, but savings depend on depth and graph connectivity.</p>
+          <ul><li>Measure a node at distance r immediately after mixer layer p−r.</li><li>Bound errors from classical Markov replacement and deletion of later links, including weighted graphs.</li><li>Formally verify all theorems, propositions and corollaries in Lean.</li></ul>
+          <p><b>Evidence signal:</b> Three- and four-node examples attain both bounds at p=2; the exact schedule needs at most 7 qubits per edge on four test graphs and 21 on a fifth.</p>
+          <p><b>Watch item:</b> The bounds are often loose, rarely certify useful truncation and should not guide selection between the two rules; hub-heavy graphs can require far more qubits at p=3.</p>
+          <div class="tags"><span>#QuantumComputing</span> <span>#QAOA</span> <span>#MaxCut</span> <span>#ErrorBounds</span> <span>#FormalVerification</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Quantum Algorithms</span><span>arXiv</span><strong>73</strong></div>
+        <p class="date">2026-12-16</p>
+        <h2>Experimental advantages from tunable space-time tradeoffs in quantum circuits</h2>
+        <p class="authors">David T. Stephen, Oliver Hart, Daniel Mills, Alexey V. Gorshkov, Dominik Hangleiter, Michael J. Gullans</p>
+        <p class="abstract">Adaptive quantum circuits use ancilla qubits, mid-circuit measurements, and classical feedforward to reshape quantum logic. However, the additional qubits and operations required to implement adaptive circuits can outweigh their benefits at experimentally relevant scales. Building on the principles of measurement-based quantum computation, we introduce Quantum Universal Adaptive Circuits (QUACs), a unifying framework for compiling arbitrary unitary circuits into logically equivalent adaptive circuits with a specified number of ancilla qubits. By adjusting the number of ancilla qubits, QUACs enable tunable space-depth tradeoffs, and we use a mapping to matrix product states to prove that entangling gate depth scales inversely with ancilla count. We apply QUACs to a suite of real-world algorithms, observing a universal scaling law for space-depth tradeoffs and identifying simple circuit parameters that predict the performance of QUACs. We then demonstrate the experimental advantages of QUACs on a 98-qubit trapped-ion quantum processor. On benchmark circuits representing digitized time evolution on 64 qubits, we observe that QUACs can simultaneously halve the circuit runtime and error per time-evolution step using only 8 ancilla qubits. By combining QUACs with hybrid quantum-classical circuit compression techniques, we also sample from deep 500-qubit circuits with up to 100 T gates with high fidelity [estimated $\overline{\text{XEB}} = 0.36(7)$]. Finally, we use QUACs to rederive and extend existing low-depth adaptive circuit constructions, prove new bounds on the space and depth requirements of measurement-based quantum computation, and identify opportunities for more flexible compilation in fault-tolerant architectures.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.27216v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.27216v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Quantum Universal Adaptive Circuits (QUACs) trade extra ancilla qubits for lower entangling-gate depth while preserving the original circuit’s logical operation.</p>
+          <p><b>Engineering relevance:</b> QUACs offer a tunable compilation strategy for reducing quantum circuit runtime and errors within a device’s available qubit budget.</p>
+          <ul><li>Compile arbitrary unitary circuits into adaptive circuits with a specified ancilla count.</li><li>Use mid-circuit measurements and classical feedforward to reshape quantum logic.</li><li>Map circuits to matrix product states to prove inverse scaling of entangling-gate depth with ancilla count.</li></ul>
+          <p><b>Evidence signal:</b> On a 98-qubit trapped-ion processor, 64-qubit time-evolution benchmarks using 8 ancillas roughly halved both runtime and error per step; combining QUACs with hybrid compression also enabled sampling from 500-qubit circuits with up to 100 T gates at estimated mean XEB 0.36(7).</p>
+          <p><b>Watch item:</b> Practical gains depend on whether depth reductions outweigh the overhead of extra qubits, measurements, and classical feedforward.</p>
+          <div class="tags"><span>#QuantumComputing</span> <span>#AdaptiveCircuits</span> <span>#QuantumCompilation</span> <span>#SpaceTimeTradeoffs</span> <span>#TrappedIonQuantumComputing</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Quantum Algorithms</span><span>arXiv</span><strong>73</strong></div>
+        <p class="date">2026-12-16</p>
+        <h2>Investigation of the Energy Landscape of QAOA</h2>
+        <p class="authors">Vladimir Yatsulevich, Ivan Fomin, Viktor Lobachev, Sofia Urosova, Yaroslav Kholodov</p>
+        <p class="abstract">One of the most important areas of research in the field of quantum optimization is the finding of values for the variational parameters of the Quantum Approximation Optimization Aglorithm. In this work, we conducted an in-depth study of the energy landscape of various variations of the QAOA algorithm. Specifically, we obtained explicit formulas for the energy landscape of the multilayer standard QAOA and the Grover ansatz. An algorithm for estimating the maximum oscillation frequency of the energy landscape was developed. An algorithm for finding the global minimum of the single-layer QAOA is presented. Experiments were also conducted to determine the values of the variation parameters by repeatedly applying the developed algorithm for two and three layers.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.26958v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.26958v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Explicit energy-landscape formulas and oscillation-frequency estimates help guide variational parameter selection for QAOA.</p>
+          <p><b>Engineering relevance:</b> The approach could make QAOA parameter tuning more systematic by exploiting landscape structure rather than relying solely on generic optimizers.</p>
+          <ul><li>Derive explicit energy-landscape formulas for multilayer standard QAOA and the Grover ansatz.</li><li>Develop an algorithm to estimate the landscape’s maximum oscillation frequency.</li><li>Find the single-layer QAOA global minimum and repeatedly apply the algorithm to two- and three-layer cases.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports parameter-selection experiments for two- and three-layer QAOA but provides no quantitative performance results.</p>
+          <p><b>Watch item:</b> The abstract does not establish global optimality for multilayer parameter selection or scalability to larger problems.</p>
+          <div class="tags"><span>#QAOA</span> <span>#QuantumComputing</span> <span>#QuantumOptimization</span> <span>#EnergyLandscape</span> <span>#VariationalAlgorithms</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Quantum Simulation</span><span>arXiv</span><strong>72</strong></div>
+        <p class="date">2026-12-16</p>
+        <h2>Quantum simulation of monopole dynamics in three-dimensional spin ice</h2>
+        <p class="authors">Julian Boesl, Rafael Flores-Calderón, Eli Chertkov, David Hayes, Henrik Dreyer, Andrew C. Potter</p>
+        <p class="abstract">The apparent lack of isolated magnetic monopoles in nature is a long-standing mystery: Electrodynamics allows for their existence, and even a single monopole would explain the observed quantization of electric charge, yet many attempts to find them have been unsuccessful. However, monopoles can exist as emergent quasiparticles in frustrated quantum magnets known as spin ice, and while individual monopoles have not been directly observed in these materials, there is strong indirect evidence for their presence. Here, we use the Helios 98-qubit trapped-ion quantum computer to simulate spin ice on a three-dimensional pyrochlore lattice, controllably preparing emergent monopoles and visualizing their dynamics. By tuning the Hamiltonian and the initial temperature, we use injected monopoles to probe the energetic and entropic mechanisms that drive a transition between confinement and deconfinement in the emergent $U(1)$ lattice gauge theory. Adapting a monopole detection experiment carried out at Stanford, we measure the magnetic flux through a plane after a quench into the deconfined phase. The $U(1)$ gauge structure and associated Gauss&#x27; law connects the fluctuations of this flux to fluctuations of charge density, heralding the presence of unbound monopoles. These results establish quantum computers as a platform for studying the dynamics of emergent gauge theories in three dimensions.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.27222v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.27222v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> A trapped-ion quantum computer simulated emergent magnetic monopoles in three-dimensional spin ice and probed their confinement and deconfinement.</p>
+          <p><b>Engineering relevance:</b> Quantum processors offer a controllable platform for studying three-dimensional emergent gauge dynamics that are difficult to access directly in magnetic materials.</p>
+          <ul><li>Simulate spin ice on a three-dimensional pyrochlore lattice using the Helios 98-qubit trapped-ion quantum computer.</li><li>Prepare and inject emergent monopoles, then tune the Hamiltonian and initial temperature to probe confinement mechanisms.</li><li>Measure magnetic flux through a plane after a quench into the deconfined phase, linking flux and charge-density fluctuations through Gauss&#x27; law.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports visualization of monopole dynamics and flux-fluctuation measurements that signal unbound monopoles, but provides no quantitative accuracy metrics.</p>
+          <p><b>Watch item:</b> The monopoles are emergent quasiparticles, not fundamental magnetic monopoles; finite-size and hardware-error effects require assessment.</p>
+          <div class="tags"><span>#QuantumSimulation</span> <span>#SpinIce</span> <span>#EmergentMonopoles</span> <span>#TrappedIons</span> <span>#LatticeGaugeTheory</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Quantum Error Correction</span><span>arXiv</span><strong>72</strong></div>
+        <p class="date">2026-12-16</p>
+        <h2>Quantum Error Correction for Reliable Quantum Memory</h2>
+        <p class="authors">Younghun Kim, Muhammad Usman</p>
+        <p class="abstract">Quantum error correction (QEC) bridges the gap between fragile physical qubits and long-lived logical qubits, providing a feasible framework for fault-tolerant quantum architectures. This chapter introduces the concepts and terminology needed to follow the modern QEC literature, including subsequent chapters. We draw parallels between classical and quantum coding, emphasizing the role of parity checks in detecting and correcting errors, and we focus on encoding and syndrome extraction as the ingredients of a robust quantum memory. Concrete examples such as the repetition code and Shor&#x27;s nine-qubit code lead into the Knill-Laflamme correctability criterion, the stabilizer formalism, and the Calderbank-Shor-Steane construction that underpins practical codes such as surface and quantum low-density parity-check (qLDPC) codes. Hopefully, having established concepts of encoding and syndrome extraction in this chapter will lead readers to comprehensively understand the crucial parts of the classical decoding process to be detailed in subsequent chapters.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.25871v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.25871v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Quantum error correction protects logical quantum memory by encoding information across physical qubits and extracting error syndromes through parity checks.</p>
+          <p><b>Engineering relevance:</b> Encoding and syndrome extraction provide foundations for reliable quantum memory and fault-tolerant architectures using surface and qLDPC codes.</p>
+          <ul><li>Connect classical parity checks to quantum error detection and correction.</li><li>Illustrate encoding and syndrome extraction with repetition and Shor’s nine-qubit codes.</li><li>Introduce Knill–Laflamme correctability, stabilizer formalism, and the CSS construction.</li></ul>
+          <p><b>Evidence signal:</b> The abstract describes an introductory chapter with illustrative code examples, not new experimental data or quantitative performance benchmarks.</p>
+          <p><b>Watch item:</b> Classical decoding is deferred to subsequent chapters, so this chapter alone does not establish end-to-end memory performance.</p>
+          <div class="tags"><span>#QuantumErrorCorrection</span> <span>#QuantumMemory</span> <span>#FaultTolerantQuantumComputing</span> <span>#StabilizerCodes</span> <span>#QuantumLDPC</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Quantum Algorithms</span><span>arXiv</span><strong>71</strong></div>
+        <p class="date">2026-12-16</p>
+        <h2>SimplexFlow: Efficient Quantum Measurements at Scale</h2>
+        <p class="authors">Qi Camm Huang, Tianyi Li, Bujiao Wu, Xiao Yuan</p>
+        <p class="abstract">Efficient extraction of physical information from quantum systems is essential for realizing quantum advantage, yet estimating complex observables, such as molecular Hamiltonians, can incur prohibitive sampling costs. Despite substantial progress in reducing these costs, the required quantum resources remain considerable, while the classical optimization of measurement strategies can become challenging even for systems of a few tens of qubits. Here, we develop a scalable framework that addresses this dual challenge by formulating observable estimation as a resource allocation problem. Exploiting the structure of an estimation error bound and the information shared among compatible observables, we introduce SimplexFlow, an algorithm that determines how to allocate a fixed measurement budget to improve estimation precision. Our framework further provides a rigorous state-agnostic certificate quantifying the deviation from optimality within a given collection of measurement settings. Numerical benchmarks on molecular Hamiltonians demonstrate improved sampling efficiency over state-of-the-art approaches and, importantly, establish the scalability of our method to a system of 100 qubits involving 8.7 million Pauli terms. By simultaneously addressing quantum sampling costs and classical optimization challenges, our work provides a scalable route toward efficient information extraction and the realization of practical quantum advantage.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.27102v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.27102v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> SimplexFlow allocates a fixed quantum measurement budget to improve observable-estimation precision while scaling classical optimization to large systems.</p>
+          <p><b>Engineering relevance:</b> The framework targets both quantum sampling costs and classical planning overhead in estimating complex observables such as molecular Hamiltonians.</p>
+          <ul><li>Formulate observable estimation as a measurement-resource allocation problem.</li><li>Exploit an estimation-error bound and information shared among compatible observables.</li><li>Certify deviation from optimality within a given collection of measurement settings without assuming a particular quantum state.</li></ul>
+          <p><b>Evidence signal:</b> Numerical molecular-Hamiltonian benchmarks report improved sampling efficiency over state-of-the-art approaches and scalability to 100 qubits with 8.7 million Pauli terms.</p>
+          <p><b>Watch item:</b> The optimality certificate is restricted to the supplied measurement settings; the abstract reports numerical benchmarks rather than hardware validation.</p>
+          <div class="tags"><span>#QuantumComputing</span> <span>#QuantumAlgorithms</span> <span>#QuantumMeasurement</span> <span>#ResourceAllocation</span> <span>#ComputationalChemistry</span></div>
         </section>
       </article>
     
 
       <article class="paper">
         <div class="meta"><span>Quantum Hardware</span><span>arXiv</span><strong>71</strong></div>
+        <p class="date">2026-12-16</p>
+        <h2>A trapped-ion simulation stack driven by timing-accurate ARTIQ emulation</h2>
+        <p class="authors">Duanyang Wang, Lu Qi, Yuanheng Xie, Norbert M. Linke, Kenneth R. Brown</p>
+        <p class="abstract">Predicting the behavior of a trapped-ion quantum processor requires modeling not only the atomic dynamics, but also the timing and internal state evolution of the control system. While ARTIQ (Advanced Real-Time Infrastructure for Quantum physics) is a widely used control system, existing simulators of its programs treat control sequences functionally and omit real-time device-level states that can alter the fields delivered to the ions. Here, we present a hardware-accurate trapped-ion simulation stack that combines cycle-level emulation of compiled ARTIQ control programs with reusable physical models parameterized by independent apparatus calibrations. We validate this framework against hardware logic records and the signals from a single $^{171}$Yb$^{+}$ ion, reproducing Ramsey phase shifts across synthesizer frequency steps and resets, multilevel off-resonant light shifts, coherent rotation errors, and photon-count statistics in measurement-based feedback loops. We extend this program to sequence design on a simulated $^{40}$Ca$^{+}$ system, by using a detailed description of joint internal-motional gate dynamics to diagnose and compensate coherent light-shift errors in a Mølmer-Sørensen gate and simulate a complete seven-qubit Steane code error-correction round. We show that control decoherence channels and shelving errors dominate the logical failure probability over entangling-gate infidelities, and that a stochastic Pauli approximation underestimates the cost of omitting the program&#x27;s phase corrections. Finally, by deploying large-language-model agents on the stack, we demonstrate a workflow for parallel, hardware-free experimental development and protocol verification.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.26888v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.26888v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Cycle-level ARTIQ emulation coupled to calibrated ion models reveals how control timing and device states affect trapped-ion quantum computations.</p>
+          <p><b>Engineering relevance:</b> The stack enables hardware-free sequence debugging and protocol verification while exposing control errors that functional simulators can miss.</p>
+          <ul><li>Emulate compiled ARTIQ programs with cycle-level timing and device-state tracking.</li><li>Couple control outputs to reusable physical models parameterized by independent apparatus calibrations.</li><li>Simulate gate compensation and error correction, and deploy LLM agents for parallel experimental development.</li></ul>
+          <p><b>Evidence signal:</b> Validation against hardware logic records and single-ion ytterbium-171 signals reproduced phase shifts, light shifts, rotation errors, and feedback photon-count statistics; simulated calcium-40 Steane-code rounds identified control decoherence and shelving errors as dominant failure sources.</p>
+          <p><b>Watch item:</b> The calcium-40 gate and error-correction results are simulations, so their transfer to hardware depends on model fidelity and apparatus-specific calibration.</p>
+          <div class="tags"><span>#TrappedIons</span> <span>#QuantumComputing</span> <span>#ARTIQ</span> <span>#QuantumSimulation</span> <span>#QuantumErrorCorrection</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Quantum Error Correction</span><span>arXiv</span><strong>71</strong></div>
+        <p class="date">2026-12-16</p>
+        <h2>Depth-Optimal Coherent Encoding of Good Quantum LDPC Codes</h2>
+        <p class="authors">Lin Zhu, Tongyin Lin, Shenggen Zheng, Xin Wang</p>
+        <p class="abstract">Asymptotically good quantum low-density parity-check (qLDPC) codes offer a promising route toward low-overhead quantum error correction. However, achieving efficient coherent encoding while preserving sparse parity checks, constant rate, and linear distance remains a fundamental challenge. In this work, we explicitly construct a family of qLDPC codes with arbitrarily high constant rates and linear distance that admit exact coherent encoding with $N(\log N)^{1/2+o(1)}$ gates, optimal logarithmic depth, and no additional ancilla qubits. A key ingredient of our construction is a near-linear-size reversible circuit for implementing quadratically dense matrix inverses, obtained by exploiting the algebraic structure of quantum Tanner codes over finite $2$-groups. Our codes also admit single-shot decoding with asymptotically optimal linear sequential time or logarithmic parallel depth, even in the presence of noisy syndromes. Beyond quantum error correction, we show that the same algebraic structure enables exact preparation of Gibbs states of the associated Hamiltonians at arbitrary temperatures with near-linear gate complexity and logarithmic depth. At sufficiently low temperatures, we prove that this depth is optimal even when a sufficiently small constant error in trace distance is allowed.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.26879v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.26879v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> An explicit family of good qLDPC codes combines arbitrarily high constant rates and linear distance with exact, ancilla-free coherent encoding at optimal logarithmic depth.</p>
+          <p><b>Engineering relevance:</b> The construction offers an asymptotic route to low-overhead quantum error correction with efficient encoding and decoding despite noisy syndrome measurements.</p>
+          <ul><li>Exploit the algebraic structure of quantum Tanner codes over finite 2-groups.</li><li>Implement quadratically dense matrix inverses using near-linear-size reversible circuits.</li><li>Extend the construction to single-shot decoding and exact Gibbs-state preparation.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports theoretical constructions and proofs, including encoding with N(log N)^{1/2+o(1)} gates, rather than hardware experiments or numerical benchmarks.</p>
+          <p><b>Watch item:</b> Practical performance remains unclear because the abstract does not specify finite-size overheads, connectivity requirements, or encoding performance under hardware noise.</p>
+          <div class="tags"><span>#QuantumErrorCorrection</span> <span>#QuantumLDPC</span> <span>#QuantumEncoding</span> <span>#QuantumCircuits</span> <span>#QuantumComputing</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Quantum Algorithms</span><span>arXiv</span><strong>70</strong></div>
         <p class="date">2026-12-15</p>
-        <h2>Circuit Optimization for Quantum Oracle Sketching via Address Transformations and ESOP Synthesis</h2>
-        <p class="authors">Xue Chen, Yadong Wu, Juan Yao</p>
-        <p class="abstract">Quantum oracle sketching (QOS) enables the construction of approximate quantum oracles from a stream of classical samples without storing the full dataset. However, its direct circuit implementation applies a multi-controlled phase gate for each sample, leading to substantial overhead. We reduce the total control count of QOS circuits by compiling the phase updates in batches. By representing the control conditions within each batch as a Boolean indicator function of the addresses, we jointly search over reversible address transformations and exclusive-or sum-of-products (ESOP) representations of the transformed indicator. Numerical benchmarks on random generated batches for circuits with 16 qubits show that our method reduces the control count by 41.56% whereas ESOP minimization without address transformations achieve at most 15.51%. A simulated 50-qubit QOS experiment with streaming data demonstrates a mean control-count reduction of 32.84%. The proposed approach also extends to quantum circuits that apply the same unitary multiple times on the target register conditioned on a specified set of addresses.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.23962v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.23962v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <h2>Preparation of $L$-qubit TFIM ground states can be done in $L/2$ layers of VQCS</h2>
+        <p class="authors">Edward Jiang</p>
+        <p class="abstract">We show that the ground state of a transverse-field Ising model (TFIM) on even $L$ qubits and arbitrary field strength can always be prepared by a variational quantum-classical simulation (VQCS) circuit ansatz containing $L/2$ layers, thus proving the weak form of a conjecture originally posed by Ho and Hsieh. The strong form of the conjecture regarding the saturation of the expressivity of the ansatz at $L/2$ layers was recently disproved. Our proof uses recent techniques in quantum signal processing (QSP) to reduce the problem to the existence of two polynomials satisfying certain conditions, which we then explicitly construct. Consequently, the rotation angles can be found numerically without simulating the quantum circuit.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.25459v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.25459v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Combining reversible address transformations with ESOP synthesis reduces the control count of quantum oracle sketching circuits more than ESOP minimization alone.</p>
-          <p><b>Engineering relevance:</b> Batch compilation can lower control overhead when building approximate quantum oracles from streaming classical samples without retaining the full dataset.</p>
-          <ul><li>Group sample-driven phase updates into batches.</li><li>Encode each batch’s address conditions as a Boolean indicator function.</li><li>Jointly optimize reversible address transformations and exclusive-or sum-of-products (ESOP) representations.</li></ul>
-          <p><b>Evidence signal:</b> Random-batch benchmarks on 16-qubit circuits report 41.56% control-count reduction versus at most 15.51% for ESOP alone; a simulated 50-qubit streaming QOS experiment reports a 32.84% mean reduction.</p>
-          <p><b>Watch item:</b> Control-count reductions do not alone establish hardware speedups; address-transformation overhead and device-specific gate decomposition need evaluation.</p>
-          <div class="tags"><span>#QuantumComputing</span> <span>#QuantumOracleSketching</span> <span>#CircuitOptimization</span> <span>#ESOPSynthesis</span> <span>#QuantumCompilation</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Quantum Error Correction</span><span>arXiv</span><strong>69</strong></div>
-        <p class="date">2026-12-14</p>
-        <h2>From Optical Noise to Fault-Tolerant Logical Gates in Photonic Quantum Computing</h2>
-        <p class="authors">Jakub Garwoła, Xiang Zou, Yuxuan Zhang, Dvira Segal</p>
-        <p class="abstract">In fault-tolerant measurement-based quantum computation, logical qubits can be encoded as topological defects in a three-dimensional cluster state, and logical gates are implemented by manipulating these defects. While previous studies have established fault-tolerance thresholds for photonic quantum memories, noise benchmarks of a complete defect-based gate set under noise have not been explored. Here, we extend a physics-informed noise model for physical qubits encoded in Gottesman--Kitaev--Preskill states and derive the measurement error probabilities as functions of a single noise parameter. We compile the Clifford logical gates on the Raussendorf--Harrington--Goyal lattice, including a phase gate without magic states, outline how a non-Clifford gate can be added by state injection, verify the logical action of the Clifford gates, and simulate the Clifford gates under this noise. Assuming noiseless temporal boundaries and a computational depth that grows with the lattice size, we obtain a fault-tolerance threshold of the quantum memory of approximately $18.2$ dB in the noise parameter per optical element. At $21.4$ dB, we estimate that achieving a logical error probability per gate of $10^{-6}$ in the $\bar X$ sector for a gate spanning ten measurement layers requires a lattice size $d=21$, corresponding to approximately $3.2\times10^3$ physical qubits per logical qubit. This estimate does not account for $\bar Z$ errors, whose code distance remains fixed in our construction. By connecting physical optical noise to logical gate performance and resource requirements, our results provide a quantitative framework for assessing the feasibility and guiding the development of fault-tolerant photonic quantum processors.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.22642v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.22642v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A physics-informed optical noise model connects photonic GKP qubits to defect-based logical Clifford gates and estimates a quantum-memory fault-tolerance threshold near 18.2 dB per optical element.</p>
-          <p><b>Engineering relevance:</b> The framework translates optical noise performance into logical-gate error rates and qubit resource estimates for fault-tolerant photonic processor design.</p>
-          <ul><li>Derive measurement-error probabilities from a single-parameter noise model for Gottesman–Kitaev–Preskill (GKP) qubits.</li><li>Compile and verify Clifford gates on the Raussendorf–Harrington–Goyal lattice, including a phase gate without magic states.</li><li>Simulate noisy Clifford gates and outline non-Clifford state injection.</li></ul>
-          <p><b>Evidence signal:</b> At 21.4 dB, simulations estimate that a ten-measurement-layer gate needs lattice size d=21, or approximately 3,200 physical qubits per logical qubit, to reach a logical X-sector error probability of 10⁻⁶.</p>
-          <p><b>Watch item:</b> The estimates assume noiseless temporal boundaries and exclude logical Z errors, whose code distance remains fixed in this construction.</p>
-          <div class="tags"><span>#PhotonicQuantumComputing</span> <span>#QuantumErrorCorrection</span> <span>#FaultTolerance</span> <span>#GKPStates</span> <span>#LogicalGates</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Quantum Hardware</span><span>arXiv</span><strong>68</strong></div>
-        <p class="date">2026-12-15</p>
-        <h2>Dissipative cat qubits without buffer modes</h2>
-        <p class="authors">Samuel Cailleaux, Philippe Campagne-Ibarcq</p>
-        <p class="abstract">Engineered dissipation autonomously protects quantum information, most prominently in dissipative cat qubits, where a lossy buffer mode turns a nonlinear interaction into two-photon dissipation. In realistic circuits, the same interaction, together with the filters and parasitic modes around the buffer, also opens undesired dissipation channels and induces Lamb shifts that a single-mode description does not capture. We introduce a general framework for such circuits, which allows their design to be optimized beyond the single-buffer picture. In our approach, the mode that carries the quantum information, the memory, couples directly, through a Josephson coupler, to a structured linear environment, and we express its one- and two-photon loss rates, dephasing, and Lamb shifts in terms of the impedance $Z(ω)$ of the environment. The usual buffer formulas are recovered as the single-pole limit of our model, in which the adiabatic-elimination condition becomes a Markov condition on the correlation time of the environment. The ratio of the spurious one-photon loss rate to the two-photon loss rate is set by the out-of-band rejection of the environment, which the single pole of a buffer ties to its correlation time. With the same correlation time and phase fluctuations as a buffer, a band-pass filter of several coupled resonators raises the two-photon rate by a factor of order two and rejects spurious transitions by orders of magnitude. We then extend the treatment to several memories coupled to a common multiport environment, whose impedance matrix sets both the parametric interactions on which entangling gates rely and the dissipative channels that accompany them. Our formulation reduces the design of cat-qubit architectures to the well-established problem of microwave network synthesis, and lifts constraints inherent to single-buffer circuits.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.24978v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.24978v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Dissipative cat qubits can replace a dedicated buffer mode with a structured electromagnetic environment that strengthens protective two-photon loss while suppressing unwanted transitions.</p>
-          <p><b>Engineering relevance:</b> The framework turns cat-qubit protection and multi-qubit coupling design into microwave network synthesis using environmental impedance.</p>
-          <ul><li>Couple the quantum memory directly to a structured linear environment through a Josephson coupler.</li><li>Derive loss rates, dephasing, and Lamb shifts from the environment’s frequency-dependent impedance.</li><li>Extend to multiple memories using a multiport impedance matrix.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports that a coupled-resonator band-pass filter provides roughly twice the two-photon loss rate and orders-of-magnitude suppression of spurious transitions versus a buffer with matched correlation time and phase fluctuations; no experimental validation is described.</p>
-          <p><b>Watch item:</b> Physical implementations must realize the required impedance profile while controlling parasitic modes and satisfying the environment’s Markov condition.</p>
-          <div class="tags"><span>#CatQubits</span> <span>#QuantumHardware</span> <span>#EngineeredDissipation</span> <span>#MicrowaveEngineering</span> <span>#QuantumComputing</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Quantum Simulation</span><span>arXiv</span><strong>68</strong></div>
-        <p class="date">2026-12-15</p>
-        <h2>Indefinite causal order in qubit--boson interactions</h2>
-        <p class="authors">B. M. Rodríguez-Lara, L. M. Procopio</p>
-        <p class="abstract">Quantum switches coherently superpose different orders of quantum operations, but extending this capability to stationary light--matter systems without spatial routing is challenging. We propose a quantum-switch protocol that uses spectral selection to place the interactions of a stationary target qubit with two independent bosonic modes in indefinite causal order. A control-dependent shift of the target frequency selectively activates Jaynes--Cummings or anti--Jaynes--Cummings interactions with either mode. With the control in superposition, we apply both drives, flip the control, and reapply both drives to coherently superpose the two interaction orders. We develop two experimentally motivated implementations using dispersive coupling in circuit quantum electrodynamics and spin-dependent forces in trapped ions. The three complementary signatures are order-dependent target and boson populations, their incoherent averages after tracing out the control, and interference between the ordered outputs revealed by superposition-basis measurements. For an initially excited target and two empty modes, each nonzero population difference under order reversal equals in magnitude the product of the two single-pulse probabilities for adding a boson excitation. For an excited target and one excitation shared between the modes, control-only measurements after two resonant anti--Jaynes--Cummings interactions can reveal coherence between joint bosonic number states. Our results provide routes to implementing coherent control of interaction order and exploiting it to prepare and probe bosonic quantum states, opening opportunities to investigate indefinite causal order as a resource for quantum information processing.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.24763v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.24763v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A proposed quantum switch uses frequency-selective interactions to coherently superpose the order in which a stationary qubit couples to two bosonic modes, without spatial routing.</p>
-          <p><b>Engineering relevance:</b> The protocol offers routes in circuit QED and trapped ions for controlling interaction order and preparing or probing bosonic quantum states.</p>
-          <ul><li>Shift the target qubit frequency conditionally on a control to select Jaynes–Cummings or anti–Jaynes–Cummings interactions.</li><li>Prepare the control in superposition, apply both drives, flip the control, and repeat to superpose opposite interaction orders.</li><li>Measure populations and the control in a superposition basis to distinguish order effects from coherent interference.</li></ul>
-          <p><b>Evidence signal:</b> Analytical results identify order-dependent populations and interference signatures; for an excited target and empty modes, each nonzero population difference has magnitude equal to the product of the two single-pulse excitation-addition probabilities.</p>
-          <p><b>Watch item:</b> Experimental validation remains necessary, particularly to assess spectral selectivity and coherence preservation across the driven sequence.</p>
-          <div class="tags"><span>#QuantumSwitch</span> <span>#IndefiniteCausalOrder</span> <span>#QuantumSimulation</span> <span>#CircuitQED</span> <span>#TrappedIons</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Quantum Algorithms</span><span>arXiv</span><strong>68</strong></div>
-        <p class="date">2026-12-15</p>
-        <h2>Spectral Packing and Algorithmic Alignment for Mixed Quantum Registers</h2>
-        <p class="authors">Massimiliano F. Sacchi, Chiara Macchiavello</p>
-        <p class="abstract">Realistic quantum registers are mixed, and unitary operations cannot change their global spectrum. We establish which global unitary, followed by discarding some qubits, best prepares an $N$-qubit register in an arbitrary mixed state for a given quantum algorithm. For every prior-averaged success criterion we derive the optimum and show that it always factorizes into two stages: an algorithm-independent spectral packing, which depends only on the spectrum of the initial state, and an algorithmic alignment, which depends only on the structure of the success operator of the algorithm. When qubits can be discarded, packing raises the order of the failure probability in the input error: for identical qubits, the exponent is fixed by the number of complete shells of the input spectrum that fit into the leading eigenspace of the success operator. We derive a criterion to certify when alignment is trivial, so that purification is the right procedure, as for the case of the phase-oracle versions of standard algorithms. Otherwise, alignment provides gains that range from bounded corrections, for Boolean oracles with a mixed ancilla, to gains that grow with the size of the problem. We show that in Simon&#x27;s algorithm an optimal alignment can be chosen to use the ancilla register as an internal entropy sink for the data register. Above a specific value of the input purity, a computational-basis permutation optimizer returns an ideal Simon sample for every hidden string except with a probability that vanishes exponentially with the number of qubits. We prove that for deterministic worst-case criteria the optimal procedure is not always guaranteed by factorization: in a two-query discrimination task, direct preprocessing strictly outperforms any purification procedure followed by alignment.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.24696v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.24696v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> For prior-averaged success criteria, optimal preparation of mixed quantum registers separates into spectrum-dependent packing and algorithm-dependent alignment.</p>
-          <p><b>Engineering relevance:</b> Algorithm-aware preprocessing can improve computation with imperfect qubits by concentrating useful purity through global unitaries and optional qubit discarding.</p>
-          <ul><li>Optimize a global unitary followed by optional qubit discarding against the algorithm’s success operator.</li><li>Pack the input spectrum, then align it with the success operator’s eigenspaces.</li><li>Identify when purification suffices and when algorithm-specific alignment adds gains.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports analytical proofs, including higher-order suppression of input-error-induced failure and exponentially vanishing failure for optimized Simon sampling above an input-purity threshold.</p>
-          <p><b>Watch item:</b> The factorization guarantee does not extend universally to deterministic worst-case objectives, and the abstract does not establish practical circuit costs.</p>
-          <div class="tags"><span>#QuantumComputing</span> <span>#QuantumAlgorithms</span> <span>#MixedStates</span> <span>#QuantumStatePreparation</span> <span>#QuantumInformation</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Quantum Simulation</span><span>arXiv</span><strong>68</strong></div>
-        <p class="date">2026-12-15</p>
-        <h2>Spin and spatial spectroscopy of an implanted antimony molecule in silicon</h2>
-        <p class="authors">Sean Hsu, Laura O&#x27;Neill, Martin Nurizzo, Danielle Holmes, Rocky Su, Mark R. van Blankenstein</p>
-        <p class="abstract">Quantum information processing requires exquisite control over the Hamiltonian of the physical systems encoding the information. For spin-based platforms, this means understanding in detail the location and the coupling between spins, at the near-atomic scale. Here, we introduce a system of two spin-$7/2$ antimony ($^{123}$Sb) nuclear qudits, coupled to a common electron, introduced in a silicon nanoelectronic device by implantation of Sb$_2^+$ molecular ions. Upon impacting the solid, the molecular bond breaks and the atoms come to rest with semi-independent straggling. Ion-solid interaction modelling predicts that atoms from the same Sb$_2^+$ molecular ion, implanted with an energy of 22 keV, will come to rest with a mean separation of a few nanometres. At this separation, the two atoms can share a hyperfine-coupled electron, allowing for geometric nuclear 2-qubit gates. We perform electron and nuclear spin resonance spectroscopy of this 128-dimensional spin system. Removing the electron reveals nuclear spin spectra with each transition made individually addressable by the electric quadrupole interaction, related to the local lattice strain. We fine-tune and validate a microscopic strain model that estimates the donors to be located on two iso-strain surfaces separated by a minimum of $2.3$ nm, consistent with the ion-stopping model. These results provide a new platform for near-term experiments in high-dimensional quantum information processing, together with accurate tools to model silicon quantum devices at the atomic scale.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.24411v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.24411v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Two implanted antimony-123 nuclear spins sharing an electron form a 128-dimensional spin system in silicon, offering a platform for high-dimensional quantum information processing.</p>
-          <p><b>Engineering relevance:</b> Spin spectroscopy and strain modelling help constrain donor positions and couplings at nanometre scales, supporting the design of silicon quantum devices.</p>
-          <ul><li>Implant Sb₂⁺ molecular ions into silicon at 22 keV.</li><li>Perform electron and nuclear spin resonance spectroscopy.</li><li>Use quadrupole-resolved nuclear spectra to refine a microscopic strain model.</li></ul>
-          <p><b>Evidence signal:</b> Spectroscopy resolved individually addressable nuclear transitions after electron removal, while strain modelling placed the donors on iso-strain surfaces at least 2.3 nm apart, consistent with ion-stopping predictions.</p>
-          <p><b>Watch item:</b> The abstract establishes spectroscopy and spatial constraints, but does not report demonstrated two-qubit gates or their fidelity.</p>
-          <div class="tags"><span>#QuantumComputing</span> <span>#SiliconQubits</span> <span>#NuclearSpin</span> <span>#Qudits</span> <span>#SpinSpectroscopy</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>AI quantum computing</span><span>arXiv</span><strong>68</strong></div>
-        <p class="date">2026-12-14</p>
-        <h2>Spectrally reconfigurable, deterministically separated, and high-purity integrated photon-pair source</h2>
-        <p class="authors">Tristan Kuttner, Matthieu Borello, Rachel Grange, Robert J. Chapman</p>
-        <p class="abstract">Birefringence is often treated as a nuisance in integrated photonics, yet it can be turned into a resource for quantum light sources. Scalable photonic quantum technologies require pure, indistinguishable, and spatially separated photons at a chosen wavelength, but integrated sources have so far provided these properties only at the expense of one another. Here, we demonstrate a photon-pair source in thin-film lithium niobate based on Type-II spontaneous parametric down-conversion in a Gaussian-apodized poled waveguide, where the photons are generated in cross-polarized modes, which can be leveraged to dispersion-engineer a high-purity phase-matching process. The same cross-polarization, combined with the birefringence of lithium niobate, allows us to separate the photons deterministically with an on-chip polarization splitter-rotator and to tune their spectra over a wide range with an integrated micro-heater. We measure spectral purities of 91.9$\pm$0.3% from the joint spectrum and 93.3$\pm$9.0% from the photon statistics, broad tuning of the degeneracy wavelength over 73 nm, as well as a splitting fidelity of 99.8% of the integrated polarization splitter, while maintaining a source brightness of 9.32 MHz/mW. We further demonstrate Hong-Ou-Mandel interference, with a visibility of 93.3$\pm$0.3% at degeneracy, as well as independent reconfigurability of the signal and idler spectra over the full C-band. This source can be used towards the integration of on-chip multi-photon interference devices for quantum computing, or spectrally tunable entangled state generation devices for quantum communication.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.23429v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.23429v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Lithium niobate birefringence enables an integrated photon-pair source combining high spectral purity, deterministic photon separation, and broad wavelength tuning.</p>
-          <p><b>Engineering relevance:</b> The source could support scalable photonic quantum computing and tunable quantum communication by integrating photon generation, routing, and spectral control.</p>
-          <ul><li>Generate cross-polarized photon pairs through Type-II spontaneous parametric down-conversion in a Gaussian-apodized poled thin-film lithium niobate waveguide.</li><li>Use dispersion engineering for high spectral purity and an on-chip polarization splitter-rotator for deterministic separation.</li><li>Tune photon spectra with an integrated micro-heater.</li></ul>
-          <p><b>Evidence signal:</b> Reported results include 91.9±0.3% joint-spectrum purity, 99.8% splitting fidelity, 73 nm degeneracy-wavelength tuning, 9.32 MHz/mW brightness, and 93.3±0.3% Hong–Ou–Mandel visibility at degeneracy.</p>
-          <p><b>Watch item:</b> The abstract does not establish performance uniformity across the full tuning range or thermal crosstalk when scaling to multiple sources.</p>
-          <div class="tags"><span>#QuantumPhotonics</span> <span>#IntegratedPhotonics</span> <span>#LithiumNiobate</span> <span>#PhotonPairSource</span> <span>#QuantumComputing</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Quantum Hardware</span><span>arXiv</span><strong>68</strong></div>
-        <p class="date">2026-12-14</p>
-        <h2>Q-SPARSE: Quantum Subspace Projection with Spectral Filtering for Unknown Eigenstates in Near-Field Range-Angle Estimation</h2>
-        <p class="authors">Mostafizur Rahaman Laskar, Sajad Daei, Gabor Fodor, Mikael Skoglund</p>
-        <p class="abstract">Joint range and angle estimation with large antenna arrays is a central problem in near-field integrated sensing and communications (ISAC). Near-field multiple signal classification (NF-MUSIC) achieves super-resolution estimates of these parameters based on eigenvalue decomposition of the sample covariance matrix, at a computational cost that grows with the array size and the grid resolution. Quantum phase estimation (QPE) resolves the eigenvalues of a covariance matrix when an eigenstate is loaded into its input register and a unitary that encodes the matrix can be applied under control. In general, such eigenstates are unknown, and preparing them is a central bottleneck. We propose Q-SPARSE, a quantum subspace projection with spectral filtering that needs no prior knowledge of the eigenstates. It uses the spherical-wave steering state of each candidate location as the QPE input and evaluates its signal-subspace weight through a spectral filter on the phase register. There are two variants: the hard-threshold variant shares the maximizer of normalized MUSIC, and the soft-threshold variant applies a logistic filter. We derive the finite-qubit pseudo-spectrum, its noise-only distribution, and the qubit and shot requirements that preserve the spectral peaks. We show that the quantum processing preserves the Fisher information of the snapshots, so that the stochastic Cramér-Rao bound (CRB) remains the fundamental limit, and that the quantum Cramér-Rao bound (QCRB) of the Q-SPARSE readout exceeds the CRB by an explicit finite-shot term. A complexity analysis identifies the conditions under which the quantum cost is lower than that of NF-MUSIC. Simulations over a range of signal-to-noise ratios (SNRs) show accuracy comparable to that of NF-MUSIC, and an experiment on IBM quantum hardware demonstrates multi-source azimuth estimation.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.23260v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.23260v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Q-SPARSE estimates near-field source range and angle using quantum spectral filtering without requiring prior knowledge of covariance-matrix eigenstates.</p>
-          <p><b>Engineering relevance:</b> The approach could reduce large-array sensing computation relative to NF-MUSIC under favorable resource conditions while retaining comparable estimation accuracy.</p>
-          <ul><li>Load each candidate location’s spherical-wave steering state into quantum phase estimation.</li><li>Estimate signal-subspace weight with a hard-threshold or logistic spectral filter.</li><li>Derive finite-qubit spectra, qubit and shot requirements, and estimation bounds.</li></ul>
-          <p><b>Evidence signal:</b> Simulations across SNR levels show accuracy comparable to NF-MUSIC, and an IBM quantum hardware experiment demonstrates multi-source azimuth estimation.</p>
-          <p><b>Watch item:</b> Computational advantage is conditional on implementation costs, including controlled covariance-encoding unitaries, state preparation, phase-register precision, and measurement shots.</p>
-          <div class="tags"><span>#QuantumComputing</span> <span>#QuantumSensing</span> <span>#NearFieldISAC</span> <span>#ArraySignalProcessing</span> <span>#SpectralFiltering</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Quantum Simulation</span><span>arXiv</span><strong>67</strong></div>
-        <p class="date">2026-12-14</p>
-        <h2>Trained classically, deployed on 100-qubit processors: quantum generative models for spin-ensemble thermometry</h2>
-        <p class="authors">Oleksandr Kyriienko</p>
-        <p class="abstract">We propose a quantum generative model that is trained efficiently in total variation distance on probability distributions of interacting spin ensembles. We consider the thermal state of an effective Hamiltonian dressed by a dynamical sequence that corresponds to an instantaneous quantum polynomial-time (IQP) circuit. We show that all spin occupations are learned to high accuracy through a closed-form relation, with guarantees for the full distribution. We demonstrate that datasets can be augmented by deploying the learned model on quantum processors at scale. Running circuits with up to $102$ superconducting qubits, we generate $10^6$ samples within about ten seconds of cloud runtime and recover all $102$ occupations to within $0.004$ in the root mean square. From the dynamics of $100$ interacting qubits we also learn $153$ couplings with a median error of $5\%$. Classical samplers do not keep up at larger scale. For IQP graphs of degree $20$ on $100$ qubits we estimate that exact sampling of $10^4$ bitstrings takes $16$ years on an exascale computer, and spoofers fitted to low-order correlations stay at a total variation distance of $0.3$ from a $24$-qubit model at occupations of one percent. We propose applications in which a model learned with few shots from real molecular or spin ensembles generates larger synthetic datasets and predicts unmeasured correlations and rare collective events, from nuclear-spin thermometry to the characterization of defects.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.23165v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.23165v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A classically trained quantum generative model learns interacting spin-ensemble distributions and runs on quantum processors with up to 102 qubits.</p>
-          <p><b>Engineering relevance:</b> The approach could expand limited spin-measurement datasets for thermometry and defect characterization while predicting unmeasured correlations and rare collective events.</p>
-          <ul><li>Represent thermal spin states using effective Hamiltonians dressed by IQP circuits.</li><li>Learn spin occupations through a closed-form relation with full-distribution guarantees.</li><li>Deploy learned circuits on quantum hardware to generate synthetic samples.</li></ul>
-          <p><b>Evidence signal:</b> On 102 superconducting qubits, the model generated 10^6 samples in about 10 seconds of cloud runtime and recovered occupations with 0.004 root-mean-square error; a separate 100-qubit evaluation learned 153 couplings with 5% median error.</p>
-          <p><b>Watch item:</b> The claimed large-scale classical sampling cost is an estimate, and accurate occupations alone do not establish hardware fidelity for rare events or the full distribution.</p>
-          <div class="tags"><span>#QuantumComputing</span> <span>#QuantumGenerativeModels</span> <span>#QuantumSimulation</span> <span>#SpinThermometry</span> <span>#SyntheticData</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Quantum Hardware</span><span>arXiv</span><strong>66</strong></div>
-        <p class="date">2026-12-15</p>
-        <h2>Depth-optimal qubit routing with constraint programming</h2>
-        <p class="authors">Marvin Richter, Mats Granath, Anton Frisk Kockum</p>
-        <p class="abstract">On quantum processors with limited connectivity, qubit routing inserts SWAP gates to bring interacting qubits together, potentially increasing circuit depth. Exact routing methods provide benchmarks for widely used heuristics. In this article, we show that one exact method, a published constraint-programming (CP) formulation, can count a cyclic movement of three or more qubits as one layer of parallel SWAPs even though such a layer can exchange only disjoint pairs of qubits. This formulation can therefore lead to an under-count of the depth of the returned circuit. We remedy this problem by characterizing the transitions that fit in a single swap layer as matchings on the coupling graph and enforcing this requirement in two matching-consistent CP formulations. We also introduce a SWAP-count tiebreaker and an additional constraint that helps the solver rule out impossible SWAP assignments sooner. Through experiments on random and structured circuits, we compare these formulations, validate the minimum number of added swap layers against an independent binary integer program, and measure routing quality against the widely used heuristic SABRE. On 500 square-circuit instances (up to 12 qubits and 72 CNOTs in 12 input layers), the selected CP configuration is faster than the integer program on 73% of instances, with a median paired solve-time ratio of 0.83. Our SABRE comparison covers 1227 random-circuit instances for which CP proves optimality on a linear array, square-lattice grids, and a distance-3 heavy-hexagon code layout. Across these instances (8-19 qubits and input depths of 5-30 layers), SABRE&#x27;s realized depth is a median of 48% greater than that of the CP circuit. For larger circuits, our CP model could serve as a local optimization pass, rerouting sections with many SWAPs while preserving the qubit mappings at their boundaries.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.24816v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.24816v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Exact qubit routing must restrict each parallel SWAP layer to disjoint qubit pairs; otherwise, cyclic movements can produce falsely low circuit depths.</p>
-          <p><b>Engineering relevance:</b> Matching-consistent constraint programming provides depth-optimal routing benchmarks and could support local optimization of SWAP-heavy circuit sections.</p>
-          <ul><li>Encode valid single-layer SWAP transitions as matchings on the hardware coupling graph.</li><li>Develop two matching-consistent CP formulations with a SWAP-count tiebreaker and an extra pruning constraint.</li><li>Validate optimal added SWAP-layer counts against an independent binary integer program and compare routing quality with SABRE.</li></ul>
-          <p><b>Evidence signal:</b> On 500 square-circuit instances, selected CP was faster than the integer program in 73% of cases; across 1,227 random-circuit instances with CP-proven optima, SABRE&#x27;s realized depth was a median 48% greater.</p>
-          <p><b>Watch item:</b> Global exact-routing scalability remains a concern: the SABRE comparison covers 8–19 qubits, while use as a local optimization pass for larger circuits is proposed rather than demonstrated.</p>
-          <div class="tags"><span>#QuantumComputing</span> <span>#QubitRouting</span> <span>#ConstraintProgramming</span> <span>#CircuitOptimization</span> <span>#QuantumHardware</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Quantum Machine Learning</span><span>arXiv</span><strong>66</strong></div>
-        <p class="date">2026-12-15</p>
-        <h2>Near-term quantum computing using photons: boson sampling and emerging paradigms</h2>
-        <p class="authors">Alexander Makarovskiy, Daniel J. Brod, Ulysse Chabaud, Ernesto F. Galvão, Raúl García-Patrón, Léo Monbroussou</p>
-        <p class="abstract">Recent experimental progress has brought photonic quantum computing into a regime where large-scale implementations of the non-universal boson sampling model can arguably exceed state-of-the-art classical simulation for sampling tasks. However, translating this capability into useful applications has proved uneven, with some early proposals overtaken by classical methods while new directions continue to emerge. At the same time, improvements in adaptive and nonlinear photonic technologies are pushing near-term photonic computing beyond linear optics, into a regime between sampling and universal quantum computation, broadening the range of applications and opening new paths to practical quantum advantage. In this review, we cover the theory and experimental implementation of boson sampling with linear optics, together with the classical simulation and verification methods against which claims of quantum advantage have been tested. We also assess proposed applications in chemistry, machine learning, optimisation and graph theory. We then turn to the emerging paradigms of adaptive and nonlinear boson sampling, reviewing their simulation complexity, application potential and experimental progress, and how they provide routes towards universal, fault-tolerant photonic quantum computing. We conclude by discussing the lessons from over a decade of research into photonic boson sampling, and the open questions that remain as photonic systems scale through intermediate regimes towards universality.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.24567v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.24567v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Photonic boson sampling has reached regimes of potential sampling advantage, while adaptive and nonlinear approaches could expand its practical applications and bridge toward universal quantum computing.</p>
-          <p><b>Engineering relevance:</b> Useful photonic quantum systems require hardware advances alongside rigorous classical benchmarking and verification, not just larger sampling experiments.</p>
-          <ul><li>Review linear-optical boson sampling theory, experiments, classical simulation and verification.</li><li>Assess proposed applications in chemistry, machine learning, optimisation and graph theory.</li><li>Examine adaptive and nonlinear approaches and their routes toward fault-tolerant universality.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports a review of experimental progress and classical benchmarks, rather than new quantitative results, and notes that classical methods have overtaken some early application proposals.</p>
-          <p><b>Watch item:</b> Sampling advantage does not establish useful application advantage; scalable implementations and competitive classical baselines remain critical.</p>
-          <div class="tags"><span>#PhotonicQuantumComputing</span> <span>#BosonSampling</span> <span>#QuantumAdvantage</span> <span>#QuantumMachineLearning</span> <span>#QuantumEngineering</span></div>
+          <p><b>Key insight:</b> For even L, an L-qubit transverse-field Ising model ground state at any field strength can be prepared with L/2 VQCS layers.</p>
+          <p><b>Engineering relevance:</b> The constructive proof enables numerical determination of circuit rotation angles without simulating the quantum circuit.</p>
+          <ul><li>Use quantum signal processing to reformulate state preparation as a polynomial-existence problem.</li><li>Explicitly construct two polynomials satisfying the required conditions.</li><li>Use the construction to determine VQCS rotation angles numerically.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports a constructive mathematical proof of the L/2-layer guarantee, rather than empirical benchmarks or hardware evaluation.</p>
+          <p><b>Watch item:</b> The guarantee concerns ground-state preparation, not saturation of ansatz expressivity; the stronger conjecture was disproved.</p>
+          <div class="tags"><span>#QuantumComputing</span> <span>#QuantumAlgorithms</span> <span>#VQCS</span> <span>#QuantumSignalProcessing</span> <span>#IsingModel</span></div>
         </section>
       </article>
     </section>

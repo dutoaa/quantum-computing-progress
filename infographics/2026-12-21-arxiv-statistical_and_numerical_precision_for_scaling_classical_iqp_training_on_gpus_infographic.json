@@ -1,13 +1,13 @@
 {
-  "key_insight": "Data-driven sampling budgets and mixed-precision GPU arithmetic can make classical IQP training faster with little loss in model quality.",
-  "engineering_relevance": "The approach enables large-scale training of quantum generative models on existing GPUs, with reported 3.3×–4.5× speedups for 1024-qubit training steps on NVIDIA Blackwell hardware.",
+  "key_insight": "Data-driven sampling counts and mixed-precision GPU arithmetic make classical training of IQP quantum generative models more efficient without substantially degrading the reported loss.",
+  "engineering_relevance": "On NVIDIA Blackwell GPUs, fp16 forward and NVFP4 backward inputs accelerate 1024-qubit training steps by 3.3–4.5× relative to fp32.",
   "method": [
-    "Match reference-sample counts to training-set size to match the targets’ worst-case standard error.",
-    "Set observable counts using the data’s effective dimensionality under the MMD kernel.",
-    "Use fp16 forward inputs and NVFP4 backward inputs to exploit low-precision tensor cores."
+    "Match reference-sample counts to training-set size to match worst-case target standard error.",
+    "Set sampled-observable counts using the data’s effective dimensionality under the MMD kernel.",
+    "Use low-precision tensor cores and relate numerical precision requirements to finite-data loss."
   ],
-  "evidence_signal": "Across the reported benchmarks, mixed precision increased final MMD² by a median of at most 2.6% relative to fp32.",
-  "watch_item": "The reported speedups depend on Blackwell hardware; validate numerical stability and sampling budgets for each dataset and kernel.",
+  "evidence_signal": "Across the reported benchmarks, mixed precision raises final MMD² by a median of at most 2.6% relative to fp32.",
+  "watch_item": "Reported speedups are hardware-specific, and a small median MMD² increase does not guarantee comparable behavior on every dataset or model.",
   "hashtags": [
     "#QuantumMachineLearning",
     "#IQPCircuits",
@@ -21,6 +21,6 @@
   "paper_title": "Statistical and numerical precision for scaling classical IQP training on GPUs",
   "paper_date": "2026-12-21",
   "paper_category": "Quantum Machine Learning",
-  "generated_at": "2026-12-22T17:24:23",
+  "generated_at": "2026-12-23T17:02:04",
   "generator": "openai"
 }

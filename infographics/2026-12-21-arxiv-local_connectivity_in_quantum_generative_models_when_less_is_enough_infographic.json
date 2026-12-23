@@ -1,19 +1,19 @@
 {
-  "key_insight": "Quantum generative models can learn many targets with sparse connectivity, but the minimum sufficient connectivity depends on the target, with parity requiring full connectivity.",
-  "engineering_relevance": "Choosing target-appropriate connectivity can reduce noisy two-qubit gates and routing overhead rather than defaulting to all-to-all coupling.",
+  "key_insight": "Quantum generative models can learn many target distributions without full connectivity, reducing costly physical gates while retaining accuracy.",
+  "engineering_relevance": "Treat connectivity as a target-dependent design parameter: fewer couplings can sharply reduce routing-dominated two-qubit gate counts on IBM heavy-hex hardware.",
   "method": [
-    "Define minimum sufficient connectivity k*(q, ε) as the fewest visible-unit connections per hidden unit needed to learn target q within tolerance ε.",
-    "Evaluate semi-quantum RBMs against classical RBMs using standard benchmarks and monitored-circuit distributions tuned by measurement rate.",
-    "Compile Gibbs-state preparation circuits to an IBM heavy-hex device to assess two-qubit gate costs."
+    "Define minimum sufficient connectivity k*(q, ε) as the fewest visible-unit connections per hidden unit needed to learn a target within tolerance.",
+    "Evaluate semi-quantum RBMs against classical RBMs with matched visible and hidden unit counts.",
+    "Tune benchmark difficulty using output distributions from monitored quantum circuits with variable measurement rates."
   ],
-  "evidence_signal": "For studied systems with n ≤ 12, increasing measurement rate lowered k* from near n to 1; semi-quantum RBMs required no more connectivity on average than matched classical RBMs and reached target accuracy on the hardest targets, where classical models mostly failed.",
-  "watch_item": "Results are limited to small systems, and compiled gate-count reductions do not by themselves establish improved noisy-hardware learning performance.",
+  "evidence_signal": "For studied sizes n ≤ 12, increasing measurement rates lowered required connectivity from near n to 1; semi-quantum RBMs needed no more connectivity on average than classical RBMs and met target accuracy on the hardest targets, where classical models mostly failed.",
+  "watch_item": "Results cover small systems and compiled gate counts, not demonstrated large-scale noisy-hardware performance; parity targets still provably require full connectivity.",
   "hashtags": [
     "#QuantumMachineLearning",
     "#QuantumGenerativeModels",
     "#BoltzmannMachines",
-    "#SparseConnectivity",
-    "#QuantumComputing"
+    "#QuantumConnectivity",
+    "#QuantumHardware"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Local Connectivity in Quantum Generative Models: When Less Is Enough",
   "paper_date": "2026-12-21",
   "paper_category": "Quantum Machine Learning",
-  "generated_at": "2026-12-22T17:24:16",
+  "generated_at": "2026-12-23T17:01:47",
   "generator": "openai"
 }

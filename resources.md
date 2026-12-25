@@ -1,9 +1,65 @@
 # AI quantum computing Progress Public Resources
 
-Generated: 2026-12-24
+Generated: 2026-12-25
 Public site: https://dutoaa.github.io/quantum-computing-progress/
 
-## 1. Mitigating Dimensional Bottlenecks in Hybrid Quantum Vision Transformers for Medical Image Classification
+## 1. Real-Time Dynamic Decoding for Fast Transversal Architectures
+
+- Date: 2026-12-24
+- Category: Quantum Error Correction
+- arXiv: https://arxiv.org/abs/2612.40740v1
+- PDF: https://arxiv.org/pdf/2612.40740v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-24-arxiv-real_time_dynamic_decoding_for_fast_transversal_architectures_infographic.json
+
+## 2. Automating Coherent-Error Compensation with a Learned Quantum Compiler
+
+- Date: 2026-12-24
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.41425v1
+- PDF: https://arxiv.org/pdf/2612.41425v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-24-arxiv-automating_coherent_error_compensation_with_a_learned_quantum_compiler_infographic.json
+
+## 3. Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates
+
+- Date: 2026-12-24
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.41267v1
+- PDF: https://arxiv.org/pdf/2612.41267v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-24-arxiv-tunable_coupling_scheme_with_control_free_coupler_for_two_qubit_gates_infographic.json
+
+## 4. Building fault-tolerant quantum computers: a systems roadmap
+
+- Date: 2026-12-24
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.40529v1
+- PDF: https://arxiv.org/pdf/2612.40529v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-24-arxiv-building_fault_tolerant_quantum_computers_a_systems_roadmap_infographic.json
+
+## 5. Trading qubit count for runtime in fermionic quantum computation and simulation
+
+- Date: 2026-12-24
+- Category: Quantum Simulation
+- arXiv: https://arxiv.org/abs/2612.41324v1
+- PDF: https://arxiv.org/pdf/2612.41324v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-24-arxiv-trading_qubit_count_for_runtime_in_fermionic_quantum_computation_and_simulation_infographic.json
+
+## 6. Study of $N Ω$ dibaryons using a quantum-computing method
+
+- Date: 2026-12-23
+- Category: Quantum Algorithms
+- arXiv: https://arxiv.org/abs/2612.38289v1
+- PDF: https://arxiv.org/pdf/2612.38289v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-23-arxiv-study_of_n_dibaryons_using_a_quantum_computing_method_infographic.json
+
+## 7. A Quantum Algorithm for Non-Markovian Open-System Dynamics via Pseudomode Embedding
+
+- Date: 2026-12-24
+- Category: Quantum Simulation
+- arXiv: https://arxiv.org/abs/2612.40480v1
+- PDF: https://arxiv.org/pdf/2612.40480v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-24-arxiv-a_quantum_algorithm_for_non_markovian_open_system_dynamics_via_pseudomode_embedding_infographic.json
+
+## 8. Mitigating Dimensional Bottlenecks in Hybrid Quantum Vision Transformers for Medical Image Classification
 
 - Date: 2026-12-23
 - Category: Quantum Machine Learning
@@ -11,15 +67,23 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.38891v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-23-arxiv-mitigating_dimensional_bottlenecks_in_hybrid_quantum_vision_transformers_for_medical_image_infographic.json
 
-## 2. A witness of nonclassical information integration in artificial and living systems
+## 9. One Quantum Circuit, Two Hamiltonians: When Discretization Creates Integrability
 
-- Date: 2026-12-22
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.37608v2
-- PDF: https://arxiv.org/pdf/2612.37608v2
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-22-arxiv-a_witness_of_nonclassical_information_integration_in_artificial_and_living_systems_infographic.json
+- Date: 2026-12-24
+- Category: Quantum Simulation
+- arXiv: https://arxiv.org/abs/2612.40866v1
+- PDF: https://arxiv.org/pdf/2612.40866v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-24-arxiv-one_quantum_circuit_two_hamiltonians_when_discretization_creates_integrability_infographic.json
 
-## 3. Variational quantum optimization with qudit correlation encoding
+## 10. Tile Codes on Semi-Hyperbolic Tiles: High-Rate Quantum Codes on Fine-Grained Hyperbolic Lattices
+
+- Date: 2026-12-24
+- Category: Quantum Error Correction
+- arXiv: https://arxiv.org/abs/2612.40289v1
+- PDF: https://arxiv.org/pdf/2612.40289v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-24-arxiv-tile_codes_on_semi_hyperbolic_tiles_high_rate_quantum_codes_on_fine_grained_hyperbolic_lat_infographic.json
+
+## 11. Variational quantum optimization with qudit correlation encoding
 
 - Date: 2026-12-23
 - Category: Quantum Optimization
@@ -27,7 +91,15 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.39378v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-23-arxiv-variational_quantum_optimization_with_qudit_correlation_encoding_infographic.json
 
-## 4. Deploying Tensor Network classifiers on IBM quantum computers
+## 12. Fast and robust implementation of three-qubit quantum gates via an auxiliary level of Rydberg atoms
+
+- Date: 2026-12-24
+- Category: Quantum Simulation
+- arXiv: https://arxiv.org/abs/2612.40177v1
+- PDF: https://arxiv.org/pdf/2612.40177v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-24-arxiv-fast_and_robust_implementation_of_three_qubit_quantum_gates_via_an_auxiliary_level_of_rydb_infographic.json
+
+## 13. Deploying Tensor Network classifiers on IBM quantum computers
 
 - Date: 2026-12-23
 - Category: Quantum Machine Learning
@@ -35,23 +107,23 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.38735v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-23-arxiv-deploying_tensor_network_classifiers_on_ibm_quantum_computers_infographic.json
 
-## 5. Fast Entanglement Spectroscopy Algorithm for Quantum Computers
+## 14. Classical Obfuscation of Quantum Channels
 
-- Date: 2026-12-22
+- Date: 2026-12-24
 - Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2612.36851v1
-- PDF: https://arxiv.org/pdf/2612.36851v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-22-arxiv-fast_entanglement_spectroscopy_algorithm_for_quantum_computers_infographic.json
+- arXiv: https://arxiv.org/abs/2612.41419v1
+- PDF: https://arxiv.org/pdf/2612.41419v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-24-arxiv-classical_obfuscation_of_quantum_channels_infographic.json
 
-## 6. Quantum circuit compilation as learned control of atom world lines
+## 15. Neural Network Prediction of Quantum Entanglement from Randomized Measurement Statistics
 
-- Date: 2026-12-22
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.37364v1
-- PDF: https://arxiv.org/pdf/2612.37364v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-22-arxiv-quantum_circuit_compilation_as_learned_control_of_atom_world_lines_infographic.json
+- Date: 2026-12-24
+- Category: Quantum Machine Learning
+- arXiv: https://arxiv.org/abs/2612.40655v1
+- PDF: https://arxiv.org/pdf/2612.40655v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-24-arxiv-neural_network_prediction_of_quantum_entanglement_from_randomized_measurement_statistics_infographic.json
 
-## 7. Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings
+## 16. Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings
 
 - Date: 2026-12-23
 - Category: Quantum Machine Learning
@@ -59,106 +131,34 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.39224v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-23-arxiv-quantum_machine_learning_for_strong_gravitational_lens_finding_a_study_of_image_encodings_infographic.json
 
-## 8. MCNN-QMTE: Multi-Scale Convolutional Neural Network via Quantum Multi-Depth
+## 17. Spatial Locality and Observable-Dependent Error Cancellation in Zero-Noise Extrapolation
 
-- Date: 2026-12-22
-- Category: Quantum Machine Learning
-- arXiv: https://arxiv.org/abs/2612.36780v1
-- PDF: https://arxiv.org/pdf/2612.36780v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-22-arxiv-mcnn_qmte_multi_scale_convolutional_neural_network_via_quantum_multi_depth_infographic.json
+- Date: 2026-12-24
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.41114v1
+- PDF: https://arxiv.org/pdf/2612.41114v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-24-arxiv-spatial_locality_and_observable_dependent_error_cancellation_in_zero_noise_extrapolation_infographic.json
 
-## 9. Unitary Designs with Optimal Non-Clifford Resources and Depth
+## 18. Integrability breaking in quantum circuits: a quantum cellular automata testbed
 
-- Date: 2026-12-22
-- Category: Quantum Error Correction
-- arXiv: https://arxiv.org/abs/2612.37065v1
-- PDF: https://arxiv.org/pdf/2612.37065v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-22-arxiv-unitary_designs_with_optimal_non_clifford_resources_and_depth_infographic.json
+- Date: 2026-12-24
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.40850v1
+- PDF: https://arxiv.org/pdf/2612.40850v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-24-arxiv-integrability_breaking_in_quantum_circuits_a_quantum_cellular_automata_testbed_infographic.json
 
-## 10. Explicit logarithmic-depth block encodings of the Fermi-Hubbard model
+## 19. Tailoring polynomial filters for ground-state energy estimation guided by Riemannian geometry
+
+- Date: 2026-12-23
+- Category: Quantum Simulation
+- arXiv: https://arxiv.org/abs/2612.39799v1
+- PDF: https://arxiv.org/pdf/2612.39799v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-23-arxiv-tailoring_polynomial_filters_for_ground_state_energy_estimation_guided_by_riemannian_geome_infographic.json
+
+## 20. Explicit logarithmic-depth block encodings of the Fermi-Hubbard model
 
 - Date: 2026-12-23
 - Category: Quantum Algorithms
 - arXiv: https://arxiv.org/abs/2612.39759v1
 - PDF: https://arxiv.org/pdf/2612.39759v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-23-arxiv-explicit_logarithmic_depth_block_encodings_of_the_fermi_hubbard_model_infographic.json
-
-## 11. End-to-end inverse design of 3D printed micro ion traps for quantum computing
-
-- Date: 2026-12-23
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.38476v1
-- PDF: https://arxiv.org/pdf/2612.38476v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-23-arxiv-end_to_end_inverse_design_of_3d_printed_micro_ion_traps_for_quantum_computing_infographic.json
-
-## 12. Conservation Laws in Parameterized Quantum Circuits: Complete Characterizations and Rank Separation
-
-- Date: 2026-12-23
-- Category: Quantum Machine Learning
-- arXiv: https://arxiv.org/abs/2612.38417v1
-- PDF: https://arxiv.org/pdf/2612.38417v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-23-arxiv-conservation_laws_in_parameterized_quantum_circuits_complete_characterizations_and_rank_se_infographic.json
-
-## 13. Generation of High-Fidelity W States and Qutrit Encoding for Quantum Key Distribution
-
-- Date: 2026-12-22
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.36806v1
-- PDF: https://arxiv.org/pdf/2612.36806v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-22-arxiv-generation_of_high_fidelity_w_states_and_qutrit_encoding_for_quantum_key_distribution_infographic.json
-
-## 14. Quantum Information Network in VLEO for Secure Global Access to Quantum Computing Centers
-
-- Date: 2026-12-22
-- Category: Quantum Algorithms
-- arXiv: https://arxiv.org/abs/2612.36597v1
-- PDF: https://arxiv.org/pdf/2612.36597v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-22-arxiv-quantum_information_network_in_vleo_for_secure_global_access_to_quantum_computing_centers_infographic.json
-
-## 15. Spectrally multiplexed and scalable sources of pure single photons in thin-film lithium niobate
-
-- Date: 2026-12-23
-- Category: AI quantum computing
-- arXiv: https://arxiv.org/abs/2612.38320v1
-- PDF: https://arxiv.org/pdf/2612.38320v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-23-arxiv-spectrally_multiplexed_and_scalable_sources_of_pure_single_photons_in_thin_film_lithium_ni_infographic.json
-
-## 16. Size-accuracy tradeoffs for constant-depth multi-controlled Toffolis with fanouts
-
-- Date: 2026-12-23
-- Category: Quantum Algorithms
-- arXiv: https://arxiv.org/abs/2612.38288v1
-- PDF: https://arxiv.org/pdf/2612.38288v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-23-arxiv-size_accuracy_tradeoffs_for_constant_depth_multi_controlled_toffolis_with_fanouts_infographic.json
-
-## 17. How continuum analysis guides circuit design for quantum chemistry
-
-- Date: 2026-12-22
-- Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2612.38061v1
-- PDF: https://arxiv.org/pdf/2612.38061v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-22-arxiv-how_continuum_analysis_guides_circuit_design_for_quantum_chemistry_infographic.json
-
-## 18. Identifying and correcting finite-pulse-time errors in trapped-ion entangling gates via SPELL
-
-- Date: 2026-12-22
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.37503v1
-- PDF: https://arxiv.org/pdf/2612.37503v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-22-arxiv-identifying_and_correcting_finite_pulse_time_errors_in_trapped_ion_entangling_gates_via_sp_infographic.json
-
-## 19. Palindromic Dirac Walks: Quantum Circuits for Atoms and Molecules
-
-- Date: 2026-12-22
-- Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2612.37606v1
-- PDF: https://arxiv.org/pdf/2612.37606v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-22-arxiv-palindromic_dirac_walks_quantum_circuits_for_atoms_and_molecules_infographic.json
-
-## 20. Approximate Nash equilibria in zero-sum games via Heisenberg-scaling quantum estimation
-
-- Date: 2026-12-23
-- Category: Quantum Algorithms
-- arXiv: https://arxiv.org/abs/2612.39580v1
-- PDF: https://arxiv.org/pdf/2612.39580v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-23-arxiv-approximate_nash_equilibria_in_zero_sum_games_via_heisenberg_scaling_quantum_estimation_infographic.json

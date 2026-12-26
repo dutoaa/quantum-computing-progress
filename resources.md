@@ -1,6 +1,6 @@
 # AI quantum computing Progress Public Resources
 
-Generated: 2026-12-25
+Generated: 2026-12-26
 Public site: https://dutoaa.github.io/quantum-computing-progress/
 
 ## 1. Real-Time Dynamic Decoding for Fast Transversal Architectures

@@ -24,17 +24,17 @@
         "url": "https://arxiv.org/pdf/2612.40740v1"
       }
     ],
-    "score": 87,
+    "score": 82,
     "infographic": {
-      "key_insight": "TRAQ adapts quantum error decoding to circuit decisions in real time, enabling microsecond-level decoding and on-chip feed-forward for transversal surface-code circuits.",
-      "engineering_relevance": "Dynamic decoding helps fast transversal architectures translate shorter logical gate cycles into executable fault-tolerant quantum circuits.",
+      "key_insight": "TRAQ adapts quantum error decoding in real time as decoded mid-circuit measurements determine subsequent logical operations.",
+      "engineering_relevance": "Adaptive decoding supports the faster logical clock of transversal architectures while handling error correlations across logical qubits.",
       "method": [
-        "Assemble and update detector error models from precomputed, operation-specific components.",
-        "Dynamically select gate-specific neural decoder experts to match the executed circuit.",
-        "Implement TRAQ and decoded-outcome feed-forward on an FPGA."
+        "Assemble and update detector error models from precomputed operation-specific components.",
+        "Dynamically select gate-specific experts in a mixture-of-experts neural decoder.",
+        "Implement decoding and decoded-outcome feed-forward on an FPGA."
       ],
-      "evidence_signal": "The abstract reports an FPGA demonstration of real-time dynamic decoding with on-chip feed-forward and microsecond-level latency.",
-      "watch_item": "The abstract does not quantify decoding accuracy, FPGA resource requirements, or scaling to larger codes and circuits.",
+      "evidence_signal": "The abstract reports an FPGA demonstration of real-time dynamic decoding for transversal surface-code circuits, including on-chip feed-forward, with microsecond-level latency.",
+      "watch_item": "The abstract does not quantify decoding accuracy, FPGA resource requirements, or scaling to larger circuits.",
       "hashtags": [
         "#QuantumErrorCorrection",
         "#FaultTolerantQuantumComputing",
@@ -48,7 +48,7 @@
       "paper_title": "Real-Time Dynamic Decoding for Fast Transversal Architectures",
       "paper_date": "2026-12-24",
       "paper_category": "Quantum Error Correction",
-      "generated_at": "2026-12-26T16:01:25",
+      "generated_at": "2026-12-27T16:48:05",
       "generator": "openai"
     }
   },
@@ -77,23 +77,23 @@
         "url": "https://arxiv.org/pdf/2612.41425v1"
       }
     ],
-    "score": 82,
+    "score": 77,
     "infographic": {
-      "key_insight": "A learned quantum compiler jointly selects hardware probes and circuit corrections to reduce coherent errors on unseen circuits without per-circuit retraining.",
-      "engineering_relevance": "Device-specific policies shared across circuits could reduce manual diagnostic and correction-rule design while amortizing training across workloads.",
+      "key_insight": "A learned quantum compiler jointly chooses hardware probes and circuit corrections to compensate coherent errors on unseen circuits without per-circuit retraining.",
+      "engineering_relevance": "Device-specific policies amortize training across workloads and reduce reliance on manually designed diagnostics and correction rules.",
       "method": [
         "Select a bounded set of short hardware probes for each target circuit.",
-        "Use a graph neural network to combine probe measurements with circuit structure and choose legal correction actions and angles.",
-        "Train from measured circuit-quality feedback without noise-model parameters or oracle labels."
+        "Combine measured probe responses and circuit structure in a graph neural network to choose legal correction actions and angles.",
+        "Train end-to-end using measured circuit-quality feedback, without noise-model parameters or oracle correction labels."
       ],
       "evidence_signal": "Fixed-weight deployment on three IBM Heron r2 QPUs, with 32 held-out 11-qubit circuits per device, reduced mean residual state infidelity by factors of 1.7–3.0 versus no correction and achieved higher mean fidelity than dynamical decoupling and the tested CA-EC implementation.",
-      "watch_item": "Evaluation is limited to 11-qubit circuits on three devices; scaling and robustness to broader hardware drift remain to be established.",
+      "watch_item": "Policies are device-specific; probe overhead and robustness beyond the tested circuit sizes and later hardware states remain deployment concerns.",
       "hashtags": [
         "#QuantumComputing",
         "#QuantumCompilation",
-        "#CoherentErrorCompensation",
+        "#CoherentErrors",
         "#GraphNeuralNetworks",
-        "#QuantumHardware"
+        "#AIForScience"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -101,7 +101,7 @@
       "paper_title": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
       "paper_date": "2026-12-24",
       "paper_category": "Quantum Hardware",
-      "generated_at": "2026-12-26T16:01:27",
+      "generated_at": "2026-12-27T16:48:07",
       "generator": "openai"
     }
   },
@@ -130,22 +130,22 @@
         "url": "https://arxiv.org/pdf/2612.41267v1"
       }
     ],
-    "score": 79,
+    "score": 74,
     "infographic": {
-      "key_insight": "Tuning qubit frequency rather than coupler frequency enables adjustable two-qubit coupling without a dedicated coupler control line.",
-      "engineering_relevance": "Removing coupler control lines could reduce wiring, crosstalk, and calibration overhead in large superconducting quantum processors.",
+      "key_insight": "A proposed superconducting coupling scheme tunes effective qubit–qubit coupling through qubit frequency, eliminating the coupler’s dedicated control line.",
+      "engineering_relevance": "Removing coupler control wiring could reduce crosstalk, packaging complexity, and calibration overhead in large superconducting processors.",
       "method": [
-        "Use a mutual-inductance coupling model controlled by qubit frequency.",
-        "Locate the controlled-Z operating point through stepwise optimization.",
-        "Extend frequency-controlled coupling to an XYZ drive-line scheme."
+        "Use mutual-inductance coupling controlled by qubit frequency rather than coupler frequency.",
+        "Identify the controlled-Z operating point through stepwise optimization.",
+        "Extend frequency-tuned coupling to an XYZ drive-line scheme."
       ],
-      "evidence_signal": "Simulations report controlled-Z fidelity above 99.99% in 47.5 ns without decoherence, plus simultaneous cancellation of XY coupling and residual ZZ interaction at the decoupling point.",
-      "watch_item": "Experimental validation is needed to establish performance under decoherence, fabrication variation, and multi-qubit operating constraints.",
+      "evidence_signal": "Simulations report controlled-Z fidelity above 99.99% in 47.5 ns without decoherence, with simultaneous cancellation of XY coupling and residual ZZ interaction at the decoupling point.",
+      "watch_item": "The reported fidelity excludes decoherence; experimental validation is needed to establish performance under realistic noise and fabrication variation.",
       "hashtags": [
-        "#QuantumHardware",
+        "#QuantumComputing",
         "#SuperconductingQubits",
-        "#TunableCoupling",
-        "#QuantumGates",
+        "#QuantumHardware",
+        "#TwoQubitGates",
         "#ScalableQuantumComputing"
       ],
       "model": "gpt-6.1-sol",
@@ -154,7 +154,7 @@
       "paper_title": "Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates",
       "paper_date": "2026-12-24",
       "paper_category": "Quantum Hardware",
-      "generated_at": "2026-12-26T16:01:28",
+      "generated_at": "2026-12-27T16:48:09",
       "generator": "openai"
     }
   },
@@ -183,23 +183,23 @@
         "url": "https://arxiv.org/pdf/2612.40529v1"
       }
     ],
-    "score": 79,
+    "score": 74,
     "infographic": {
-      "key_insight": "A hardware-agnostic, three-stage roadmap separates intrinsic fault-tolerant execution requirements from mechanisms needed to compensate for hardware limitations.",
-      "engineering_relevance": "The framework guides quantum–classical system co-design as improving hardware shifts bottlenecks and changes architectural requirements.",
+      "key_insight": "A hardware-agnostic, three-stage roadmap uses explicit commit points to distinguish intrinsic fault-tolerant execution requirements from hardware-dependent architectural mechanisms.",
+      "engineering_relevance": "The framework guides quantum–classical system co-design as improving hardware shifts bottlenecks and changes which supporting mechanisms are needed.",
       "method": [
-        "Organize architectural evolution around explicit commit points.",
+        "Organize architectural evolution into three stages centered on explicit commit points.",
         "Assess workloads using logical reliability, closed-loop timing, and resource overhead.",
-        "Compare platforms to identify hardware-dependent architectural needs."
+        "Compare platforms to identify how hardware capabilities reshape architectural requirements."
       ],
-      "evidence_signal": "The abstract reports cross-platform analyses illustrating shifting bottlenecks, but provides no quantitative benchmarks or experimental results.",
-      "watch_item": "Determining when architectural transitions are feasible requires platform-specific validation of timing, reliability, and resource budgets.",
+      "evidence_signal": "The abstract reports cross-platform analyses illustrating shifting system bottlenecks, but provides no quantitative benchmarks or experimental results.",
+      "watch_item": "Practical adoption requires platform-specific validation of timing, reliability, and resource requirements before architectural transitions.",
       "hashtags": [
-        "#FaultTolerantQuantumComputing",
+        "#QuantumComputing",
+        "#FaultTolerance",
         "#QuantumHardware",
-        "#QuantumClassicalSystems",
         "#SystemsArchitecture",
-        "#HardwareSoftwareCodesign"
+        "#HardwareSoftwareCoDesign"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -207,7 +207,7 @@
       "paper_title": "Building fault-tolerant quantum computers: a systems roadmap",
       "paper_date": "2026-12-24",
       "paper_category": "Quantum Hardware",
-      "generated_at": "2026-12-26T16:01:30",
+      "generated_at": "2026-12-27T16:48:11",
       "generator": "openai"
     }
   },
@@ -236,23 +236,23 @@
         "url": "https://arxiv.org/pdf/2612.41324v1"
       }
     ],
-    "score": 76,
+    "score": 71,
     "infographic": {
-      "key_insight": "Fermionic quantum circuits can use fewer qubits by trading non-Gaussian resources for classical processing and additional sampling runtime.",
-      "engineering_relevance": "These methods could extend the simulation scale accessible on qubit-limited devices, including digital and analog simulations of fermionic systems with an interacting impurity.",
+      "key_insight": "Fermionic quantum circuits can use fewer qubits by combining classical processing with additional sampling, trading circuit width for runtime.",
+      "engineering_relevance": "The approach could extend the simulation scale accessible to qubit-limited devices, particularly for fermionic systems with an interacting impurity.",
       "method": [
-        "Identify and remove qubits untouched by non-Gaussianity under operator spreading.",
-        "Eliminate k additional qubits when estimating expectation values, with sampling overhead controlled by the robustness of non-Gaussianity.",
-        "Adapt the reductions to impurity quench dynamics with rigorously bounded approximation error."
+        "Remove qubits that non-Gaussianity never reaches through operator spreading.",
+        "Eliminate k additional qubits for expectation-value estimation, with sampling overhead controlled by the robustness of non-Gaussianity.",
+        "Adapt both reductions to digital and analog impurity-quench simulations with rigorously bounded approximation error."
       ],
-      "evidence_signal": "The abstract reports theoretical guarantees: sampling overhead at most exponential in k, or in k² for local observables with non-Gaussian gates anywhere, but provides no numerical benchmarks.",
-      "watch_item": "Exponential sampling overhead can outweigh the benefit of reducing qubit count.",
+      "evidence_signal": "The abstract reports theoretical guarantees: sampling overhead at most exponential in k for the restricted gate layout, or in k² for local observables with non-Gaussian gates anywhere; it reports no numerical benchmarks.",
+      "watch_item": "Exponential sampling overhead may outweigh the benefit of reducing qubit count.",
       "hashtags": [
-        "#QuantumSimulation",
         "#QuantumComputing",
+        "#QuantumSimulation",
         "#FermionicSystems",
         "#QubitReduction",
-        "#QuantumResources"
+        "#ResourceTradeoffs"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -260,7 +260,7 @@
       "paper_title": "Trading qubit count for runtime in fermionic quantum computation and simulation",
       "paper_date": "2026-12-24",
       "paper_category": "Quantum Simulation",
-      "generated_at": "2026-12-26T16:01:32",
+      "generated_at": "2026-12-27T16:48:12",
       "generator": "openai"
     }
   },
@@ -293,23 +293,23 @@
         "url": "https://arxiv.org/pdf/2612.38289v1"
       }
     ],
-    "score": 76,
+    "score": 71,
     "infographic": {
-      "key_insight": "Small VQE circuits can yield realistic NΩ dibaryon binding energies at suitable oscillator frequencies, but results remain strongly parameter-dependent.",
-      "engineering_relevance": "The study offers a proof of concept for quantum-computing workflows in exotic-hadron modeling, not a demonstration of quantum advantage.",
+      "key_insight": "Small simulated quantum circuits using VQE can yield realistic NΩ dibaryon binding energies for suitable oscillator frequencies, but results are strongly parameter-dependent.",
+      "engineering_relevance": "This proof of concept extends quantum-computing methods to exotic-hadron modeling without claiming an advantage over classical computation.",
       "method": [
         "Model nΩ⁻ and pΩ⁻ interactions with phenomenological potentials.",
-        "Use harmonic-oscillator basis functions and a unitary coupled-cluster VQE ansatz.",
-        "Evaluate two- and three-qubit circuits across oscillator frequencies using blueqat and Qiskit simulators."
+        "Apply VQE with a unitary coupled-cluster ansatz and harmonic-oscillator basis functions.",
+        "Evaluate two- and three-qubit circuits using blueqat and Qiskit simulators."
       ],
-      "evidence_signal": "Simulator calculations suggest realistic binding energies are attainable at appropriate oscillator frequencies, with substantial sensitivity to frequency and qubit count.",
-      "watch_item": "Strong basis-frequency and qubit-count dependence requires methodological refinement before reliable application to exotic-hadron systems.",
+      "evidence_signal": "Simulated binding-energy calculations across oscillator frequencies suggest realistic values are possible at suitable frequencies, with substantial sensitivity to frequency and qubit count.",
+      "watch_item": "Strong basis-parameter and qubit-count dependence requires methodological improvements before reliable application to exotic-hadron systems.",
       "hashtags": [
         "#QuantumComputing",
         "#VQE",
+        "#QuantumSimulation",
         "#ExoticHadrons",
-        "#Dibaryons",
-        "#QuantumSimulation"
+        "#Dibaryons"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -317,7 +317,7 @@
       "paper_title": "Study of $N Ω$ dibaryons using a quantum-computing method",
       "paper_date": "2026-12-23",
       "paper_category": "Quantum Algorithms",
-      "generated_at": "2026-12-26T16:01:34",
+      "generated_at": "2026-12-27T16:48:14",
       "generator": "openai"
     }
   },
@@ -347,17 +347,17 @@
         "url": "https://arxiv.org/pdf/2612.40480v1"
       }
     ],
-    "score": 73,
+    "score": 68,
     "infographic": {
-      "key_insight": "Pseudomode embedding and Stinespring dilation enable quantum simulation of non-Markovian open-system dynamics without postselection.",
+      "key_insight": "Pseudomode embedding combined with Stinespring dilation enables quantum simulation of non-Markovian open-system dynamics without postselection.",
       "engineering_relevance": "For fixed system operators and environmental channel count, qubit requirements and dilation-generator Pauli-string counts grow at most polynomially with pseudomode count and local Fock dimension.",
       "method": [
-        "Fit coupled, damped oscillator pseudomodes to bath correlation functions.",
+        "Fit coupled, damped pseudomodes to reproduce environmental bath correlations.",
         "Propagate the enlarged system’s Lindblad dynamics using Stinespring dilation without postselection.",
-        "Assess environmental-representation, propagation, and finite-sampling errors."
+        "Assess environmental representation, quantum propagation, and finite-sampling errors."
       ],
-      "evidence_signal": "Spin–boson and pyrazine conical-intersection benchmarks agree well with analytical and time-dependent matrix product state results, respectively.",
-      "watch_item": "Postselection-free sampling avoids step-dependent sample requirements at fixed statistical precision, but bath approximation and accumulated propagation errors still require control.",
+      "evidence_signal": "Spin–boson and pyrazine conical-intersection benchmarks show good agreement with analytical and time-dependent matrix product state results, respectively.",
+      "watch_item": "Postselection-free sampling avoids step-dependent sample requirements at fixed statistical precision, but environmental truncation and propagation errors still require control.",
       "hashtags": [
         "#QuantumSimulation",
         "#OpenQuantumSystems",
@@ -371,7 +371,7 @@
       "paper_title": "A Quantum Algorithm for Non-Markovian Open-System Dynamics via Pseudomode Embedding",
       "paper_date": "2026-12-24",
       "paper_category": "Quantum Simulation",
-      "generated_at": "2026-12-26T16:01:36",
+      "generated_at": "2026-12-27T16:48:16",
       "generator": "openai"
     }
   },
@@ -402,17 +402,17 @@
         "url": "https://arxiv.org/pdf/2612.38891v1"
       }
     ],
-    "score": 72,
+    "score": 67,
     "infographic": {
-      "key_insight": "Shallow quantum circuits largely match classical layers in medical Vision Transformers, but neither the circuits nor the bottleneck modifications demonstrate a quantum advantage.",
-      "engineering_relevance": "Attention-based patch filtering reduces circuit evaluations by half, while Q-Stride widens the bottleneck using a shared shallow circuit, with observed gains attributable to classical projections.",
+      "key_insight": "Shallow quantum circuits generally matched, but never significantly outperformed, matched classical layers; observed benefits came from classical components.",
+      "engineering_relevance": "Attention filtering can reduce quantum circuit evaluations, while wider classical projections can improve accuracy without evidence of quantum advantage.",
       "method": [
-        "Replace selected ViT linear layers with variational quantum circuits and compare architecture-matched classical counterparts.",
-        "Filter non-salient patches using attention and process widened bottleneck slices with a shared Q-Stride circuit.",
-        "Test circuits without trainable parameters and assess the contribution of entangling layers."
+        "Replace linear layers in a Vision Transformer with variational quantum circuits.",
+        "Filter non-salient patches using attention to reduce token counts.",
+        "Use Q-Stride to process slices of a widened bottleneck with a shared shallow circuit."
       ],
-      "evidence_signal": "Across DermaMNIST, BreastMNIST and TissueMNIST with 30 independent runs per comparison, quantum layers never significantly outperform classical counterparts; filtering halves tokens with no measurable cost on two datasets and about a 0.3-point AUC loss on Tissue.",
-      "watch_item": "Findings are limited to the studied scales and benchmarks; near-matching performance from non-trainable circuits and no measurable entanglement benefit caution against attributing gains to quantum processing.",
+      "evidence_signal": "Across Derma, Breast and Tissue MedMNIST benchmarks with 30 independent runs per matched comparison, filtering halved tokens and circuit evaluations with no measurable cost on two datasets and about a 0.3-point AUC loss on Tissue.",
+      "watch_item": "Findings are limited to the scales studied: nearly comparable untrained circuits and no measurable entanglement benefit caution against attributing performance to quantum learning.",
       "hashtags": [
         "#QuantumMachineLearning",
         "#VisionTransformers",
@@ -426,7 +426,7 @@
       "paper_title": "Mitigating Dimensional Bottlenecks in Hybrid Quantum Vision Transformers for Medical Image Classification",
       "paper_date": "2026-12-23",
       "paper_category": "Quantum Machine Learning",
-      "generated_at": "2026-12-26T16:01:38",
+      "generated_at": "2026-12-27T16:48:18",
       "generator": "openai"
     }
   },
@@ -455,21 +455,21 @@
         "url": "https://arxiv.org/pdf/2612.40866v1"
       }
     ],
-    "score": 71,
+    "score": 66,
     "infographic": {
-      "key_insight": "An integrable quantum circuit can discretize either integrable or chaotic continuous-time dynamics, so discretization can create rather than preserve integrability.",
-      "engineering_relevance": "Layered quantum simulations require checks that circuit conservation laws reflect the target dynamics rather than artifacts of the time discretization.",
+      "key_insight": "An integrable quantum circuit can discretize either integrable or chaotic continuous-time dynamics, showing that discretization itself can create integrability.",
+      "engineering_relevance": "Quantum simulation engineers should verify that Trotterized circuits preserve the target system’s conservation laws rather than introduce artificial ones.",
       "method": [
-        "Compare continuous-time dynamics underlying two integrable Goldilocks quantum cellular automata.",
-        "Use Jordan–Wigner mapping to identify non-interacting fermions and track conservation laws through Trotterization.",
-        "Numerically probe chaos and disconnected conserved-current sectors under rule-mixing perturbations."
+        "Compare two integrable Goldilocks circuit families with their continuous-time Hamiltonians.",
+        "Use the Jordan–Wigner transformation to identify non-interacting fermion dynamics and track conservation laws.",
+        "Numerically probe chaos and disconnected dynamical sectors after mixing in a second update rule."
       ],
-      "evidence_signal": "Analytical results establish integrability for the first family, while numerical evidence indicates chaotic continuous-time dynamics for the second despite its integrable circuit.",
-      "watch_item": "The second family's continuous-time chaos is supported numerically, not established analytically in the abstract.",
+      "evidence_signal": "Analytical results establish integrability for the first continuous-time family, while numerical evidence indicates chaos for the second and within disconnected sectors under perturbation.",
+      "watch_item": "Integrability of the discrete circuit alone does not establish faithful simulation of the continuous-time target, and the second family’s chaos is supported numerically.",
       "hashtags": [
         "#QuantumSimulation",
         "#Trotterization",
-        "#QuantumCellularAutomata",
+        "#QuantumCircuits",
         "#Integrability",
         "#QuantumChaos"
       ],
@@ -479,7 +479,7 @@
       "paper_title": "One Quantum Circuit, Two Hamiltonians: When Discretization Creates Integrability",
       "paper_date": "2026-12-24",
       "paper_category": "Quantum Simulation",
-      "generated_at": "2026-12-26T16:01:40",
+      "generated_at": "2026-12-27T16:48:19",
       "generator": "openai"
     }
   },
@@ -508,21 +508,21 @@
         "url": "https://arxiv.org/pdf/2612.40289v1"
       }
     ],
-    "score": 70,
+    "score": 65,
     "infographic": {
-      "key_insight": "Semi-hyperbolic tile codes improve encoding rate and code distance by redesigning stabilizer patterns while retaining the qubit and stabilizer locations of corresponding surface codes.",
-      "engineering_relevance": "Separating lattice geometry from stabilizer design could support co-design of high-rate quantum error-correcting codes and modular hardware.",
+      "key_insight": "Semi-hyperbolic tile codes separate lattice geometry from stabilizer design to improve encoding rate and code distance over corresponding surface codes.",
+      "engineering_relevance": "Reusing surface-code qubit and stabilizer locations offers a framework for exploring high-rate quantum memories and modular hardware connectivity.",
       "method": [
         "Place repeated stabilizer patterns on fine-grained hyperbolic tessellations.",
-        "Represent stabilizer supports polynomially using local rotations and tessellation symmetries.",
-        "Compare encoding rate and distance with surface codes on the same lattices."
+        "Represent stabilizer supports using polynomials, local rotations, and tessellation symmetries.",
+        "Vary stabilizer patterns while retaining the underlying surface-code layout."
       ],
-      "evidence_signal": "Weight-at-most-eight generators improved both rate and distance on all 14 studied lattices; higher-weight constructions achieved [[900,654,4]] with an 81.75× rate gain and [[300,56,18]] with a 45.36× gain in kd²/n over corresponding surface codes.",
-      "watch_item": "Higher-weight stabilizers may complicate syndrome extraction; the abstract does not establish performance under realistic hardware noise.",
+      "evidence_signal": "Across 14 finite lattices, generators of weight at most eight improved both rate and distance; higher-weight constructions achieved [[900,654,4]] and [[300,56,18]], with respective gains of 81.75× in rate and 45.36× in kd²/n over corresponding surface codes.",
+      "watch_item": "The abstract reports code-parameter improvements, not hardware-level fault-tolerance performance; higher-weight stabilizer measurements may introduce implementation overhead.",
       "hashtags": [
         "#QuantumErrorCorrection",
         "#QuantumComputing",
-        "#HyperbolicLattices",
+        "#HyperbolicCodes",
         "#StabilizerCodes",
         "#QuantumHardware"
       ],
@@ -532,7 +532,7 @@
       "paper_title": "Tile Codes on Semi-Hyperbolic Tiles: High-Rate Quantum Codes on Fine-Grained Hyperbolic Lattices",
       "paper_date": "2026-12-24",
       "paper_category": "Quantum Error Correction",
-      "generated_at": "2026-12-26T16:01:42",
+      "generated_at": "2026-12-27T16:48:21",
       "generator": "openai"
     }
   },
@@ -561,23 +561,23 @@
         "url": "https://arxiv.org/pdf/2612.39378v1"
       }
     ],
-    "score": 70,
+    "score": 65,
     "infographic": {
-      "key_insight": "High-dimensional correlation encoding represents more binary variables in compact qudit registers, with encoding capacity growing quadratically with local dimension at fixed carrier count and correlation order.",
-      "engineering_relevance": "Using qutrits instead of qubits may reduce physical carrier and logical entangling-gate requirements for variational combinatorial optimization.",
+      "key_insight": "High-dimensional correlation encoding represents more binary variables on compact qudit registers, with encoding capacity growing quadratically with local dimension at fixed carrier count and correlation order.",
+      "engineering_relevance": "The approach could reduce physical-carrier and logical-entangling-gate requirements for variational combinatorial optimization.",
       "method": [
         "Encode binary variables as signs of multiqudit correlations.",
         "Group readout into common local eigenbases, requiring linearly more measurement settings as local dimension grows.",
-        "Evaluate a variational qutrit MaxCut solver against a qubit counterpart."
+        "Implement a variational qutrit MaxCut solver and evaluate circuit-depth and finite-shot effects."
       ],
-      "evidence_signal": "The abstract reports encoding hundreds of binary variables in small qutrit registers with comparable cut quality to the qubit counterpart using fewer carriers and logical entangling gates, alongside circuit-depth and finite-shot studies.",
-      "watch_item": "Hardware-level advantages remain to be established: fewer carriers and logical gates do not necessarily mean lower noise or shorter execution time.",
+      "evidence_signal": "The abstract reports encoding hundreds of binary variables on small qutrit registers and achieving cut quality comparable to a qubit counterpart with fewer carriers and logical entangling gates.",
+      "watch_item": "Reduced carrier counts do not establish a hardware-level advantage; qudit control, readout fidelity, and measurement costs remain implementation concerns.",
       "hashtags": [
         "#QuantumOptimization",
-        "#QuditComputing",
-        "#VariationalQuantumAlgorithms",
+        "#Qudits",
+        "#VariationalQuantumComputing",
         "#MaxCut",
-        "#QuantumResources"
+        "#QuantumResourceEfficiency"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -585,7 +585,7 @@
       "paper_title": "Variational quantum optimization with qudit correlation encoding",
       "paper_date": "2026-12-23",
       "paper_category": "Quantum Optimization",
-      "generated_at": "2026-12-26T16:01:44",
+      "generated_at": "2026-12-27T16:48:23",
       "generator": "openai"
     }
   },
@@ -614,23 +614,23 @@
         "url": "https://arxiv.org/pdf/2612.40177v1"
       }
     ],
-    "score": 69,
+    "score": 64,
     "infographic": {
-      "key_insight": "An auxiliary atomic level enables a unified Rydberg-atom scheme for fast, high-fidelity three-qubit Toffoli, CCZ, and controlled-controlled Hadamard gates.",
-      "engineering_relevance": "The approach could simplify multi-qubit gate design in neutral-atom quantum processors while improving tolerance to interaction fluctuations.",
+      "key_insight": "An auxiliary atomic level enables a unified Rydberg-atom scheme for fast, high-fidelity three-qubit CCNOT, CCZ, and controlled-controlled Hadamard gates.",
+      "engineering_relevance": "The approach could simplify multi-qubit gate design in neutral-atom quantum processors while improving tolerance to Rydberg-interaction fluctuations.",
       "method": [
-        "Introduce an auxiliary level to counteract Stark shifts.",
-        "Modify the Rydberg antiblockade condition to obtain an effective Hamiltonian with only off-diagonal couplings.",
-        "Tune Rabi-frequency ratios to select the gate and dynamically adjust detuning for robustness."
+        "Introduce an auxiliary level to compensate Stark shifts and obtain an effective Hamiltonian with only off-diagonal couplings.",
+        "Tune the control-to-target Rabi-frequency ratio to select among three gate types.",
+        "Dynamically adjust detuning to maintain the modified Rydberg antiblockade condition."
       ],
-      "evidence_signal": "Numerical simulations report fidelities above 0.999 for all three gates and reduced gate durations; Lindblad modeling also indicates high performance with dissipation at typical experimental parameters.",
-      "watch_item": "The abstract reports simulation rather than experimental validation; implementation requires precise auxiliary-level control and dynamic detuning.",
+      "evidence_signal": "Numerical simulations report fidelities above 0.999 for all three gates and reduced gate durations; Lindblad modeling also indicates high performance under typical experimental dissipation parameters.",
+      "watch_item": "The results are simulation-based; experimental performance will depend on accurate auxiliary-level control and dynamic detuning calibration.",
       "hashtags": [
         "#QuantumComputing",
         "#NeutralAtoms",
         "#RydbergAtoms",
         "#QuantumGates",
-        "#QuantumSimulation"
+        "#QuantumControl"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -638,7 +638,7 @@
       "paper_title": "Fast and robust implementation of three-qubit quantum gates via an auxiliary level of Rydberg atoms",
       "paper_date": "2026-12-24",
       "paper_category": "Quantum Simulation",
-      "generated_at": "2026-12-26T16:01:45",
+      "generated_at": "2026-12-27T16:48:24",
       "generator": "openai"
     }
   },
@@ -668,23 +668,23 @@
         "url": "https://arxiv.org/pdf/2612.38735v1"
       }
     ],
-    "score": 69,
+    "score": 64,
     "infographic": {
-      "key_insight": "Quantum Tree Tensor Networks (QTTNs) enable full 10-class image classification on IBM quantum hardware by dynamically reusing qubits.",
-      "engineering_relevance": "Trading circuit width for depth helps fit larger inference tasks onto current quantum devices while classical training avoids on-device optimization.",
+      "key_insight": "Quantum Tree Tensor Networks (QTTNs) enabled full 10-class image classification on IBM quantum hardware, with reported test accuracies of 88.2% on MNIST and 75.9% on Fashion-MNIST.",
+      "engineering_relevance": "Dynamic qubit reuse trades circuit width for depth, enabling larger classification workloads within current quantum hardware constraints.",
       "method": [
-        "Train QTTN classifiers classically.",
-        "Dynamically reuse qubits to trade circuit width against depth.",
+        "Train QTTN classifiers classically before quantum inference.",
+        "Reuse qubits dynamically through the tree tensor network architecture.",
         "Keep bond dimensions low to limit transpiled circuit depth."
       ],
-      "evidence_signal": "The abstract reports quantum-inference test accuracies of 88.2% on MNIST and 75.9% on Fashion-MNIST using the Nighthawk R2 ibm_phoenix chip.",
-      "watch_item": "Low bond dimensions constrain model expressivity; these accuracy results alone do not establish quantum advantage.",
+      "evidence_signal": "The abstract reports evaluation on the Nighthawk R2 ibm_phoenix chip and claims the highest reported quantum-inference test accuracies to date for these datasets.",
+      "watch_item": "Low bond dimensions constrain model expressivity, while the abstract does not provide uncertainty estimates or classical baseline comparisons.",
       "hashtags": [
         "#QuantumMachineLearning",
         "#TensorNetworks",
         "#QuantumComputing",
-        "#QubitReuse",
-        "#NISQ"
+        "#NISQ",
+        "#ImageClassification"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -692,7 +692,7 @@
       "paper_title": "Deploying Tensor Network classifiers on IBM quantum computers",
       "paper_date": "2026-12-23",
       "paper_category": "Quantum Machine Learning",
-      "generated_at": "2026-12-26T16:01:47",
+      "generated_at": "2026-12-27T16:48:26",
       "generator": "openai"
     }
   },
@@ -722,20 +722,20 @@
         "url": "https://arxiv.org/pdf/2612.41419v1"
       }
     ],
-    "score": 68,
+    "score": 63,
     "infographic": {
-      "key_insight": "Assuming post-quantum one-way functions, reusable classical obfuscation of polynomial-size quantum circuits is possible in a classical oracle model, without quantum memory between evaluations.",
-      "engineering_relevance": "The construction offers a theoretical route to reusable quantum-program protection, but relies on hidden classical functions accessible through quantum superposition queries.",
+      "key_insight": "Assuming post-quantum one-way functions, classical programs with hidden classical oracles can reusablely implement polynomial-size quantum channels without retaining quantum memory between uses.",
+      "engineering_relevance": "The construction offers a theoretical route to reusable quantum-program protection, but depends on hidden classical functions accessible through quantum superposition queries.",
       "method": [
-        "Encode programs as a public classical string plus hidden classical oracle functions.",
+        "Publish a classical string and provide access to hidden classical oracle functions.",
         "Prepare a circuit-independent quantum state and teleport every gate through Bell pairs, using further oracle queries for measurements.",
-        "Prove simulation-based security against an ideal functionality allowing forward, inverse, and complex-conjugate dilation queries."
+        "Prove simulation-based security against an ideal interface allowing forward, inverse, and complex-conjugate queries."
       ],
-      "evidence_signal": "The abstract reports theoretical proofs of exponentially small evaluation error, including on entangled inputs, and security guarantees—not hardware experiments or performance benchmarks.",
-      "watch_item": "The oracle-model guarantee does not transfer directly to ordinary software: the paper proves plain-model simulation-security impossibility for an explicit one-qubit phase-gate family.",
+      "evidence_signal": "The abstract reports theoretical correctness with exponentially small error even on entangled inputs, security proofs, and impossibility results—not experimental benchmarks.",
+      "watch_item": "The security guarantee relies on the classical oracle model; the paper rules out comparable plain-model simulation security for an explicit family of one-qubit phase gates.",
       "hashtags": [
         "#QuantumComputing",
-        "#QuantumCryptography",
+        "#QuantumChannels",
         "#ProgramObfuscation",
         "#PostQuantumSecurity",
         "#TheoreticalComputerScience"
@@ -746,7 +746,7 @@
       "paper_title": "Classical Obfuscation of Quantum Channels",
       "paper_date": "2026-12-24",
       "paper_category": "Quantum Simulation",
-      "generated_at": "2026-12-26T16:01:48",
+      "generated_at": "2026-12-27T16:48:28",
       "generator": "openai"
     }
   },
@@ -775,17 +775,17 @@
         "url": "https://arxiv.org/pdf/2612.40655v1"
       }
     ],
-    "score": 67,
+    "score": 62,
     "infographic": {
-      "key_insight": "A neural network predicts concurrence-based quantum entanglement from randomized-measurement statistics without reconstructing the full quantum state.",
-      "engineering_relevance": "The proposed protocol could reduce entanglement-measurement overhead on near-term quantum devices, with claimed shot counts linear in subsystem size.",
+      "key_insight": "A neural network predicts concurrence-based quantum entanglement from partial-transpose moments, avoiding full quantum state reconstruction.",
+      "engineering_relevance": "The proposed protocol could reduce measurement overhead for entanglement characterization on near-term quantum devices, with the abstract claiming shot counts linear in subsystem size.",
       "method": [
-        "Collect statistics from randomized quantum measurements.",
-        "Estimate partial-transpose (PT) moments from those statistics.",
-        "Use a neural network to map PT moments to concurrence-based entanglement estimates."
+        "Use randomized measurements to estimate partial-transpose moments.",
+        "Train a neural network to map these moments to concurrence-based entanglement measures.",
+        "Predict bipartite and genuine multipartite entanglement without reconstructing the full state."
       ],
-      "evidence_signal": "Reported experiments predict bipartite and genuine multipartite concurrence, including regimes missed by moment-based detection criteria, but the abstract provides no quantitative accuracy metrics.",
-      "watch_item": "Deployment requires validating generalization to unseen states and robustness to hardware noise and finite-shot estimation errors.",
+      "evidence_signal": "The abstract reports successful entanglement prediction, including regimes missed by established moment-based detection criteria, but provides no numerical accuracy or dataset details.",
+      "watch_item": "Generalization to unseen states and robustness to hardware noise need validation; the claimed measurement scaling requires checking its precision and system-size assumptions.",
       "hashtags": [
         "#QuantumMachineLearning",
         "#QuantumEntanglement",
@@ -799,7 +799,7 @@
       "paper_title": "Neural Network Prediction of Quantum Entanglement from Randomized Measurement Statistics",
       "paper_date": "2026-12-24",
       "paper_category": "Quantum Machine Learning",
-      "generated_at": "2026-12-26T16:01:51",
+      "generated_at": "2026-12-27T16:48:30",
       "generator": "openai"
     }
   },
@@ -829,23 +829,23 @@
         "url": "https://arxiv.org/pdf/2612.39224v1"
       }
     ],
-    "score": 64,
+    "score": 59,
     "infographic": {
-      "key_insight": "For quantum strong-lens classification, exposing class-discriminative features matters more than faithfully reconstructing the input image.",
+      "key_insight": "For quantum strong-lens classification, useful encodings expose class-discriminative features rather than faithfully reconstructing image pixels.",
       "engineering_relevance": "A cheap, cross-validated separability probe can guide encoding selection before costly quantum circuit training.",
       "method": [
-        "Hold a variational quantum classifier fixed while comparing amplitude, MPS, PCA with re-uploading, wavelet, and quanvolutional encodings.",
+        "Hold a variational quantum classifier fixed and compare five image-encoding strategies.",
         "Benchmark against classical CNNs and a quantum transfer-learning model.",
-        "Use a training-free separability probe to rank encodings and guide feature selection."
+        "Use a training-free separability probe to rank encodings."
       ],
-      "evidence_signal": "On binary lens/non-lens classification, a learned-feature VQC achieved 92.7% test accuracy with 240 trainable quantum parameters, comparable to an Inception CNN at 92.1%.",
-      "watch_item": "Comparable test accuracy does not establish quantum computational advantage; the abstract does not report hardware execution costs or uncertainty estimates.",
+      "evidence_signal": "On binary lens/non-lens survey cutouts, a learned-feature VQC achieved 92.7% test accuracy with 240 trainable quantum parameters, comparable to an Inception CNN at 92.1%.",
+      "watch_item": "Comparable accuracy does not establish quantum computational advantage; the abstract does not report hardware execution costs or statistical uncertainty.",
       "hashtags": [
         "#QuantumMachineLearning",
         "#GravitationalLensing",
-        "#QuantumEncoding",
-        "#ScientificAI",
-        "#VariationalQuantumCircuits"
+        "#ImageEncoding",
+        "#VariationalQuantumCircuits",
+        "#ScientificAI"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -853,7 +853,7 @@
       "paper_title": "Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings",
       "paper_date": "2026-12-23",
       "paper_category": "Quantum Machine Learning",
-      "generated_at": "2026-12-26T16:01:53",
+      "generated_at": "2026-12-27T16:48:31",
       "generator": "openai"
     }
   },
@@ -882,20 +882,20 @@
         "url": "https://arxiv.org/pdf/2612.41114v1"
       }
     ],
-    "score": 63,
+    "score": 58,
     "infographic": {
       "key_insight": "Zero-noise extrapolation can improve total energy through error cancellation while making other observables substantially less accurate.",
-      "engineering_relevance": "Choose and validate folding protocols per observable and compiled gate set rather than relying on total energy as a universal accuracy benchmark.",
+      "engineering_relevance": "Choose folding protocols using observable-specific validation, because equivalent gate compilations can reverse which protocol performs better.",
       "method": [
-        "Compare global and local folding in twelve-qubit kicked Ising and spinless t–V circuits.",
-        "Analyze complete odd-fold Richardson extrapolation under stationary, independent Pauli noise.",
-        "Test equivalent CNOT-to-CZ recompilation and how circuit locality and fermionic parity-string length affect cancellation."
+        "Compare global and local folding in twelve-qubit kicked Ising and spinless t–V circuits under biased Pauli noise.",
+        "Analyze odd-fold Richardson extrapolation through a shared first-order residual and a protocol-dependent second-order susceptibility.",
+        "Test sensitivity to gate compilation, noise symmetry, and spatial locality."
       ],
-      "evidence_signal": "At fault probability p = 10⁻³, global folding reduced absolute energy bias nearly tenfold and twofold relative to local folding, yet worsened staggered order-parameter accuracy over twentyfold.",
-      "watch_item": "Folding preferences can reverse with equivalent gate recompilation or finite-noise effects, so weak-noise predictions require implementation-specific validation.",
+      "evidence_signal": "At fault probability p = 10⁻³, global folding reduces absolute energy bias nearly tenfold and twofold relative to local folding across the two models, while worsening staggered-order accuracy over twentyfold.",
+      "watch_item": "Weak-noise predictions can reverse at finite noise, and the analytical results assume stationary, independent Pauli noise.",
       "hashtags": [
         "#QuantumComputing",
-        "#QuantumErrorMitigation",
+        "#ErrorMitigation",
         "#ZeroNoiseExtrapolation",
         "#QuantumSimulation",
         "#QuantumHardware"
@@ -906,7 +906,7 @@
       "paper_title": "Spatial Locality and Observable-Dependent Error Cancellation in Zero-Noise Extrapolation",
       "paper_date": "2026-12-24",
       "paper_category": "Quantum Hardware",
-      "generated_at": "2026-12-26T16:01:54",
+      "generated_at": "2026-12-27T16:48:33",
       "generator": "openai"
     }
   },
@@ -935,23 +935,23 @@
         "url": "https://arxiv.org/pdf/2612.40850v1"
       }
     ],
-    "score": 63,
+    "score": 58,
     "infographic": {
-      "key_insight": "Translation symmetry creates disjoint spectral islands for certain fermion currents in perturbed Goldilocks quantum cellular automata, forbidding transitions between islands at any perturbation strength.",
-      "engineering_relevance": "These exact symmetry constraints offer quantum processors a benchmark on rings beyond classical simulation capacity.",
+      "key_insight": "Translation symmetry partitions conserved-current spectra into disconnected islands under a specific ring-size condition, forbidding transitions between islands even when integrability is broken.",
+      "engineering_relevance": "These exact symmetry constraints offer benchmarks for quantum processors on rings beyond classical simulation capacity.",
       "method": [
-        "Perturb three-qubit Goldilocks updates with a PXP-like rule of strength λ.",
-        "Analyze conserved fermionic charges on the first-order timescale of roughly 1/λ circuit steps.",
-        "Prove spectral separation when N/gcd(N,d) is a power of an odd prime."
+        "Perturb Goldilocks quantum cellular automata with a PXP-like update rule of strength λ.",
+        "Analyze conserved fermionic currents on the first-order timescale of roughly 1/λ circuit steps.",
+        "Prove spectral separation when N/gcd(N,d) is an odd-prime power."
       ],
-      "evidence_signal": "Numerical calculations on rings of up to 16 qubits find that even-distance fermion currents change on the first-order timescale only through fermion-parity-breaking terms.",
-      "watch_item": "The exact benchmark requires the stated ring-size condition and translation symmetry; hardware errors that break this symmetry could invalidate the forbidden-transition constraint.",
+      "evidence_signal": "Numerical calculations on rings of up to 16 qubits found that even-distance currents change on the first-order timescale only through fermion-parity-breaking terms.",
+      "watch_item": "The exact benchmark requires the stated ring-size condition and translation-by-two symmetry, which hardware imperfections may violate.",
       "hashtags": [
         "#QuantumComputing",
         "#QuantumCellularAutomata",
         "#Integrability",
-        "#QuantumSimulation",
-        "#QuantumBenchmarking"
+        "#QuantumBenchmarking",
+        "#QuantumSimulation"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -959,7 +959,7 @@
       "paper_title": "Integrability breaking in quantum circuits: a quantum cellular automata testbed",
       "paper_date": "2026-12-24",
       "paper_category": "Quantum Hardware",
-      "generated_at": "2026-12-26T16:01:56",
+      "generated_at": "2026-12-27T16:48:36",
       "generator": "openai"
     }
   },
@@ -988,20 +988,20 @@
         "url": "https://arxiv.org/pdf/2612.39799v1"
       }
     ],
-    "score": 63,
+    "score": 58,
     "infographic": {
-      "key_insight": "Riemannian gradient-descent step sizes determine polynomial filter coefficients, enabling tailored filters for quantum ground-state energy estimation.",
-      "engineering_relevance": "Geometry-guided filter synthesis could improve ground-state energy estimation under finite measurement budgets.",
+      "key_insight": "Riemannian gradient descent connects optimization step sizes to polynomial filter coefficients, enabling tailored filters for ground-state energy estimation.",
+      "engineering_relevance": "Tailored filters could improve quantum simulation accuracy under limited circuit-execution budgets and measurement shot noise.",
       "method": [
-        "Derive analytical one-step optimal line search (OLS) expressions for geodesic gradient descent on the special unitary group.",
-        "Build filters using greedy OLS (GOLS) at each step.",
-        "Adapt polynomial roots with root-adapted greedy OLS (RAGOLS) to pursue global optimality."
+        "Derive analytical one-step optimal line search on the special unitary group.",
+        "Apply greedy optimal line search (GOLS) to construct filters step by step.",
+        "Adapt polynomial roots with RAGOLS to pursue globally better filters."
       ],
-      "evidence_signal": "Numerical tests show RAGOLS can outperform the Krylov subspace method under shot noise at equal circuit-execution cost; matrix product state simulations also examine OLS on an 8×8 XXZ lattice.",
-      "watch_item": "RAGOLS is heuristic, and the abstract reports numerical rather than quantum-hardware validation.",
+      "evidence_signal": "Numerical tests show RAGOLS can outperform the Krylov subspace method under shot noise at equal circuit-execution cost; matrix product state simulations also investigate OLS on an 8×8 XXZ lattice.",
+      "watch_item": "RAGOLS is heuristic, and the abstract does not establish global optimality or performance on quantum hardware.",
       "hashtags": [
         "#QuantumSimulation",
-        "#GroundStateEnergy",
+        "#GroundStateEstimation",
         "#RiemannianOptimization",
         "#PolynomialFilters",
         "#QuantumAlgorithms"
@@ -1012,7 +1012,7 @@
       "paper_title": "Tailoring polynomial filters for ground-state energy estimation guided by Riemannian geometry",
       "paper_date": "2026-12-23",
       "paper_category": "Quantum Simulation",
-      "generated_at": "2026-12-26T16:01:58",
+      "generated_at": "2026-12-27T16:48:37",
       "generator": "openai"
     }
   },
@@ -1041,22 +1041,22 @@
         "url": "https://arxiv.org/pdf/2612.39759v1"
       }
     ],
-    "score": 62,
+    "score": 57,
     "infographic": {
-      "key_insight": "Explicit Fermi-Hubbard block encodings achieve O(log N) circuit depth on O(N) qubits by encoding Pauli operators directly rather than term indices.",
-      "engineering_relevance": "The construction reduces per-query space-time volume from Θ(N²) to O(N log N) while retaining comparable normalization factors.",
+      "key_insight": "Explicit Fermi–Hubbard block encodings achieve O(log N) circuit depth on O(N) qubits, reducing per-query space–time volume from Θ(N²) to O(N log N).",
+      "engineering_relevance": "The construction lowers block-encoding overhead for quantum simulation while retaining normalization factors comparable to conventional unary-iteration LCU methods.",
       "method": [
-        "Use the Fast One-Qubit Controlled Select LCU framework for open chains and rectangular lattices.",
-        "Reduce the SELECT oracle to two Clifford layers through direct Pauli encoding.",
-        "Exploit Hamiltonian structure for efficient ancilla preparation and modular interaction extensions."
+        "Encode Pauli operators directly in the FOQCS-LCU framework, reducing SELECT to two Clifford layers.",
+        "Exploit Hamiltonian structure for efficient ancilla state preparation on open chains and rectangular lattices.",
+        "Use modular circuits extensible to inhomogeneous couplings, long-range hopping, and nearest-neighbor density interactions."
       ],
-      "evidence_signal": "The abstract reports explicit, non-asymptotic resource counts: O(N) CNOT gates and O(N) T gates, excluding synthesis of eight arbitrary single-qubit rotations.",
-      "watch_item": "Logarithmic depth assumes all-to-all connectivity and parallel execution of disjoint gates; hardware routing and rotation synthesis add overhead.",
+      "evidence_signal": "The abstract reports explicit, non-asymptotic resource counts: O(N) CNOT gates and O(N) T gates, excluding synthesis of eight arbitrary single-qubit rotations independent of N.",
+      "watch_item": "Logarithmic depth assumes all-to-all connectivity and parallel disjoint gates; hardware routing and rotation synthesis add implementation overhead.",
       "hashtags": [
         "#QuantumAlgorithms",
+        "#QuantumSimulation",
         "#FermiHubbard",
         "#BlockEncoding",
-        "#QuantumSimulation",
         "#QuantumResources"
       ],
       "model": "gpt-6.1-sol",
@@ -1065,7 +1065,7 @@
       "paper_title": "Explicit logarithmic-depth block encodings of the Fermi-Hubbard model",
       "paper_date": "2026-12-23",
       "paper_category": "Quantum Algorithms",
-      "generated_at": "2026-12-26T16:01:59",
+      "generated_at": "2026-12-27T16:48:39",
       "generator": "openai"
     }
   }

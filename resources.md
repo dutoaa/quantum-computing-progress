@@ -1,9 +1,25 @@
 # AI quantum computing Progress Public Resources
 
-Generated: 2026-12-29
+Generated: 2026-12-30
 Public site: https://dutoaa.github.io/quantum-computing-progress/
 
-## 1. Quantum Computing-Based Discovery of Crystalline Network Topologies
+## 1. Learning the quantum information geometry of QAOA
+
+- Date: 2026-12-29
+- Category: Quantum Algorithms
+- arXiv: https://arxiv.org/abs/2612.45824v1
+- PDF: https://arxiv.org/pdf/2612.45824v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-29-arxiv-learning_the_quantum_information_geometry_of_qaoa_infographic.json
+
+## 2. Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian
+
+- Date: 2026-12-29
+- Category: Quantum Simulation
+- arXiv: https://arxiv.org/abs/2612.47183v1
+- PDF: https://arxiv.org/pdf/2612.47183v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-29-arxiv-quantum_simulation_of_heavy_element_chemistry_with_the_x2c_hamiltonian_infographic.json
+
+## 3. Quantum Computing-Based Discovery of Crystalline Network Topologies
 
 - Date: 2026-12-28
 - Category: Quantum Hardware
@@ -11,23 +27,79 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.44228v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-28-arxiv-quantum_computing_based_discovery_of_crystalline_network_topologies_infographic.json
 
-## 2. Measurement-Efficient Strategy for an Adaptive Trotter Algorithm
+## 4. Twisted ring encoding for discrete angular optimization
 
-- Date: 2026-12-25
+- Date: 2026-12-28
 - Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2612.41936v1
-- PDF: https://arxiv.org/pdf/2612.41936v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-25-arxiv-measurement_efficient_strategy_for_an_adaptive_trotter_algorithm_infographic.json
+- arXiv: https://arxiv.org/abs/2612.45580v1
+- PDF: https://arxiv.org/pdf/2612.45580v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-28-arxiv-twisted_ring_encoding_for_discrete_angular_optimization_infographic.json
 
-## 3. Scalable Generation of Spectrally Non-Trivial Graph Laplacian Hamiltonians with Polylogarithmic Pauli Decompositions
+## 5. Higher Order Quantum Boltzmann Machines
 
-- Date: 2026-12-27
-- Category: Quantum Algorithms
-- arXiv: https://arxiv.org/abs/2612.43648v1
-- PDF: https://arxiv.org/pdf/2612.43648v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-27-arxiv-scalable_generation_of_spectrally_non_trivial_graph_laplacian_hamiltonians_with_polylogari_infographic.json
+- Date: 2026-12-29
+- Category: Quantum Simulation
+- arXiv: https://arxiv.org/abs/2612.46871v1
+- PDF: https://arxiv.org/pdf/2612.46871v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-29-arxiv-higher_order_quantum_boltzmann_machines_infographic.json
 
-## 4. Fundamental Limits on Quantum Information Storage in Two-Dimensional Gapped Systems
+## 6. QShell: An FPGA Shell for Quantum Error Correction
+
+- Date: 2026-12-29
+- Category: Quantum Error Correction
+- arXiv: https://arxiv.org/abs/2612.46409v1
+- PDF: https://arxiv.org/pdf/2612.46409v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-29-arxiv-qshell_an_fpga_shell_for_quantum_error_correction_infographic.json
+
+## 7. Acoustic impedance inversion method based on quantum neural networks and tree tensor networks on superconducting quantum computers
+
+- Date: 2026-12-29
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.46149v1
+- PDF: https://arxiv.org/pdf/2612.46149v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-29-arxiv-acoustic_impedance_inversion_method_based_on_quantum_neural_networks_and_tree_tensor_netwo_infographic.json
+
+## 8. Quantum Key Distribution with Time-Bin Entangled Photons from Quantum Dots
+
+- Date: 2026-12-29
+- Category: Quantum Simulation
+- arXiv: https://arxiv.org/abs/2612.46584v1
+- PDF: https://arxiv.org/pdf/2612.46584v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-29-arxiv-quantum_key_distribution_with_time_bin_entangled_photons_from_quantum_dots_infographic.json
+
+## 9. Quantum Networks in Time
+
+- Date: 2026-12-29
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.46996v1
+- PDF: https://arxiv.org/pdf/2612.46996v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-29-arxiv-quantum_networks_in_time_infographic.json
+
+## 10. No free lunch: what Willow's error-correction data teach about scaling
+
+- Date: 2026-12-29
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.46505v1
+- PDF: https://arxiv.org/pdf/2612.46505v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-29-arxiv-no_free_lunch_what_willow_s_error_correction_data_teach_about_scaling_infographic.json
+
+## 11. DynaMAP: Multi-Mapping Routing with Adaptive Merging and Branch Prediction for Dynamic Quantum Circuits
+
+- Date: 2026-12-29
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.46248v1
+- PDF: https://arxiv.org/pdf/2612.46248v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-29-arxiv-dynamap_multi_mapping_routing_with_adaptive_merging_and_branch_prediction_for_dynamic_quan_infographic.json
+
+## 12. Universal Exact Unitary Synthesis with Programmable Multi-Qubit Gates
+
+- Date: 2026-12-29
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.47042v1
+- PDF: https://arxiv.org/pdf/2612.47042v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-29-arxiv-universal_exact_unitary_synthesis_with_programmable_multi_qubit_gates_infographic.json
+
+## 13. Fundamental Limits on Quantum Information Storage in Two-Dimensional Gapped Systems
 
 - Date: 2026-12-28
 - Category: Quantum Error Correction
@@ -35,7 +107,23 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.44978v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-28-arxiv-fundamental_limits_on_quantum_information_storage_in_two_dimensional_gapped_systems_infographic.json
 
-## 5. MonSobel: Quantum-Assisted Sobel Edge Detection on NISQ Hardware
+## 14. Quantum simulation of atomic nuclei with near-optimal algorithms
+
+- Date: 2026-12-29
+- Category: Quantum Simulation
+- arXiv: https://arxiv.org/abs/2612.46835v1
+- PDF: https://arxiv.org/pdf/2612.46835v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-29-arxiv-quantum_simulation_of_atomic_nuclei_with_near_optimal_algorithms_infographic.json
+
+## 15. Eigenphase geometry and the query cost of block-encoded matrix functions
+
+- Date: 2026-12-29
+- Category: Quantum Simulation
+- arXiv: https://arxiv.org/abs/2612.46795v1
+- PDF: https://arxiv.org/pdf/2612.46795v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-29-arxiv-eigenphase_geometry_and_the_query_cost_of_block_encoded_matrix_functions_infographic.json
+
+## 16. MonSobel: Quantum-Assisted Sobel Edge Detection on NISQ Hardware
 
 - Date: 2026-12-28
 - Category: Quantum Hardware
@@ -43,122 +131,34 @@ Public site: https://dutoaa.github.io/quantum-computing-progress/
 - PDF: https://arxiv.org/pdf/2612.45283v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-28-arxiv-monsobel_quantum_assisted_sobel_edge_detection_on_nisq_hardware_infographic.json
 
-## 6. Approaching ergotropy through Riemannian optimization
+## 17. Decoherence-based vulnerabilities in entanglement-based quantum networks
+
+- Date: 2026-12-28
+- Category: Quantum Hardware
+- arXiv: https://arxiv.org/abs/2612.45638v1
+- PDF: https://arxiv.org/pdf/2612.45638v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-28-arxiv-decoherence_based_vulnerabilities_in_entanglement_based_quantum_networks_infographic.json
+
+## 18. A Multiobjective Optimization Framework for Penalty Calibration in Quantum Annealing
+
+- Date: 2026-12-29
+- Category: Quantum Optimization
+- arXiv: https://arxiv.org/abs/2612.46761v1
+- PDF: https://arxiv.org/pdf/2612.46761v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-29-arxiv-a_multiobjective_optimization_framework_for_penalty_calibration_in_quantum_annealing_infographic.json
+
+## 19. Quantum Equilibrium Propagation without Waiting for a Steady State
+
+- Date: 2026-12-29
+- Category: Quantum Machine Learning
+- arXiv: https://arxiv.org/abs/2612.46490v1
+- PDF: https://arxiv.org/pdf/2612.46490v1
+- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-29-arxiv-quantum_equilibrium_propagation_without_waiting_for_a_steady_state_infographic.json
+
+## 20. Approaching ergotropy through Riemannian optimization
 
 - Date: 2026-12-28
 - Category: Quantum Simulation
 - arXiv: https://arxiv.org/abs/2612.44580v1
 - PDF: https://arxiv.org/pdf/2612.44580v1
 - Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-28-arxiv-approaching_ergotropy_through_riemannian_optimization_infographic.json
-
-## 7. Online Logical-Ambiguity Estimation and Postselection for Fault-Tolerant Quantum Computing
-
-- Date: 2026-12-27
-- Category: Quantum Error Correction
-- arXiv: https://arxiv.org/abs/2612.43791v1
-- PDF: https://arxiv.org/pdf/2612.43791v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-27-arxiv-online_logical_ambiguity_estimation_and_postselection_for_fault_tolerant_quantum_computing_infographic.json
-
-## 8. Quantum Machine Learning: Promise, Reality, and Roadmap
-
-- Date: 2026-12-25
-- Category: Quantum Machine Learning
-- arXiv: https://arxiv.org/abs/2612.42099v1
-- PDF: https://arxiv.org/pdf/2612.42099v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-25-arxiv-quantum_machine_learning_promise_reality_and_roadmap_infographic.json
-
-## 9. QwenQPU: A Large Language Model with an Internal Quantum Processing Unit
-
-- Date: 2026-12-27
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.44012v1
-- PDF: https://arxiv.org/pdf/2612.44012v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-27-arxiv-qwenqpu_a_large_language_model_with_an_internal_quantum_processing_unit_infographic.json
-
-## 10. Simulating quantum processors at both extremes of Feynman path spreading
-
-- Date: 2026-12-28
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.44801v1
-- PDF: https://arxiv.org/pdf/2612.44801v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-28-arxiv-simulating_quantum_processors_at_both_extremes_of_feynman_path_spreading_infographic.json
-
-## 11. The Emergence of Quantum Error Correction from First-Order Protection of Bell Nonlocality
-
-- Date: 2026-12-28
-- Category: Quantum Error Correction
-- arXiv: https://arxiv.org/abs/2612.44210v1
-- PDF: https://arxiv.org/pdf/2612.44210v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-28-arxiv-the_emergence_of_quantum_error_correction_from_first_order_protection_of_bell_nonlocality_infographic.json
-
-## 12. Radical-pair spin dynamics as an exactly verifiable hardware benchmark for open-system quantum simulation
-
-- Date: 2026-12-27
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.43852v1
-- PDF: https://arxiv.org/pdf/2612.43852v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-27-arxiv-radical_pair_spin_dynamics_as_an_exactly_verifiable_hardware_benchmark_for_open_system_qua_infographic.json
-
-## 13. A strict dimension hierarchy for quantum information curves on three letters
-
-- Date: 2026-12-28
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.44483v1
-- PDF: https://arxiv.org/pdf/2612.44483v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-28-arxiv-a_strict_dimension_hierarchy_for_quantum_information_curves_on_three_letters_infographic.json
-
-## 14. What Entanglement Costs Is What It Can Save
-
-- Date: 2026-12-27
-- Category: Quantum Error Correction
-- arXiv: https://arxiv.org/abs/2612.43855v1
-- PDF: https://arxiv.org/pdf/2612.43855v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-27-arxiv-what_entanglement_costs_is_what_it_can_save_infographic.json
-
-## 15. Automating Coherent-Error Compensation with a Learned Quantum Compiler
-
-- Date: 2026-12-24
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.41425v1
-- PDF: https://arxiv.org/pdf/2612.41425v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-24-arxiv-automating_coherent_error_compensation_with_a_learned_quantum_compiler_infographic.json
-
-## 16. Partial Accessibility and Nonlocal Magic in Long-Range Spin Systems
-
-- Date: 2026-12-28
-- Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2612.45257v1
-- PDF: https://arxiv.org/pdf/2612.45257v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-28-arxiv-partial_accessibility_and_nonlocal_magic_in_long_range_spin_systems_infographic.json
-
-## 17. What machine learning contributes to quantum computing
-
-- Date: 2026-12-26
-- Category: Quantum Machine Learning
-- arXiv: https://arxiv.org/abs/2612.42902v1
-- PDF: https://arxiv.org/pdf/2612.42902v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-26-arxiv-what_machine_learning_contributes_to_quantum_computing_infographic.json
-
-## 18. Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning
-
-- Date: 2026-12-28
-- Category: Quantum Machine Learning
-- arXiv: https://arxiv.org/abs/2612.45339v1
-- PDF: https://arxiv.org/pdf/2612.45339v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-28-arxiv-fast_learning_requires_good_memory_even_quantum_memory_a_tight_time_space_lower_bound_for_infographic.json
-
-## 19. Error Suppression by Frequency Separation in Perturbative Quantum Simulation
-
-- Date: 2026-12-28
-- Category: Quantum Simulation
-- arXiv: https://arxiv.org/abs/2612.44907v1
-- PDF: https://arxiv.org/pdf/2612.44907v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-28-arxiv-error_suppression_by_frequency_separation_in_perturbative_quantum_simulation_infographic.json
-
-## 20. Globally optimal weak measurement and reversal for quantum teleportation under generalized amplitude damping
-
-- Date: 2026-12-28
-- Category: Quantum Hardware
-- arXiv: https://arxiv.org/abs/2612.44731v1
-- PDF: https://arxiv.org/pdf/2612.44731v1
-- Infographic JSON: https://dutoaa.github.io/quantum-computing-progress/infographics/2026-12-28-arxiv-globally_optimal_weak_measurement_and_reversal_for_quantum_teleportation_under_generalized_infographic.json
